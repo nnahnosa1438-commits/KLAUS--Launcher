@@ -131,6 +131,28 @@
           "assetPattern": "^MGSHDFix_[\\d.]+\\.zip$"
         }
       ]
+    },
+    {
+      "id": "mgspw-mc-ar",
+      "name": "تعريب Metal Gear Solid: Peace Walker (Master Collection)",
+      "version": "1.0",
+      "credits": "",
+      "description": "تعريب النصوص والقوائم والحوارات والخطوط والمقاطع.\nحجمه كبير (1.1 جيجا)، ويستبدل ملف تشغيل اللعبة بنسخة معدّلة للعربي. KLAUS ياخذ نسخة احتياطية من كل ملف يبدّله.",
+      "games": [
+        {
+          "shop": "steam",
+          "objectId": "2492660"
+        }
+      ],
+      "titles": [
+        "METAL GEAR SOLID: Peace Walker - Master Collection Version"
+      ],
+      "installMode": "zip",
+      "url": "https://github.com/nnahnosa1438-commits/KLAUS--Launcher/releases/download/pw-ar/PWMC.v1PC.1.zip",
+      "sha256": "98ed09b4e55285f37f9b565779a148228ed295a4e3c42a55f87d94e1e38c08a6",
+      "sizeBytes": 1154321656,
+      "base": "exe",
+      "subfolder": ""
     }
   ]
 }
