@@ -46,6 +46,25 @@
           "assetPattern": "^MGSHDFix_[\\d.]+\\.zip$"
         }
       ]
+    },
+    {
+      "id": "mgsdelta-ar",
+      "name": "تعريب Metal Gear Solid Δ: Snake Eater",
+      "version": "1.0",
+      "credits": "فريق مجد العروبة",
+      "description": "تعريب الحوارات والكوديك والقوائم والخطوط، مع شاشة تحميل وأيقونة حفظ بالعربي.\nيتركّب في مجلد المودات ~mods، وما يغيّر ملفات اللعبة الأصلية.",
+      "games": [
+        {
+          "shop": "steam",
+          "objectId": "2417610"
+        }
+      ],
+      "installMode": "zip",
+      "url": "https://raw.githubusercontent.com/nnahnosa1438-commits/KLAUS--Launcher/main/patches/mgsd-delta-ar.zip",
+      "sha256": "803d325cf6ee7be2ce13280afb538eb3dc94bf70cbbc473844440d789203a0c5",
+      "sizeBytes": 53376281,
+      "base": "root",
+      "subfolder": ""
     }
   ]
 }
