@@ -17,7 +17,11 @@
       "sha256": "125e25b00cd40a60be7554fdd5589addab23cc72daa91033f05b93fe3514811e",
       "sizeBytes": 35830598,
       "base": "exe",
-      "subfolder": ""
+      "subfolder": "",
+      "titles": [
+        "Grand Theft Auto IV: The Complete Edition",
+        "Grand Theft Auto IV: Complete Edition"
+      ]
     },
     {
       "id": "mgs3-mc-ar",
@@ -45,6 +49,9 @@
           "githubRepo": "ShizCalev/MGSHDFix",
           "assetPattern": "^MGSHDFix_[\\d.]+\\.zip$"
         }
+      ],
+      "titles": [
+        "METAL GEAR SOLID 3: Snake Eater - Master Collection Version"
       ]
     },
     {
@@ -64,7 +71,11 @@
       "sha256": "44b3c140f8ad42404187c0617f39ff5448b1c24c9ffc7a8bbbf10c1d5ad5401b",
       "sizeBytes": 44227976,
       "base": "root",
-      "subfolder": ""
+      "subfolder": "",
+      "titles": [
+        "METAL GEAR SOLID Δ: SNAKE EATER",
+        "METAL GEAR SOLID DELTA: SNAKE EATER"
+      ]
     },
     {
       "id": "mgs4-mc-ar",
@@ -84,7 +95,11 @@
       "sizeBytes": 28267970,
       "base": "root",
       "subfolder": "",
-      "anchor": "MGS4"
+      "anchor": "MGS4",
+      "titles": [
+        "METAL GEAR SOLID 4: Guns of the Patriots - Master Collection Version",
+        "METAL GEAR SOLID 4: Guns of the Patriots"
+      ]
     }
   ]
 }
