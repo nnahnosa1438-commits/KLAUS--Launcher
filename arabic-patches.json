@@ -3,7 +3,7 @@
     {
       "id": "gta4-complete-ar",
       "name": "تعريب Grand Theft Auto IV: The Complete Edition",
-      "version": "1.2",
+      "version": "1.1",
       "credits": "",
       "description": "تعريب القصة والحوارات والقوائم والشاشات، للعبة الأساسية وThe Lost and Damned وThe Ballad of Gay Tony.",
       "games": [
@@ -14,8 +14,8 @@
       ],
       "installMode": "zip",
       "url": "https://raw.githubusercontent.com/nnahnosa1438-commits/KLAUS--Launcher/main/patches/gta4-complete-ar.zip",
-      "sha256": "9e9182ae2556d0e511650635b265d272a6b8e74d71fe30067d8eee22a28a715d",
-      "sizeBytes": 18902995,
+      "sha256": "e5959eabb1dd0fcd885a8e432538a20940cb198068b506671f053bf7b022b592",
+      "sizeBytes": 45446154,
       "base": "exe",
       "subfolder": ""
     }
