@@ -234,7 +234,8 @@
       ],
       "base": "exe",
       "subfolder": "",
-      "anchor": "alldata.psb.m"
+      "anchor": "alldata.psb.m",
+      "sizeBytes": 3546804085
     }
   ]
 }
