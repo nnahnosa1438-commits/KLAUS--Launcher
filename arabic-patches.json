@@ -65,6 +65,26 @@
       "sizeBytes": 44227976,
       "base": "root",
       "subfolder": ""
+    },
+    {
+      "id": "mgs4-mc-ar",
+      "name": "تعريب Metal Gear Solid 4: Guns of the Patriots (Master Collection)",
+      "version": "1.2",
+      "credits": "",
+      "description": "تعريب الحوارات والكوديك والقوائم والترجمة والخطوط والصور داخل اللعبة. الدخولية والشعارات تبقى الأصلية حق اللعبة.\nفيه أداة MGS4ModLoader اللي يحتاجها التعريب.",
+      "games": [
+        {
+          "shop": "steam",
+          "objectId": "2492670"
+        }
+      ],
+      "installMode": "zip",
+      "url": "https://raw.githubusercontent.com/nnahnosa1438-commits/KLAUS--Launcher/main/patches/mgs4-mc-ar.zip",
+      "sha256": "f23b03c70d2e32a77650a5731bc198ae6d52d1ebccb2a6e34d334333362666dd",
+      "sizeBytes": 28267970,
+      "base": "root",
+      "subfolder": "",
+      "anchor": "MGS4"
     }
   ]
 }
