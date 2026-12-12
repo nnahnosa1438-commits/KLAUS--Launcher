@@ -100,6 +100,37 @@
         "METAL GEAR SOLID 4: Guns of the Patriots - Master Collection Version",
         "METAL GEAR SOLID 4: Guns of the Patriots"
       ]
+    },
+    {
+      "id": "mgs2-mc-ar",
+      "name": "تعريب Metal Gear Solid 2: Sons of Liberty (Master Collection)",
+      "version": "2.1",
+      "credits": "",
+      "description": "تعريب الحوارات والقوائم والنصوص والخطوط والصور المكتوبة داخل اللعبة. الدخولية والشعارات وشاشات التحميل والملصقات وأسماء الطاقم تبقى الأصلية حق اللعبة.\nKLAUS يثبت أداة MGSHDFix لحاله إذا ما كانت موجودة.",
+      "games": [
+        {
+          "shop": "steam",
+          "objectId": "2131640"
+        }
+      ],
+      "titles": [
+        "METAL GEAR SOLID 2: Sons of Liberty - Master Collection Version"
+      ],
+      "installMode": "zip",
+      "url": "https://raw.githubusercontent.com/nnahnosa1438-commits/KLAUS--Launcher/main/patches/mgs2-mc-ar.zip",
+      "sha256": "8392948a5bf41905b33e3f11dcc52099f32e384b9f55f51df6693f48e51d2a6d",
+      "sizeBytes": 5957226,
+      "base": "exe",
+      "subfolder": "",
+      "requires": [
+        {
+          "id": "mgshdfix",
+          "name": "MGSHDFix",
+          "detect": "plugins/MGSHDFix.asi",
+          "githubRepo": "ShizCalev/MGSHDFix",
+          "assetPattern": "^MGSHDFix_[\\d.]+\\.zip$"
+        }
+      ]
     }
   ]
 }
