@@ -18,6 +18,25 @@
       "sizeBytes": 35830598,
       "base": "exe",
       "subfolder": ""
+    },
+    {
+      "id": "mgs3-mc-ar",
+      "name": "تعريب Metal Gear Solid 3: Snake Eater (Master Collection)",
+      "version": "2.0",
+      "credits": "فريق مجد العروبة",
+      "description": "تعريب النصوص والقوائم والصور وشاشات التحميل.\nيحتاج قبله: MGSHDFix الإصدار 5.0 أو أحدث (github.com/ShizCalev/MGSHDFix).",
+      "games": [
+        {
+          "shop": "steam",
+          "objectId": "2131650"
+        }
+      ],
+      "installMode": "zip",
+      "url": "https://raw.githubusercontent.com/nnahnosa1438-commits/KLAUS--Launcher/main/patches/mgs3-mc-ar.zip",
+      "sha256": "5f4eecaed585d40ece63c1f9682b2dd9ab067539dff37e271725091b62abc303",
+      "sizeBytes": 29724470,
+      "base": "exe",
+      "subfolder": ""
     }
   ]
 }
