@@ -1,5 +1,9 @@
 {
-  "locked": true,
-  "message": "تجربة من KLAUS",
-  "minVersion": "1.0.0"
+  "locked": false,
+  "message": "",
+  "notice": "",
+  "noticeLink": "",
+  "noticeLinkText": "",
+  "minVersion": "1.0.0",
+  "blockedVersions": []
 }
