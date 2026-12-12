@@ -153,6 +153,88 @@
       "sizeBytes": 1154321656,
       "base": "exe",
       "subfolder": ""
+    },
+    {
+      "id": "mgs1-mc-ar",
+      "name": "تعريب Metal Gear Solid (Master Collection)",
+      "version": "1.0",
+      "credits": "",
+      "description": "تعريب النصوص والقوائم والحوارات.\nفيه أداة MGSM2Fix اللي يحتاجها التعريب، وشاشات البداية تبقى الأصلية. حجمه كبير (3.5 جيجا)، وKLAUS ياخذ نسخة احتياطية من كل ملف يبدّله.",
+      "games": [
+        {
+          "shop": "steam",
+          "objectId": "2131630"
+        }
+      ],
+      "titles": [
+        "METAL GEAR SOLID - Master Collection Version"
+      ],
+      "installMode": "zip",
+      "parts": [
+        {
+          "url": "https://github.com/nnahnosa1438-commits/KLAUS--Launcher/releases/download/ar-2/alldata.bin",
+          "path": "alldata.bin",
+          "sha256": "11eafb536c8cd5256cd8a8e50ba0ebd843694e829bb7f83fe6c1da7fd4f2754f",
+          "sizeBytes": 1607734224
+        },
+        {
+          "url": "https://github.com/nnahnosa1438-commits/KLAUS--Launcher/releases/download/ar-2/alldata.psb.m",
+          "path": "alldata.psb.m",
+          "sha256": "7159d1ab6df8e6ab1e3d75ffa335654f10be9175f011d753548a04db8a58d0b2",
+          "sizeBytes": 245077
+        },
+        {
+          "url": "https://github.com/nnahnosa1438-commits/KLAUS--Launcher/releases/download/ar-2/dlc_usa.bin",
+          "path": "dlc_usa.bin",
+          "sha256": "4a47e3e3165fb78b6536b3fdb316d1dccacbaf6c5438a22500d3e8ebd96da147",
+          "sizeBytes": 1929898208
+        },
+        {
+          "url": "https://github.com/nnahnosa1438-commits/KLAUS--Launcher/releases/download/ar-2/dlc_usa.psb.m",
+          "path": "dlc_usa.psb.m",
+          "sha256": "df4bdcaea9b4792e4434420e3beb0789e9a20e7ddc803c87863a9f08655fdd92",
+          "sizeBytes": 416
+        },
+        {
+          "url": "https://github.com/nnahnosa1438-commits/KLAUS--Launcher/releases/download/ar-2/d3d11.dll",
+          "path": "d3d11.dll",
+          "sha256": "6203c5a0ba1f8c5c77c7c12c33be178a5057063ef1da265eb0a546495c6e6a4e",
+          "sizeBytes": 1178624
+        },
+        {
+          "url": "https://github.com/nnahnosa1438-commits/KLAUS--Launcher/releases/download/ar-2/dinput8.dll",
+          "path": "dinput8.dll",
+          "sha256": "ad5d8d449ce305caf62cb17d8698ebf17e94f9120ee993d0dd85211dfe14f8dd",
+          "sizeBytes": 2376192
+        },
+        {
+          "url": "https://github.com/nnahnosa1438-commits/KLAUS--Launcher/releases/download/ar-2/MGSM2Fix32.asi",
+          "path": "MGSM2Fix32.asi",
+          "sha256": "6608d29823ab1f995ea102972c620ac30c7514142598790a863218c00ce24e6a",
+          "sizeBytes": 2547200
+        },
+        {
+          "url": "https://github.com/nnahnosa1438-commits/KLAUS--Launcher/releases/download/ar-2/MGSM2Fix64.asi",
+          "path": "MGSM2Fix64.asi",
+          "sha256": "40c0bdd2cec67777b948952f7b32ae9322b018c8d37bb53ce044ebb1e98dc56e",
+          "sizeBytes": 2810880
+        },
+        {
+          "url": "https://raw.githubusercontent.com/nnahnosa1438-commits/KLAUS--Launcher/main/patches/mgs1-mc/MGSM2Fix.ini",
+          "path": "MGSM2Fix.ini",
+          "sha256": "b042ee9981a2383c9d766133f202f32cb8cbf9c19f2af1b296699f0e077b4728",
+          "sizeBytes": 3912
+        },
+        {
+          "url": "https://raw.githubusercontent.com/nnahnosa1438-commits/KLAUS--Launcher/main/patches/mgs1-mc/LICENSES-MGSM2Fix.txt",
+          "path": "LICENSES-MGSM2Fix.txt",
+          "sha256": "c8fe2ad52d2fbd073eec7a3f4c940dca009a86367df956dbdcafbc4b7eb46b14",
+          "sizeBytes": 9352
+        }
+      ],
+      "base": "exe",
+      "subfolder": "",
+      "anchor": "alldata.psb.m"
     }
   ]
 }
