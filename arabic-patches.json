@@ -13,7 +13,7 @@
         }
       ],
       "installMode": "zip",
-      "url": "https://github.com/nnahnosa1438-commits/KLAUS--Launcher/releases/download/patches/gta4-complete-ar.zip",
+      "url": "https://raw.githubusercontent.com/nnahnosa1438-commits/KLAUS--Launcher/main/patches/gta4-complete-ar.zip",
       "sha256": "b4ff787a5919ca69764c4f769d55d96fc1a063c239cc038c5c5b9fe58f93abf7",
       "sizeBytes": 45446154,
       "base": "exe",
