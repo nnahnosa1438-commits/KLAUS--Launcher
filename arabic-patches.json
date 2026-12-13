@@ -377,6 +377,28 @@
       "base": "exe",
       "subfolder": "",
       "anchor": "game"
+    },
+    {
+      "id": "rdr2-ar",
+      "name": "تعريب Red Dead Redemption 2",
+      "version": "4.3",
+      "credits": "",
+      "description": "تعريب الحوارات والقوائم والمهام والخط العربي للقصة.\nمهم: يحتاج أداة Lenny's Mod Loader مثبتة في مجلد اللعبة (ملف vfs.asi جنب RDR2.exe). نزّلها من rdr2mods.com وانسخ محتوى مجلد ModLoader لمجلد اللعبة.",
+      "games": [
+        {
+          "shop": "steam",
+          "objectId": "1174180"
+        }
+      ],
+      "titles": [
+        "Red Dead Redemption 2"
+      ],
+      "installMode": "zip",
+      "url": "https://raw.githubusercontent.com/nnahnosa1438-commits/KLAUS--Launcher/main/patches/rdr2-ar.zip",
+      "sha256": "f6eda71ec5fcf80216bd3f88932200e21a42d2ca3f873cf92d3f2c6d0feeaba9",
+      "sizeBytes": 7275919,
+      "base": "exe",
+      "subfolder": ""
     }
   ]
 }
