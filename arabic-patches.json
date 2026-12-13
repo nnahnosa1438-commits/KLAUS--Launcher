@@ -354,6 +354,29 @@
       "base": "root",
       "subfolder": "",
       "anchor": "Gameface/Content/Paks"
+    },
+    {
+      "id": "rdr1-ar",
+      "name": "تعريب Red Dead Redemption",
+      "version": "1.0",
+      "credits": "",
+      "description": "تعريب الواجهة والقوائم والخريطة والتنبيهات والأسلحة والأدوات والحوارات.",
+      "games": [
+        {
+          "shop": "steam",
+          "objectId": "2668510"
+        }
+      ],
+      "titles": [
+        "Red Dead Redemption"
+      ],
+      "installMode": "zip",
+      "url": "https://raw.githubusercontent.com/nnahnosa1438-commits/KLAUS--Launcher/main/patches/rdr1-ar.zip",
+      "sha256": "04a400c1c8dbf0b8d2fd503b029196b933646206010691369ef076ff6109071a",
+      "sizeBytes": 48551979,
+      "base": "exe",
+      "subfolder": "",
+      "anchor": "game"
     }
   ]
 }
