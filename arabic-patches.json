@@ -260,6 +260,29 @@
       "base": "root",
       "subfolder": "",
       "anchor": "Gameface/Content/Paks"
+    },
+    {
+      "id": "gtasa-classic-ar",
+      "name": "تعريب Grand Theft Auto: San Andreas (2004)",
+      "version": "1.0",
+      "credits": "",
+      "description": "تعريب القوائم والنصوص وحوارات القصة كاملة للنسخة الكلاسيكية.\nيشتغل على إصدار اللعبة 1.0 فقط، وما يشتغل على النسخة النهائية (Definitive Edition).",
+      "games": [
+        {
+          "shop": "steam",
+          "objectId": "12120"
+        }
+      ],
+      "titles": [
+        "Grand Theft Auto: San Andreas"
+      ],
+      "installMode": "zip",
+      "url": "https://raw.githubusercontent.com/nnahnosa1438-commits/KLAUS--Launcher/main/patches/gtasa-classic-ar.zip",
+      "sha256": "4aaf78f8f8c42a86cbcc96eff0be30d8fa1ca0e74081aeaa7a47a0d49b804495",
+      "sizeBytes": 366481,
+      "base": "exe",
+      "subfolder": "",
+      "anchor": "models"
     }
   ]
 }
