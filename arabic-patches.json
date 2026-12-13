@@ -236,6 +236,30 @@
       "subfolder": "",
       "anchor": "alldata.psb.m",
       "sizeBytes": 3546804085
+    },
+    {
+      "id": "gtasa-de-ar",
+      "name": "تعريب Grand Theft Auto: San Andreas – The Definitive Edition",
+      "version": "1.0",
+      "credits": "",
+      "description": "تعريب القصة والحوارات والقوائم والمهام والخطوط، متوافق مع تحديث اللعبة 1.112.\nللنسخة النهائية (Definitive Edition) فقط، وما يشتغل على سان أندرياس القديمة.",
+      "games": [
+        {
+          "shop": "steam",
+          "objectId": "1547000"
+        }
+      ],
+      "titles": [
+        "Grand Theft Auto: San Andreas – The Definitive Edition",
+        "Grand Theft Auto: San Andreas - The Definitive Edition"
+      ],
+      "installMode": "zip",
+      "url": "https://raw.githubusercontent.com/nnahnosa1438-commits/KLAUS--Launcher/main/patches/gtasa-de-ar.zip",
+      "sha256": "cb58768103654f23c81eec7360f988c8f75a3bdfaa0b5903f0e0564fc00eb221",
+      "sizeBytes": 17584680,
+      "base": "root",
+      "subfolder": "",
+      "anchor": "Gameface/Content/Paks"
     }
   ]
 }
