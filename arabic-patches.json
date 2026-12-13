@@ -330,6 +330,30 @@
       "base": "root",
       "subfolder": "",
       "anchor": "Gameface/Content/Paks"
+    },
+    {
+      "id": "gta3-de-ar",
+      "name": "تعريب Grand Theft Auto III – The Definitive Edition",
+      "version": "1.0",
+      "credits": "",
+      "description": "تعريب القصة والقوائم والمهام والخطوط، متوافق مع تحديث اللعبة 1.112.\nللنسخة النهائية (Definitive Edition) فقط.",
+      "games": [
+        {
+          "shop": "steam",
+          "objectId": "1546970"
+        }
+      ],
+      "titles": [
+        "Grand Theft Auto III – The Definitive Edition",
+        "Grand Theft Auto III - The Definitive Edition"
+      ],
+      "installMode": "zip",
+      "url": "https://raw.githubusercontent.com/nnahnosa1438-commits/KLAUS--Launcher/main/patches/gta3-de-ar.zip",
+      "sha256": "8decf23876c942f49f8adea2f2d6796ba5a840787115f55efb3bba00a2d85013",
+      "sizeBytes": 18569797,
+      "base": "root",
+      "subfolder": "",
+      "anchor": "Gameface/Content/Paks"
     }
   ]
 }
