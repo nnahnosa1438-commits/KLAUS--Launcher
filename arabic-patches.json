@@ -306,6 +306,30 @@
       "base": "exe",
       "subfolder": "",
       "anchor": "models"
+    },
+    {
+      "id": "gtavc-de-ar",
+      "name": "تعريب Grand Theft Auto: Vice City – The Definitive Edition",
+      "version": "1.0",
+      "credits": "",
+      "description": "تعريب القصة والحوارات والقوائم والمهام والخطوط، متوافق مع تحديث اللعبة 1.112.\nللنسخة النهائية (Definitive Edition) فقط.",
+      "games": [
+        {
+          "shop": "steam",
+          "objectId": "1546990"
+        }
+      ],
+      "titles": [
+        "Grand Theft Auto: Vice City – The Definitive Edition",
+        "Grand Theft Auto: Vice City - The Definitive Edition"
+      ],
+      "installMode": "zip",
+      "url": "https://raw.githubusercontent.com/nnahnosa1438-commits/KLAUS--Launcher/main/patches/gtavc-de-ar.zip",
+      "sha256": "f9b9d941126d1c9a379226ca996655052dee63007a414a58b0bd973d75a10466",
+      "sizeBytes": 17758640,
+      "base": "root",
+      "subfolder": "",
+      "anchor": "Gameface/Content/Paks"
     }
   ]
 }
