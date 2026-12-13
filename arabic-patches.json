@@ -283,6 +283,29 @@
       "base": "exe",
       "subfolder": "",
       "anchor": "models"
+    },
+    {
+      "id": "gtavc-classic-ar",
+      "name": "تعريب Grand Theft Auto: Vice City (2002)",
+      "version": "1.0",
+      "credits": "",
+      "description": "تعريب القوائم والنصوص وحوارات القصة كاملة للنسخة الكلاسيكية، مع SilentPatch وWidescreenFix اللي يحتاجها التعريب على الأجهزة الحديثة.\nيحتاج Microsoft Visual C++ Redistributable 2015-2022، وما يشتغل على النسخة النهائية (Definitive Edition).",
+      "games": [
+        {
+          "shop": "steam",
+          "objectId": "12110"
+        }
+      ],
+      "titles": [
+        "Grand Theft Auto: Vice City"
+      ],
+      "installMode": "zip",
+      "url": "https://raw.githubusercontent.com/nnahnosa1438-commits/KLAUS--Launcher/main/patches/gtavc-classic-ar.zip",
+      "sha256": "cb5312483d57d10965ed885f3b206a5fc297e2c95e7030ab8e349b38ad0792f4",
+      "sizeBytes": 3059600,
+      "base": "exe",
+      "subfolder": "",
+      "anchor": "models"
     }
   ]
 }
