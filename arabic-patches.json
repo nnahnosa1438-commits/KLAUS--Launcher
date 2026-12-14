@@ -399,6 +399,42 @@
       "sizeBytes": 8519233,
       "base": "exe",
       "subfolder": ""
+    },
+    {
+      "id": "mgrr-ar",
+      "name": "تعريب Metal Gear Rising: Revengeance",
+      "version": "1.0",
+      "credits": "",
+      "description": "تعريب القوائم والحوارات والمكالمات والترجمة النصية.\nيستبدل ملف بيانات اللعبة GameData/data000.cpk (حجمه تقريباً 710 ميغا)، وKLAUS ياخذ نسخة احتياطية من الملف الأصلي.",
+      "games": [
+        {
+          "shop": "steam",
+          "objectId": "235460"
+        }
+      ],
+      "titles": [
+        "METAL GEAR RISING: REVENGEANCE"
+      ],
+      "installMode": "zip",
+      "parts": [
+        {
+          "url": "https://github.com/nnahnosa1438-commits/KLAUS--Launcher/releases/download/ar-3/mgrr-ar.zip.001",
+          "path": "mgrr-ar.zip.001",
+          "sha256": "189e1217a2a138302613e0474129e8d08b2d2e27148df29c52ddbcc032df65ca",
+          "sizeBytes": 389021696,
+          "archive": true
+        },
+        {
+          "url": "https://github.com/nnahnosa1438-commits/KLAUS--Launcher/releases/download/ar-3/mgrr-ar.zip.002",
+          "path": "mgrr-ar.zip.002",
+          "sha256": "9272e79c9a7e2cefdcc02b21aa1ab6d38c7790348d5b4de04598746ff326ad86",
+          "sizeBytes": 353954601,
+          "archive": true
+        }
+      ],
+      "base": "root",
+      "subfolder": "",
+      "anchor": "GameData"
     }
   ]
 }
