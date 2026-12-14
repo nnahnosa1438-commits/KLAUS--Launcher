@@ -434,7 +434,8 @@
       ],
       "base": "root",
       "subfolder": "",
-      "anchor": "GameData"
+      "anchor": "GameData",
+      "minAppVersion": "1.0.3"
     }
   ]
 }
