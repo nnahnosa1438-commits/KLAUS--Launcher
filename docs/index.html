@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KLAUS Launcher · ألعابك بالعربي في مكان واحد</title>
+<meta name="description" content="KLAUS Launcher: لانشر ألعاب عربي، يركّب تعريب ألعابك بضغطة، ويتحدّث تلقائياً.">
+<meta name="theme-color" content="#07070b">
+<meta property="og:title" content="KLAUS Launcher">
+<meta property="og:description" content="ألعابك بالعربي في مكان واحد. تعريب بضغطة، وتحديث تلقائي.">
+<meta property="og:image" content="logo.png">
+<link rel="icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#07070b; --bg2:#0d0d14; --card:#12121b; --line:#22222f;
+    --text:#f4f4f8; --muted:#9a9ab0;
+    --a1:#f2187c; --a2:#ff3b47; --a3:#ff8a3d;
+    --grad:linear-gradient(135deg,var(--a1),var(--a2) 55%,var(--a3));
+    --r:18px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:"IBM Plex Sans Arabic",system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+  .grad-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+  /* nav */
+  nav{position:sticky;top:0;z-index:20;background:rgba(7,7,11,.72);backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.05)}
+  nav .wrap{display:flex;align-items:center;gap:28px;height:66px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.3px}
+  .brand img{width:34px;height:34px}
+  .nav-links{display:flex;gap:22px;margin-inline-start:auto;color:var(--muted);font-size:15px}
+  .nav-links a:hover{color:var(--text)}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-weight:600;border-radius:999px;padding:12px 22px;font-size:15px;transition:transform .15s,box-shadow .15s,background .15s;cursor:pointer;border:0;font-family:inherit}
+  .btn-primary{background:var(--grad);color:#fff;box-shadow:0 8px 30px -8px rgba(242,24,124,.65)}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 38px -8px rgba(255,59,71,.75)}
+  .btn-ghost{background:rgba(255,255,255,.06);color:var(--text);border:1px solid var(--line)}
+  .btn-ghost:hover{background:rgba(255,255,255,.1)}
+  .btn svg{width:18px;height:18px;flex:none}
+
+  /* hero */
+  .hero{position:relative;padding:96px 0 80px;text-align:center;overflow:hidden}
+  .hero::before{content:"";position:absolute;inset:-30% -10% auto;height:620px;background:radial-gradient(closest-side,rgba(242,24,124,.30),transparent 70%),radial-gradient(closest-side at 70% 60%,rgba(255,138,61,.20),transparent 70%);filter:blur(30px);z-index:-1}
+  .hero-logo{width:118px;height:118px;margin:0 auto 26px;filter:drop-shadow(0 18px 40px rgba(242,24,124,.45))}
+  .pill{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:var(--muted);border:1px solid var(--line);background:rgba(255,255,255,.03);padding:6px 14px;border-radius:999px;margin-bottom:22px}
+  .pill b{color:var(--text);font-weight:600}
+  .dot{width:8px;height:8px;border-radius:50%;background:#3ddc84;box-shadow:0 0 10px #3ddc84}
+  h1{font-size:clamp(34px,6vw,64px);line-height:1.2;font-weight:700;letter-spacing:-.5px}
+  .lead{color:var(--muted);font-size:clamp(16px,2vw,19px);max-width:640px;margin:18px auto 34px}
+  .cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .cta .btn-primary{padding:16px 30px;font-size:17px}
+  .meta{margin-top:16px;font-size:13px;color:var(--muted)}
+  .meta a{text-decoration:underline;text-underline-offset:3px}
+
+  .stats{display:flex;justify-content:center;gap:clamp(18px,6vw,70px);margin-top:62px;flex-wrap:wrap}
+  .stat strong{display:block;font-size:34px;font-weight:700}
+  .stat span{color:var(--muted);font-size:14px}
+
+  section{padding:84px 0}
+  .eyebrow{font-size:13px;font-weight:600;letter-spacing:1.5px;color:var(--a2);margin-bottom:10px}
+  h2{font-size:clamp(26px,4vw,40px);line-height:1.25;font-weight:700;margin-bottom:12px}
+  .sub{color:var(--muted);max-width:620px;font-size:17px}
+  .head{margin-bottom:42px}
+  .head.center{text-align:center}.head.center .sub{margin:0 auto}
+
+  /* features */
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  @media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:600px){.grid{grid-template-columns:1fr}}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px;transition:border-color .2s,transform .2s}
+  .card:hover{border-color:rgba(242,24,124,.45);transform:translateY(-3px)}
+  .icon{width:46px;height:46px;border-radius:13px;display:grid;place-items:center;background:linear-gradient(135deg,rgba(242,24,124,.18),rgba(255,138,61,.14));border:1px solid rgba(242,24,124,.25);margin-bottom:16px}
+  .icon svg{width:22px;height:22px;stroke:url(#g);}
+  .card h3{font-size:18px;font-weight:600;margin-bottom:6px}
+  .card p{color:var(--muted);font-size:15px}
+  .card.big{grid-column:1/-1;display:grid;grid-template-columns:1.1fr 1fr;gap:28px;align-items:center;padding:34px;background:linear-gradient(135deg,rgba(242,24,124,.10),rgba(255,138,61,.05)),var(--card)}
+  @media(max-width:760px){.card.big{grid-template-columns:1fr;padding:22px}}
+  .card.big>*{min-width:0}
+  .mock{background:#0a0a10;border:1px solid var(--line);border-radius:14px;padding:16px}
+  .mock-row{display:flex;align-items:center;gap:12px;padding:10px;border-radius:10px}
+  .mock-row+.mock-row{margin-top:6px}
+  .mock-row img{width:92px;height:43px;border-radius:7px;object-fit:cover;background:#1a1a24}
+  .mock-row .t{flex:1;font-size:14px;font-weight:500}
+  .tag{font-size:12px;padding:4px 10px;border-radius:999px;background:var(--grad);color:#fff;font-weight:600;white-space:nowrap}
+  .tag.done{background:rgba(61,220,132,.14);color:#3ddc84}
+  .bar{height:6px;border-radius:99px;background:#1c1c28;overflow:hidden;margin-top:6px}
+  .bar i{display:block;height:100%;width:64%;background:var(--grad);border-radius:99px;animation:load 3.5s ease-in-out infinite}
+  @keyframes load{0%{width:8%}70%{width:92%}100%{width:92%}}
+
+  /* games */
+  .games{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px}
+  .game{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:transform .2s,border-color .2s}
+  .game:hover{transform:translateY(-3px);border-color:rgba(242,24,124,.45)}
+  .game img{width:100%;aspect-ratio:460/215;object-fit:cover;display:block;background:#15151f}
+  .game div{padding:11px 13px 13px;font-size:14px;font-weight:500;direction:ltr;text-align:left}
+  .game small{display:block;color:var(--muted);font-weight:400;direction:rtl;text-align:right;margin-top:2px;font-size:12px}
+  .skeleton{height:150px;border-radius:14px;background:linear-gradient(90deg,#12121b,#1a1a26,#12121b);background-size:200% 100%;animation:sh 1.3s infinite}
+  @keyframes sh{to{background-position:-200% 0}}
+
+  /* steps */
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;counter-reset:s}
+  .step{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px;position:relative}
+  .step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--grad);font-weight:700;margin-bottom:14px}
+  .step h3{font-size:17px;margin-bottom:6px}
+  .step p{color:var(--muted);font-size:15px}
+  .step kbd{font-family:inherit;font-size:13px;background:#1c1c28;border:1px solid var(--line);border-radius:6px;padding:1px 7px;color:var(--text)}
+
+  /* community */
+  .community{background:var(--grad);border-radius:26px;padding:52px 36px;text-align:center;position:relative;overflow:hidden}
+  .community h2{color:#fff}
+  .community p{color:rgba(255,255,255,.88);max-width:560px;margin:0 auto 26px;font-size:17px}
+  .community .btn{background:#fff;color:#111}
+  .community .btn:hover{transform:translateY(-2px)}
+
+  footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-size:14px}
+  footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+  footer a:hover{color:var(--text)}
+
+  @media(max-width:720px){.nav-links{display:none}nav .btn{margin-inline-start:auto}.hero{padding:64px 0 56px}section{padding:62px 0}}
+  @media(max-width:600px){.mock{padding:10px}.mock-row{gap:8px;padding:8px}.mock-row img{width:58px;height:27px}.mock-row .t{font-size:12.5px}.tag{font-size:10.5px;padding:3px 8px}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f2187c"/><stop offset="1" stop-color="#ff8a3d"/></linearGradient></defs></svg>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#"><img src="logo.png" alt="">KLAUS Launcher</a>
+    <div class="nav-links">
+      <a href="#features">المزايا</a>
+      <a href="#games">الألعاب المعرّبة</a>
+      <a href="#install">التثبيت</a>
+      <a href="https://discord.gg/ii7" target="_blank" rel="noopener">الديسكورد</a>
+    </div>
+    <a class="btn btn-primary js-download" href="https://github.com/nnahnosa1438-commits/KLAUS--Launcher/releases/latest">تحميل</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <img class="hero-logo" src="logo.png" alt="KLAUS">
+    <div class="pill"><span class="dot"></span>الإصدار <b class="js-version">الأخير</b> متوفر الحين</div>
+    <h1>ألعابك <span class="grad-text">بالعربي</span><br>في مكان واحد</h1>
+    <p class="lead">KLAUS لانشر ألعاب بواجهة عربية، يركّب تعريب ألعابك بضغطة وحدة، ويتحدّث لحاله.</p>
+    <div class="cta">
+      <a class="btn btn-primary js-download" href="https://github.com/nnahnosa1438-commits/KLAUS--Launcher/releases/latest">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 5.5 10.5 4.4v7.1H3V5.5Zm0 13 7.5 1.1v-7H3v5.9Zm8.4 1.2L21 21v-8.4h-9.6v7.1Zm0-15.4v7.2H21V3l-9.6 1.3Z"/></svg>
+        تحميل لويندوز
+      </a>
+      <a class="btn btn-ghost" href="https://discord.gg/ii7" target="_blank" rel="noopener">انضم للديسكورد</a>
+    </div>
+    <p class="meta"><span class="js-size">ويندوز 10 و11 · 64-بت</span> · <a href="https://github.com/nnahnosa1438-commits/KLAUS--Launcher/releases/latest">كل الملفات</a></p>
+
+    <div class="stats">
+      <div class="stat"><strong class="grad-text js-count">15+</strong><span>لعبة معرّبة</span></div>
+      <div class="stat"><strong class="grad-text">ضغطة</strong><span>وحدة لتركيب التعريب</span></div>
+      <div class="stat"><strong class="grad-text">مجاني</strong><span>بالكامل</span></div>
+    </div>
+  </div>
+</header>
+
+<section id="features">
+  <div class="wrap">
+    <div class="head">
+      <div class="eyebrow">المزايا</div>
+      <h2>أكثر من مجرد لانشر</h2>
+      <p class="sub">كل شي يحتاجه اللاعب العربي، بدون برامج ثانية ولا خطوات معقّدة.</p>
+    </div>
+    <div class="grid">
+      <div class="card big">
+        <div>
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div>
+          <h3>تعريب بضغطة وحدة</h3>
+          <p>افتح صفحة اللعبة، واضغط <b style="color:var(--text)">"التعريب متوفر"</b>. KLAUS يحمّل التعريب ويتأكد من سلامته ويركّبه في مكانه الصحيح، ويحتفظ بنسخة من ملفاتك الأصلية عشان ترجع لها متى ما تبي. والتعريبات الجديدة تنضاف عندك بدون ما تحدّث شي.</p>
+        </div>
+        <div class="mock" aria-hidden="true">
+          <div class="mock-row"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1174180/header.jpg" alt=""><span class="t">Red Dead Redemption 2</span><span class="tag done">مُعرّبة ✓</span></div>
+          <div class="mock-row" style="background:#11111a"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/235460/header.jpg" alt=""><div class="t">Metal Gear Rising: Revengeance<div class="bar"><i></i></div></div><span class="tag">جاري التركيب</span></div>
+          <div class="mock-row"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1547000/header.jpg" alt=""><span class="t">GTA: San Andreas – DE</span><span class="tag">التعريب متوفر</span></div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg></div>
+        <h3>يتحدّث لحاله</h3>
+        <p>أي نسخة جديدة تنزل في الخلفية وتتثبّت بضغطة، بدون ما تحمّل شي من جديد.</p>
+      </div>
+      <div class="card">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></div>
+        <h3>آمن على ملفاتك</h3>
+        <p>كل ملف تعريب يُفحص ببصمته قبل التركيب، ولو صار أي خطأ يرجّع ملفاتك الأصلية تلقائياً.</p>
+      </div>
+      <div class="card">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="6"/><path d="M6 12h4M8 10v4M15 11h.01M18 13h.01"/></svg></div>
+        <h3>وضع الشاشة الكبيرة</h3>
+        <p>واجهة مصممة لليد والتلفزيون، تتصفح وتشغّل ألعابك من الكنبة.</p>
+      </div>
+      <div class="card">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+        <h3>نشاطك في Discord</h3>
+        <p>أصحابك يشوفون وش تلعب، مع "يلعب عن طريق KLAUS Launcher".</p>
+      </div>
+      <div class="card">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16M4 12h16M4 19h10"/></svg></div>
+        <h3>واجهة عربية كاملة</h3>
+        <p>من اليمين لليسار، بخط واضح، وكل القوائم بالعربي.</p>
+      </div>
+      <div class="card">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></div>
+        <h3>مكتبة وحدة لألعابك</h3>
+        <p>ألعابك كلها في مكان واحد، تشغّلها وتتابع وقت لعبك من نفس الواجهة.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="games" style="background:var(--bg2)">
+  <div class="wrap">
+    <div class="head">
+      <div class="eyebrow">الألعاب المعرّبة</div>
+      <h2>جاهزة تتعرّب بضغطة</h2>
+      <p class="sub">القائمة تتحدّث تلقائياً. كل لعبة نضيف تعريبها تطلع هنا وفي اللانشر على طول.</p>
+    </div>
+    <div class="games js-games">
+      <div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div>
+    </div>
+  </div>
+</section>
+
+<section id="install">
+  <div class="wrap">
+    <div class="head center">
+      <div class="eyebrow">التثبيت</div>
+      <h2>تبدأ خلال دقيقة</h2>
+    </div>
+    <div class="steps">
+      <div class="step"><h3>حمّل وثبّت</h3><p>اضغط زر التحميل، وشغّل ملف التثبيت.</p></div>
+      <div class="step"><h3>تنبيه الويندوز</h3><p>إذا طلعت لك رسالة <b>Windows protected your PC</b>، اضغط <kbd>More info</kbd> ثم <kbd>Run anyway</kbd>. هذا طبيعي للبرامج الجديدة غير الموقّعة.</p></div>
+      <div class="step"><h3>عرّب ألعابك</h3><p>افتح صفحة لعبتك، واضغط "التعريب متوفر"، وخلاص.</p></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:20px">
+  <div class="wrap">
+    <div class="community">
+      <h2>انضم لمجتمع KLAUS</h2>
+      <p>اطلب تعريب لعبتك، وبلّغ عن المشاكل، وتابع كل جديد أول بأول.</p>
+      <a class="btn" href="https://discord.gg/ii7" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="#5865F2"><path d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.6 1.3a18.4 18.4 0 0 0-5.6 0L8.6 3a19.7 19.7 0 0 0-4.9 1.5C.6 9.1-.3 13.6.1 18.1a19.9 19.9 0 0 0 6 3l1.3-2.1a12.9 12.9 0 0 1-2-1l.5-.4a14.2 14.2 0 0 0 12.2 0l.5.4c-.6.4-1.3.7-2 1l1.3 2.1a19.8 19.8 0 0 0 6-3c.5-5.2-.8-9.7-3.6-13.7ZM8 15.4c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4Zm8 0c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4Z"/></svg>
+        سيرفر الديسكورد
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="brand"><img src="logo.png" alt="" style="width:26px;height:26px">KLAUS Launcher · <span class="js-version-foot">2026</span></div>
+    <div style="display:flex;gap:20px">
+      <a href="https://discord.gg/ii7" target="_blank" rel="noopener">الديسكورد</a>
+      <a href="https://github.com/nnahnosa1438-commits/KLAUS--Launcher/releases" target="_blank" rel="noopener">الإصدارات</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+(() => {
+  const REPO = "nnahnosa1438-commits/KLAUS--Launcher";
+  const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
+  // latest release -> direct setup link + version + size
+  fetch(`https://api.github.com/repos/${REPO}/releases/latest`)
+    .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
+    .then((rel) => {
+      const setup = (rel.assets || []).find((a) => /setup\.exe$/i.test(a.name));
+      const ver = (rel.tag_name || "").replace(/^v/i, "");
+      if (ver) {
+        document.querySelectorAll(".js-version").forEach((el) => (el.textContent = ver));
+        document.querySelector(".js-version-foot").textContent = "v" + ver;
+      }
+      if (setup) {
+        document.querySelectorAll(".js-download").forEach((a) => (a.href = setup.browser_download_url));
+        const mb = Math.round(setup.size / 1048576);
+        document.querySelector(".js-size").textContent = `ويندوز 10 و11 · 64-بت · ${mb} ميغا`;
+      }
+    })
+    .catch(() => {});
+
+  // Arabic patches list, straight from the launcher's manifest
+  const box = document.querySelector(".js-games");
+  fetch(`https://raw.githubusercontent.com/${REPO}/main/arabic-patches.json`, { cache: "no-store" })
+    .then((r) => r.json())
+    .then((d) => {
+      const list = (d.patches || []).filter((p) => (p.games || []).some((g) => g.shop === "steam"));
+      document.querySelector(".js-count").textContent = list.length + "+";
+      box.innerHTML = list
+        .map((p) => {
+          const id = p.games.find((g) => g.shop === "steam").objectId;
+          const name = String(p.name || "").replace(/^تعريب\s*/, "");
+          return `<div class="game"><img loading="lazy" src="https://cdn.cloudflare.steamstatic.com/steam/apps/${esc(id)}/header.jpg" alt=""><div>${esc(name)}<small>تعريب جاهز</small></div></div>`;
+        })
+        .join("");
+    })
+    .catch(() => {
+      box.innerHTML = '<p class="sub">ما قدرنا نحمّل القائمة الحين. جرّب تحدّث الصفحة.</p>';
+    });
+})();
+</script>
+</body>
+</html>
