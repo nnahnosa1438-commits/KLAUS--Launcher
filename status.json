@@ -6,5 +6,6 @@
   "noticeLinkText": "",
   "minVersion": "1.0.0",
   "blockedVersions": [],
-  "verifyHost": "https://discord-bot-gmfo.onrender.com"
+  "verifyHost": "https://discord-bot-gmfo.onrender.com",
+  "requireDiscord": false
 }
