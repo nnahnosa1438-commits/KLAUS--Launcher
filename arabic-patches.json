@@ -436,6 +436,82 @@
       "subfolder": "",
       "anchor": "GameData",
       "minAppVersion": "1.0.0"
+    },
+    {
+      "id": "tlou2-remastered-ar",
+      "name": "تعريب The Last of Us Part II Remastered",
+      "version": "1.0",
+      "credits": "",
+      "description": "تعريب الترجمة النصية بخط عربي. الصوت والشعارات وشاشات التحميل تبقى الأصلية.\nيتركّب كمود في مجلد mods، وما يغيّر ملفات اللعبة الأصلية.",
+      "games": [
+        {
+          "shop": "steam",
+          "objectId": "2531310"
+        }
+      ],
+      "installMode": "zip",
+      "base": "exe",
+      "subfolder": "",
+      "titles": [
+        "The Last of Us™ Part II Remastered",
+        "The Last of Us Part II Remastered"
+      ],
+      "tier": 1,
+      "minAppVersion": "1.0.5",
+      "url": "https://raw.githubusercontent.com/nnahnosa1438-commits/KLAUS--Launcher/main/patches/tlou2-remastered-ar.zip",
+      "sha256": "2402fd294b41de9976cf0458c7c8068bb7a9cbd1179ca3a5daa7b6fc9111ab60",
+      "sizeBytes": 14095136
+    },
+    {
+      "id": "hollow-knight-ar",
+      "name": "تعريب Hollow Knight",
+      "version": "1.1.0",
+      "credits": "",
+      "description": "تعريب كامل للحوارات والقوائم والمذكرات والخريطة بخط عربي. شعار اللعبة وشاشات البداية تبقى الأصلية.\nيشتغل عن طريق BepInEx، وما يغيّر ملفات اللعبة الأصلية. خلّ لغة اللعبة على English.",
+      "games": [
+        {
+          "shop": "steam",
+          "objectId": "367520"
+        }
+      ],
+      "installMode": "zip",
+      "base": "exe",
+      "subfolder": "",
+      "anchor": "hollow_knight_Data",
+      "titles": [
+        "Hollow Knight"
+      ],
+      "tier": 1,
+      "minAppVersion": "1.0.5",
+      "url": "https://raw.githubusercontent.com/nnahnosa1438-commits/KLAUS--Launcher/main/patches/hollow-knight-ar.zip",
+      "sha256": "b362d2ec0c76519db079f494ca26eeeaa029ce53f9de0ddeadebb4134a67af84",
+      "sizeBytes": 2006149
+    },
+    {
+      "id": "silksong-ar",
+      "name": "تعريب Hollow Knight: Silksong",
+      "version": "3.0.2",
+      "credits": "",
+      "description": "تعريب النصوص والقوائم والخطوط. خلّ لغة اللعبة على English عشان يظهر التعريب.\nإذا تحدّثت اللعبة وطلع خلل، شيل التعريب من KLAUS وانتظر تحديث التعريب.",
+      "games": [
+        {
+          "shop": "steam",
+          "objectId": "1030300"
+        }
+      ],
+      "installMode": "zip",
+      "base": "exe",
+      "subfolder": "",
+      "anchor": "Hollow Knight Silksong_Data",
+      "titles": [
+        "Hollow Knight: Silksong",
+        "Hollow Knight Silksong"
+      ],
+      "tier": 1,
+      "minAppVersion": "1.0.5",
+      "url": "https://raw.githubusercontent.com/nnahnosa1438-commits/KLAUS--Launcher/main/patches/silksong-ar.zip",
+      "sha256": "034bc0fb300f75b905dd6d05af480874debb087854cbff03383c5bfc745fd507",
+      "sizeBytes": 34310705
     }
   ]
 }
