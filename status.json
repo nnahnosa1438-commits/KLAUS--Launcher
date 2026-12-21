@@ -7,6 +7,13 @@
   "minVersion": "1.0.0",
   "blockedVersions": [],
   "verifyHost": "https://discord-bot-gmfo.onrender.com",
-  "requireDiscord": true,
-  "keysHost": "https://klaus-keys.klauslauncher.workers.dev"
+  "requireDiscord": false,
+  "keysHost": "https://klaus-keys.klauslauncher.workers.dev",
+  "prices": {
+    "2": 20,
+    "3": 50,
+    "5": 90,
+    "4": 120
+  },
+  "buyLink": "https://discord.gg/ii7"
 }

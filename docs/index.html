@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>KLAUS Launcher · ألعابك بالعربي في مكان واحد</title>
 <meta name="description" content="KLAUS Launcher: لانشر ألعاب عربي، يركّب تعريب ألعابك بضغطة، ويتحدّث تلقائياً.">
-<meta name="theme-color" content="#07070b">
+<meta name="theme-color" content="#050505">
 <meta property="og:title" content="KLAUS Launcher">
 <meta property="og:description" content="ألعابك بالعربي في مكان واحد. تعريب بضغطة، وتحديث تلقائي.">
 <meta property="og:image" content="logo.png">
@@ -15,9 +15,9 @@
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#07070b; --bg2:#0d0d14; --card:#12121b; --line:#22222f;
+    --bg:#050505; --bg2:#0b0b0d; --card:#111114; --line:#232328;
     --text:#f4f4f8; --muted:#9a9ab0;
-    --a1:#f2187c; --a2:#ff3b47; --a3:#ff8a3d;
+    --a1:#ffb3d9; --a2:#ff8fc7; --a3:#ffd6ea; --ink:#1a0610;
     --grad:linear-gradient(135deg,var(--a1),var(--a2) 55%,var(--a3));
     --r:18px;
   }
@@ -36,16 +36,19 @@
   .nav-links{display:flex;gap:22px;margin-inline-start:auto;color:var(--muted);font-size:15px}
   .nav-links a:hover{color:var(--text)}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-weight:600;border-radius:999px;padding:12px 22px;font-size:15px;transition:transform .15s,box-shadow .15s,background .15s;cursor:pointer;border:0;font-family:inherit}
-  .btn-primary{background:var(--grad);color:#fff;box-shadow:0 8px 30px -8px rgba(242,24,124,.65)}
-  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 38px -8px rgba(255,59,71,.75)}
+  .btn-primary{background:var(--grad);color:var(--ink);box-shadow:0 8px 30px -8px rgba(255,143,199,.55)}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 38px -8px rgba(255,143,199,.7)}
   .btn-ghost{background:rgba(255,255,255,.06);color:var(--text);border:1px solid var(--line)}
   .btn-ghost:hover{background:rgba(255,255,255,.1)}
   .btn svg{width:18px;height:18px;flex:none}
 
   /* hero */
   .hero{position:relative;padding:96px 0 80px;text-align:center;overflow:hidden}
-  .hero::before{content:"";position:absolute;inset:-30% -10% auto;height:620px;background:radial-gradient(closest-side,rgba(242,24,124,.30),transparent 70%),radial-gradient(closest-side at 70% 60%,rgba(255,138,61,.20),transparent 70%);filter:blur(30px);z-index:-1}
-  .hero-logo{width:118px;height:118px;margin:0 auto 26px;filter:drop-shadow(0 18px 40px rgba(242,24,124,.45))}
+  .hero::before{content:"";position:absolute;inset:-30% -10% auto;height:620px;background:radial-gradient(closest-side,rgba(210,210,220,.10),transparent 70%),radial-gradient(closest-side at 70% 60%,rgba(255,179,217,.12),transparent 70%);filter:blur(30px);z-index:-1;animation:fog 30s ease-in-out infinite alternate}
+  @keyframes fog{to{transform:translateX(4%) scale(1.08)}}
+  body::after{content:"";position:fixed;inset:0;pointer-events:none;opacity:.05;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+  @media (prefers-reduced-motion:reduce){.hero::before{animation:none}}
+  .hero-logo{width:118px;height:118px;margin:0 auto 26px;filter:drop-shadow(0 18px 40px rgba(255,179,217,.35))}
   .pill{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:var(--muted);border:1px solid var(--line);background:rgba(255,255,255,.03);padding:6px 14px;border-radius:999px;margin-bottom:22px}
   .pill b{color:var(--text);font-weight:600}
   .dot{width:8px;height:8px;border-radius:50%;background:#3ddc84;box-shadow:0 0 10px #3ddc84}
@@ -72,12 +75,12 @@
   @media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}}
   @media(max-width:600px){.grid{grid-template-columns:1fr}}
   .card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px;transition:border-color .2s,transform .2s}
-  .card:hover{border-color:rgba(242,24,124,.45);transform:translateY(-3px)}
-  .icon{width:46px;height:46px;border-radius:13px;display:grid;place-items:center;background:linear-gradient(135deg,rgba(242,24,124,.18),rgba(255,138,61,.14));border:1px solid rgba(242,24,124,.25);margin-bottom:16px}
+  .card:hover{border-color:rgba(255,179,217,.45);transform:translateY(-3px)}
+  .icon{width:46px;height:46px;border-radius:13px;display:grid;place-items:center;background:rgba(255,179,217,.1);border:1px solid rgba(255,179,217,.25);margin-bottom:16px}
   .icon svg{width:22px;height:22px;stroke:url(#g);}
   .card h3{font-size:18px;font-weight:600;margin-bottom:6px}
   .card p{color:var(--muted);font-size:15px}
-  .card.big{grid-column:1/-1;display:grid;grid-template-columns:1.1fr 1fr;gap:28px;align-items:center;padding:34px;background:linear-gradient(135deg,rgba(242,24,124,.10),rgba(255,138,61,.05)),var(--card)}
+  .card.big{grid-column:1/-1;display:grid;grid-template-columns:1.1fr 1fr;gap:28px;align-items:center;padding:34px;background:linear-gradient(135deg,rgba(255,179,217,.08),rgba(255,255,255,.02)),var(--card)}
   @media(max-width:760px){.card.big{grid-template-columns:1fr;padding:22px}}
   .card.big>*{min-width:0}
   .mock{background:#0a0a10;border:1px solid var(--line);border-radius:14px;padding:16px}
@@ -85,7 +88,7 @@
   .mock-row+.mock-row{margin-top:6px}
   .mock-row img{width:92px;height:43px;border-radius:7px;object-fit:cover;background:#1a1a24}
   .mock-row .t{flex:1;font-size:14px;font-weight:500}
-  .tag{font-size:12px;padding:4px 10px;border-radius:999px;background:var(--grad);color:#fff;font-weight:600;white-space:nowrap}
+  .tag{font-size:12px;padding:4px 10px;border-radius:999px;background:var(--grad);color:var(--ink);font-weight:600;white-space:nowrap}
   .tag.done{background:rgba(61,220,132,.14);color:#3ddc84}
   .bar{height:6px;border-radius:99px;background:#1c1c28;overflow:hidden;margin-top:6px}
   .bar i{display:block;height:100%;width:64%;background:var(--grad);border-radius:99px;animation:load 3.5s ease-in-out infinite}
@@ -94,7 +97,24 @@
   /* games */
   .games{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px}
   .game{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:transform .2s,border-color .2s}
-  .game:hover{transform:translateY(-3px);border-color:rgba(242,24,124,.45)}
+  .game{position:relative}
+  .game:hover{transform:translateY(-3px);border-color:rgba(255,179,217,.45)}
+  .prem{position:absolute;top:8px;left:8px;display:inline-flex;align-items:center;gap:4px;padding:3px 8px;border-radius:999px;background:linear-gradient(135deg,#ffd1e8,#ff9ecf);color:var(--ink);font-size:10px;font-weight:800;letter-spacing:.08em;direction:ltr}
+
+  /* plans */
+  .plans{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  @media(max-width:900px){.plans{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:520px){.plans{grid-template-columns:1fr}}
+  .plan{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px;display:flex;flex-direction:column;gap:10px;transition:transform .2s,border-color .2s}
+  .plan:hover{transform:translateY(-4px);border-color:rgba(255,179,217,.5)}
+  .plan.best{border-color:var(--a1);box-shadow:0 0 0 1px var(--a1),0 20px 50px -20px rgba(255,179,217,.45)}
+  .plan h3{font-size:18px}
+  .plan .len{color:var(--muted);font-size:14px}
+  .plan .price{font-size:34px;font-weight:700}
+  .plan .price small{font-size:15px;color:var(--muted);font-weight:500}
+  .plan ul{list-style:none;display:flex;flex-direction:column;gap:6px;font-size:14px;color:var(--muted);flex:1}
+  .plan li::before{content:"✓ ";color:var(--a1);font-weight:700}
+  .plan .btn{margin-top:6px}
   .game img{width:100%;aspect-ratio:460/215;object-fit:cover;display:block;background:#15151f}
   .game div{padding:11px 13px 13px;font-size:14px;font-weight:500;direction:ltr;text-align:left}
   .game small{display:block;color:var(--muted);font-weight:400;direction:rtl;text-align:right;margin-top:2px;font-size:12px}
@@ -104,15 +124,15 @@
   /* steps */
   .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;counter-reset:s}
   .step{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px;position:relative}
-  .step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--grad);font-weight:700;margin-bottom:14px}
+  .step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--grad);color:var(--ink);font-weight:700;margin-bottom:14px}
   .step h3{font-size:17px;margin-bottom:6px}
   .step p{color:var(--muted);font-size:15px}
   .step kbd{font-family:inherit;font-size:13px;background:#1c1c28;border:1px solid var(--line);border-radius:6px;padding:1px 7px;color:var(--text)}
 
   /* community */
   .community{background:var(--grad);border-radius:26px;padding:52px 36px;text-align:center;position:relative;overflow:hidden}
-  .community h2{color:#fff}
-  .community p{color:rgba(255,255,255,.88);max-width:560px;margin:0 auto 26px;font-size:17px}
+  .community h2{color:var(--ink)}
+  .community p{color:rgba(26,6,16,.8);max-width:560px;margin:0 auto 26px;font-size:17px}
   .community .btn{background:#fff;color:#111}
   .community .btn:hover{transform:translateY(-2px)}
 
@@ -125,7 +145,7 @@
 </style>
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f2187c"/><stop offset="1" stop-color="#ff8a3d"/></linearGradient></defs></svg>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffb3d9"/><stop offset="1" stop-color="#ffd6ea"/></linearGradient></defs></svg>
 
 <nav>
   <div class="wrap">
@@ -133,6 +153,7 @@
     <div class="nav-links">
       <a href="#features">المزايا</a>
       <a href="#games">الألعاب المعرّبة</a>
+      <a href="#plans">الباقات</a>
       <a href="#install">التثبيت</a>
       <a href="https://discord.gg/ii7" target="_blank" rel="noopener">الديسكورد</a>
     </div>
@@ -158,7 +179,7 @@
     <div class="stats">
       <div class="stat"><strong class="grad-text js-count">15+</strong><span>لعبة معرّبة</span></div>
       <div class="stat"><strong class="grad-text">ضغطة</strong><span>وحدة لتركيب التعريب</span></div>
-      <div class="stat"><strong class="grad-text">مجاني</strong><span>بالكامل</span></div>
+      <div class="stat"><strong class="grad-text">PREMIUM</strong><span>اشتراك يفتح كل التعريبات</span></div>
     </div>
   </div>
 </header>
@@ -213,6 +234,21 @@
         <h3>مكتبة وحدة لألعابك</h3>
         <p>ألعابك كلها في مكان واحد، تشغّلها وتتابع وقت لعبك من نفس الواجهة.</p>
       </div>
+      <div class="card">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></div>
+        <h3>تحسين الأداء ⚡</h3>
+        <p>زر واحد للمشتركين يجهّز ويندوز للألعاب، وكل شي يرجع بزر الإرجاع. ما نحذف شي من جهازك.</p>
+      </div>
+      <div class="card">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="6"/><circle cx="8" cy="12" r="2"/><path d="M15 11h.01M18 13h.01"/></svg></div>
+        <h3>فحص اليد</h3>
+        <p>شبّك يد PS أو Xbox، وتشوف كل زر وعصا تتحرك قدامك على الشاشة.</p>
+      </div>
+      <div class="card">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></div>
+        <h3>حسابك بإيميلك</h3>
+        <p>سجّل بإيميلك، ويوصلك رمز تأكيد على Gmail، وتدخل على طول.</p>
+      </div>
     </div>
   </div>
 </section>
@@ -230,6 +266,22 @@
   </div>
 </section>
 
+<section id="plans">
+  <div class="wrap">
+    <div class="head center">
+      <div class="eyebrow">الباقات</div>
+      <h2>اشتراك KLAUS <span class="grad-text">PREMIUM</span></h2>
+      <p class="sub">كل الباقات تفتح كل التعريبات وتحسين الأداء. الفرق بس في المدة.</p>
+    </div>
+    <div class="plans">
+      <div class="plan"><h3>KLAUS Premium</h3><span class="len">شهر</span><div class="price"><span class="js-price" data-tier="2">20</span> <small>ريال</small></div><ul><li>كل التعريبات العربية</li><li>تحسين الأداء ⚡</li><li>شارة المشترك 👑</li></ul><a class="btn btn-ghost js-buy" href="https://discord.gg/ii7" target="_blank" rel="noopener">اشترك</a></div>
+      <div class="plan"><h3>KLAUS Pro</h3><span class="len">3 شهور</span><div class="price"><span class="js-price" data-tier="3">50</span> <small>ريال</small></div><ul><li>كل التعريبات العربية</li><li>تحسين الأداء ⚡</li><li>شارة المشترك 👑</li></ul><a class="btn btn-ghost js-buy" href="https://discord.gg/ii7" target="_blank" rel="noopener">اشترك</a></div>
+      <div class="plan"><h3>KLAUS Elite</h3><span class="len">6 شهور</span><div class="price"><span class="js-price" data-tier="5">90</span> <small>ريال</small></div><ul><li>كل التعريبات العربية</li><li>تحسين الأداء ⚡</li><li>شارة المشترك 👑</li><li>التعريبات الجديدة أول بأول</li></ul><a class="btn btn-ghost js-buy" href="https://discord.gg/ii7" target="_blank" rel="noopener">اشترك</a></div>
+      <div class="plan best"><h3>KLAUS Ultimate</h3><span class="len">سنة</span><div class="price"><span class="js-price" data-tier="4">120</span> <small>ريال</small></div><ul><li>كل التعريبات العربية</li><li>تحسين الأداء ⚡</li><li>شارة المشترك 👑</li><li>التعريبات الجديدة أول بأول</li><li>تطلب التعريب الجاي 🗳️</li></ul><a class="btn btn-primary js-buy" href="https://discord.gg/ii7" target="_blank" rel="noopener">اشترك</a></div>
+    </div>
+  </div>
+</section>
+
 <section id="install">
   <div class="wrap">
     <div class="head center">
@@ -239,7 +291,8 @@
     <div class="steps">
       <div class="step"><h3>حمّل وثبّت</h3><p>اضغط زر التحميل، وشغّل ملف التثبيت.</p></div>
       <div class="step"><h3>تنبيه الويندوز</h3><p>إذا طلعت لك رسالة <b>Windows protected your PC</b>، اضغط <kbd>More info</kbd> ثم <kbd>Run anyway</kbd>. هذا طبيعي للبرامج الجديدة غير الموقّعة.</p></div>
-      <div class="step"><h3>عرّب ألعابك</h3><p>افتح صفحة لعبتك، واضغط "التعريب متوفر"، وخلاص.</p></div>
+      <div class="step"><h3>سجّل حسابك</h3><p>سوّ حساب بإيميلك، وحط رمز التأكيد اللي يوصلك على Gmail.</p></div>
+      <div class="step"><h3>عرّب ألعابك</h3><p>افتح <b>الألعاب المعرّبة</b> في اللانشر، واختار لعبتك، واضغط "التعريب متوفر".</p></div>
     </div>
   </div>
 </section>
@@ -301,13 +354,29 @@
         .map((p) => {
           const id = p.games.find((g) => g.shop === "steam").objectId;
           const name = String(p.name || "").replace(/^تعريب\s*/, "");
-          return `<div class="game"><img loading="lazy" src="https://cdn.cloudflare.steamstatic.com/steam/apps/${esc(id)}/header.jpg" alt=""><div>${esc(name)}<small>تعريب جاهز</small></div></div>`;
+          const prem = Number(p.tier) > 0 ? '<span class="prem">★ PREMIUM</span>' : "";
+          return `<div class="game">${prem}<img loading="lazy" src="https://cdn.cloudflare.steamstatic.com/steam/apps/${esc(id)}/header.jpg" alt=""><div>${esc(name)}<small>تعريب جاهز</small></div></div>`;
         })
         .join("");
     })
     .catch(() => {
       box.innerHTML = '<p class="sub">ما قدرنا نحمّل القائمة الحين. جرّب تحدّث الصفحة.</p>';
     });
+
+  // Plan prices and the "buy" link come from status.json (same as the launcher).
+  fetch(`https://raw.githubusercontent.com/${REPO}/main/status.json`, { cache: "no-store" })
+    .then((r) => r.json())
+    .then((st) => {
+      const prices = st && typeof st.prices === "object" ? st.prices : {};
+      document.querySelectorAll(".js-price").forEach((el) => {
+        const v = prices[el.dataset.tier];
+        if (typeof v === "number") el.textContent = v;
+      });
+      if (typeof st.buyLink === "string" && /^https:\/\//.test(st.buyLink)) {
+        document.querySelectorAll(".js-buy").forEach((a) => (a.href = st.buyLink));
+      }
+    })
+    .catch(() => {});
 })();
 </script>
 </body>
