@@ -21,7 +21,9 @@
       "titles": [
         "Grand Theft Auto IV: The Complete Edition",
         "Grand Theft Auto IV: Complete Edition"
-      ]
+      ],
+      "tier": 1,
+      "minAppVersion": "1.0.5"
     },
     {
       "id": "mgs3-mc-ar",
@@ -52,7 +54,9 @@
       ],
       "titles": [
         "METAL GEAR SOLID 3: Snake Eater - Master Collection Version"
-      ]
+      ],
+      "tier": 1,
+      "minAppVersion": "1.0.5"
     },
     {
       "id": "mgsdelta-ar",
@@ -75,7 +79,9 @@
       "titles": [
         "METAL GEAR SOLID Δ: SNAKE EATER",
         "METAL GEAR SOLID DELTA: SNAKE EATER"
-      ]
+      ],
+      "tier": 1,
+      "minAppVersion": "1.0.5"
     },
     {
       "id": "mgs4-mc-ar",
@@ -99,7 +105,9 @@
       "titles": [
         "METAL GEAR SOLID 4: Guns of the Patriots - Master Collection Version",
         "METAL GEAR SOLID 4: Guns of the Patriots"
-      ]
+      ],
+      "tier": 1,
+      "minAppVersion": "1.0.5"
     },
     {
       "id": "mgs2-mc-ar",
@@ -130,7 +138,9 @@
           "githubRepo": "ShizCalev/MGSHDFix",
           "assetPattern": "^MGSHDFix_[\\d.]+\\.zip$"
         }
-      ]
+      ],
+      "tier": 1,
+      "minAppVersion": "1.0.5"
     },
     {
       "id": "mgspw-mc-ar",
@@ -152,7 +162,9 @@
       "sha256": "98ed09b4e55285f37f9b565779a148228ed295a4e3c42a55f87d94e1e38c08a6",
       "sizeBytes": 1154321656,
       "base": "exe",
-      "subfolder": ""
+      "subfolder": "",
+      "tier": 1,
+      "minAppVersion": "1.0.5"
     },
     {
       "id": "mgs1-mc-ar",
@@ -235,7 +247,9 @@
       "base": "exe",
       "subfolder": "",
       "anchor": "alldata.psb.m",
-      "sizeBytes": 3546804085
+      "sizeBytes": 3546804085,
+      "tier": 1,
+      "minAppVersion": "1.0.5"
     },
     {
       "id": "gtasa-de-ar",
@@ -259,7 +273,9 @@
       "sizeBytes": 17584680,
       "base": "root",
       "subfolder": "",
-      "anchor": "Gameface/Content/Paks"
+      "anchor": "Gameface/Content/Paks",
+      "tier": 1,
+      "minAppVersion": "1.0.5"
     },
     {
       "id": "gtasa-classic-ar",
@@ -282,7 +298,9 @@
       "sizeBytes": 366481,
       "base": "exe",
       "subfolder": "",
-      "anchor": "models"
+      "anchor": "models",
+      "tier": 1,
+      "minAppVersion": "1.0.5"
     },
     {
       "id": "gtavc-classic-ar",
@@ -305,7 +323,9 @@
       "sizeBytes": 3059600,
       "base": "exe",
       "subfolder": "",
-      "anchor": "models"
+      "anchor": "models",
+      "tier": 1,
+      "minAppVersion": "1.0.5"
     },
     {
       "id": "gtavc-de-ar",
@@ -329,7 +349,9 @@
       "sizeBytes": 17758640,
       "base": "root",
       "subfolder": "",
-      "anchor": "Gameface/Content/Paks"
+      "anchor": "Gameface/Content/Paks",
+      "tier": 1,
+      "minAppVersion": "1.0.5"
     },
     {
       "id": "gta3-de-ar",
@@ -353,7 +375,9 @@
       "sizeBytes": 18569797,
       "base": "root",
       "subfolder": "",
-      "anchor": "Gameface/Content/Paks"
+      "anchor": "Gameface/Content/Paks",
+      "tier": 1,
+      "minAppVersion": "1.0.5"
     },
     {
       "id": "rdr1-ar",
@@ -376,7 +400,9 @@
       "sizeBytes": 48551979,
       "base": "exe",
       "subfolder": "",
-      "anchor": "game"
+      "anchor": "game",
+      "tier": 1,
+      "minAppVersion": "1.0.5"
     },
     {
       "id": "rdr2-ar",
@@ -398,7 +424,9 @@
       "sha256": "cd292d031f0efb84c421da275b679017146bbe1375a652ad5fb679d712fcf501",
       "sizeBytes": 8519233,
       "base": "exe",
-      "subfolder": ""
+      "subfolder": "",
+      "tier": 1,
+      "minAppVersion": "1.0.5"
     },
     {
       "id": "mgrr-ar",
@@ -435,7 +463,8 @@
       "base": "root",
       "subfolder": "",
       "anchor": "GameData",
-      "minAppVersion": "1.0.0"
+      "minAppVersion": "1.0.5",
+      "tier": 1
     },
     {
       "id": "tlou2-remastered-ar",
