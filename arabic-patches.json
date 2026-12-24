@@ -569,6 +569,31 @@
       "url": "https://raw.githubusercontent.com/nnahnosa1438-commits/KLAUS--Launcher/main/patches/ff7-remake-ar.zip",
       "sha256": "6b39f799b39d4e0ef6dde48c5f5acba90fcfba502b225ff9c53825994ec5c4a4",
       "sizeBytes": 2403268
+    },
+    {
+      "id": "subnautica-ar",
+      "name": "تعريب Subnautica",
+      "version": "4",
+      "credits": "aboodedc",
+      "description": "تعريب القوائم والنصوص والواجهة بخط عربي.\nبعد التركيب: افتح اللعبة، وادخل Options، واختر اللغة Arabic، واضغط Apply.",
+      "games": [
+        {
+          "shop": "steam",
+          "objectId": "264710"
+        }
+      ],
+      "installMode": "zip",
+      "base": "exe",
+      "subfolder": "",
+      "anchor": "Subnautica_Data",
+      "titles": [
+        "Subnautica"
+      ],
+      "tier": 0,
+      "minAppVersion": "1.0.5",
+      "url": "https://raw.githubusercontent.com/nnahnosa1438-commits/KLAUS--Launcher/main/patches/subnautica-ar.zip",
+      "sha256": "0c3ed831ebfbab30d023352e3ba07b77697b1c787f572e0ee19fd0c504be6a61",
+      "sizeBytes": 14691905
     }
   ]
 }
