@@ -371,9 +371,22 @@
     })
     .catch(() => {});
 
-  // Steam picture, with Steam's newer image host as a fallback
-  const img = (id) =>
-    `<img loading="lazy" src="https://cdn.cloudflare.steamstatic.com/steam/apps/${esc(id)}/header.jpg" data-alt="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/${esc(id)}/header.jpg" onerror="if(this.dataset.alt){this.src=this.dataset.alt;this.dataset.alt=''}else{this.style.visibility='hidden'}" alt="">`;
+  // Newer Steam games keep their picture in a hashed folder, so it has to be
+  // written out. Every other game uses the plain address.
+  const HASHED = {
+    2492670: "458033bb7aad4e6b8a61af0f7798d23db2683864/header.jpg",
+    2492660: "10e02aa27ee50aadd8be3e0fbd45badf17ce5234/header.jpg",
+  };
+  const NEW_HOST = "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/";
+  const img = (id) => {
+    const first = HASHED[id]
+      ? `${NEW_HOST}${esc(id)}/${HASHED[id]}`
+      : `https://cdn.cloudflare.steamstatic.com/steam/apps/${esc(id)}/header.jpg`;
+    const second = HASHED[id]
+      ? first.replace("shared.akamai.", "shared.fastly.")
+      : `${NEW_HOST}${esc(id)}/header.jpg`;
+    return `<img loading="lazy" src="${first}" data-alt="${second}" onerror="if(this.dataset.alt){this.src=this.dataset.alt;this.dataset.alt=''}else{this.style.visibility='hidden'}" alt="">`;
+  };
 
   // Arabic patches list, straight from the launcher's manifest
   const box = document.querySelector(".js-games");
