@@ -541,6 +541,34 @@
       "url": "https://raw.githubusercontent.com/nnahnosa1438-commits/KLAUS--Launcher/main/patches/silksong-ar.zip",
       "sha256": "034bc0fb300f75b905dd6d05af480874debb087854cbff03383c5bfc745fd507",
       "sizeBytes": 34310705
+    },
+    {
+      "id": "ff7-remake-ar",
+      "name": "تعريب Final Fantasy VII Remake Intergrade",
+      "version": "1.0",
+      "credits": "zxsoszx",
+      "description": "تعريب الحوارات والقوائم والواجهة بخط عربي. خلّ لغة النصوص في اللعبة على English عشان يظهر التعريب.\nينضاف كملف مستقل وما يغيّر ملفات اللعبة الأصلية.",
+      "games": [
+        {
+          "shop": "steam",
+          "objectId": "1462040"
+        }
+      ],
+      "installMode": "zip",
+      "base": "root",
+      "subfolder": "",
+      "anchor": "End/Content/Paks",
+      "titles": [
+        "FINAL FANTASY VII REMAKE INTERGRADE",
+        "Final Fantasy VII Remake Intergrade",
+        "FINAL FANTASY VII REMAKE",
+        "Final Fantasy VII Remake"
+      ],
+      "tier": 1,
+      "minAppVersion": "1.0.5",
+      "url": "https://raw.githubusercontent.com/nnahnosa1438-commits/KLAUS--Launcher/main/patches/ff7-remake-ar.zip",
+      "sha256": "6b39f799b39d4e0ef6dde48c5f5acba90fcfba502b225ff9c53825994ec5c4a4",
+      "sizeBytes": 2403268
     }
   ]
 }
