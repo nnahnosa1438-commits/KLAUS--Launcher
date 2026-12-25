@@ -15,5 +15,15 @@
     "5": 90,
     "4": 120
   },
-  "buyLink": "https://discord.gg/ii7"
+  "buyLink": "https://discord.gg/ii7",
+  "lockedGames": [
+    {
+      "shop": "steam",
+      "objectId": "3764200"
+    },
+    {
+      "shop": "steam",
+      "objectId": "1636440"
+    }
+  ]
 }
