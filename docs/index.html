@@ -106,7 +106,6 @@
   .game{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:transform .2s,border-color .2s}
   .game{position:relative}
   .game:hover{transform:translateY(-3px);border-color:rgba(255,179,217,.45)}
-  .prem{position:absolute;top:8px;left:8px;display:inline-flex;align-items:center;gap:4px;padding:3px 8px;border-radius:999px;background:linear-gradient(135deg,#ffd1e8,#ff9ecf);color:var(--ink);font-size:10px;font-weight:800;letter-spacing:.08em;direction:ltr}
 
   /* plans */
   .plans{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
@@ -401,9 +400,8 @@
         .map((p, i) => {
           const id = p.games.find((g) => g.shop === "steam").objectId;
           const name = String(p.name || "").replace(/^تعريب\s*/, "");
-          const prem = Number(p.tier) > 0 ? '<span class="prem">★ PREMIUM</span>' : "";
           const isNew = i < 3 ? '<span class="new">جديد</span>' : "";
-          return `<div class="game">${prem}${isNew}${img(id)}<div>${esc(name)}<small>تعريب جاهز</small></div></div>`;
+          return `<div class="game">${isNew}${img(id)}<div>${esc(name)}<small>تعريب جاهز</small></div></div>`;
         })
         .join("");
     })
