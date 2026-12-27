@@ -17,6 +17,15 @@
       "uploadDate": "2026-12-27T00:00:00.000Z",
       "fileSize": "2.59 GB",
       "platform": "Sony Playstation 2"
+    },
+    {
+      "title": "Midnight Club 3: DUB Edition",
+      "uris": [
+        "https://github.com/nnahnosa1438-commits/klaus-games/releases/download/ps2/New.Text.Document.txt"
+      ],
+      "uploadDate": "2026-12-27T00:00:00.000Z",
+      "fileSize": "118 B",
+      "platform": "Sony Playstation 2"
     }
   ]
 }
