@@ -17612,6 +17612,15 @@
       ],
       "uploadDate": null,
       "fileSize": "3.3 GB"
+    },
+    {
+      "title": "Manhunt",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/slus-208.27.-manhunt-pt-br-dvd-iso-ps-2/SLUS_208.27.Manhunt%20PT-BR%20DVD%20ISO%20PS2.iso"
+      ],
+      "uploadDate": null,
+      "fileSize": "4.4 GB"
     }
   ]
 }
