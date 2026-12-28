@@ -19097,7 +19097,18 @@
         "https://archive.org/download/sony_playstation2_z/Zapper%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "438.7 MB"
+      "fileSize": "438.7 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Zapper",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-z-redump-collection/Zapper%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "358.1 MB"
     },
     {
       "title": "Zatch Bell! Mamodo Battles",
@@ -19106,7 +19117,18 @@
         "https://archive.org/download/sony_playstation2_z/Zatch%20Bell%21%20Mamodo%20Battles%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "375.3 MB"
+      "fileSize": "375.3 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Zatch Bell! Mamodo Battles",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-z-redump-collection/Zatch%20Bell%21%20Mamodo%20Battles%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "455.6 MB"
     },
     {
       "title": "Zatch Bell! Mamodo Fury",
@@ -19115,7 +19137,18 @@
         "https://archive.org/download/sony_playstation2_z/Zatch%20Bell%21%20Mamodo%20Fury%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "1016.6 MB"
+      "fileSize": "1016.6 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Zatch Bell! Mamodo Fury",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-z-redump-collection/Zatch%20Bell%21%20Mamodo%20Fury%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "868.9 MB"
     },
     {
       "title": "Zathura",
@@ -19124,7 +19157,18 @@
         "https://archive.org/download/sony_playstation2_z/Zathura%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "790.2 MB"
+      "fileSize": "790.2 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Zathura",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-z-redump-collection/Zathura%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "763.6 MB"
     },
     {
       "title": "Zombie Attack",
@@ -19178,6 +19222,17 @@
         "https://archive.org/download/sony_playstation2_z/Zone%20of%20the%20Enders%20%28USA%29.zip"
       ],
       "uploadDate": null,
+      "fileSize": "1.5 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Zone of the Enders",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-z-redump-collection/Zone%20of%20the%20Enders%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
       "fileSize": "1.5 GB"
     },
     {
@@ -19187,7 +19242,18 @@
         "https://archive.org/download/sony_playstation2_z/Zone%20of%20the%20Enders%20-%20The%202nd%20Runner%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "1.8 GB"
+      "fileSize": "1.8 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Zone of the Enders: The 2nd Runner",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-z-redump-collection/Zone%20of%20the%20Enders%20-%20The%202nd%20Runner%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "1.7 GB"
     },
     {
       "title": "Zoo Puzzle",
