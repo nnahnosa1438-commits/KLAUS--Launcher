@@ -1,31 +1,13 @@
 {
-  "name": "KLAUS Custom Source",
   "downloads": [
     {
-      "title": "حرامي سيارات",
+      "title": "Need for Speed: Underground 2",
+      "platform": "Sony Playstation 2",
       "uris": [
-        "https://github.com/nnahnosa1438-commits/klaus-games/releases/download/ps2/New.Text.Document.txt"
+        "https://romsfun.com/download/need-for-speed-underground-2-54135-14795/4"
       ],
-      "uploadDate": "2026-12-16T00:00:00.000Z",
-      "fileSize": "199.2 GB"
-    },
-    {
-      "title": "Midnight Club 3: DUB Edition",
-      "uris": [
-        "magnet:?xt=urn:btih:43a04f9c665af8bdceda6ebc631cdf34f73a75b5&xt=urn:btmh:12207cb6bc5d1bf85dcc391e0ae0bd6606ff2c608073939176825834e980e58b2ef5&dn=Midnight%20Club%203%20-%20DUB%20Edition%20%28USA%29%20%5BSLUS-21029%5D.7z&xl=2782616610&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce"
-      ],
-      "uploadDate": "2026-12-27T00:00:00.000Z",
-      "fileSize": "2.59 GB",
-      "platform": "Sony Playstation 2"
-    },
-    {
-      "title": "Midnight Club 3: DUB Edition",
-      "uris": [
-        "https://github.com/nnahnosa1438-commits/klaus-games/releases/download/ps2/New.Text.Document.txt"
-      ],
-      "uploadDate": "2026-12-27T00:00:00.000Z",
-      "fileSize": "118 B",
-      "platform": "Sony Playstation 2"
+      "uploadDate": null,
+      "fileSize": "2.86 GB"
     }
   ]
 }
