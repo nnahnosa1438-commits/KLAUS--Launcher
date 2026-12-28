@@ -1459,15 +1459,6 @@
       "fileSize": "1.4 GB"
     },
     {
-      "title": "Exclusive PlayStation 2 Summer Sample Disc",
-      "platform": "Sony Playstation 2",
-      "uris": [
-        "https://archive.org/download/sony_playstation2_e/Exclusive%20PlayStation%202%20Summer%20Sample%20Disc%20%28Australia%29.zip"
-      ],
-      "uploadDate": null,
-      "fileSize": "3.0 GB"
-    },
-    {
       "title": "Extermination",
       "platform": "Sony Playstation 2",
       "uris": [
@@ -1522,15 +1513,6 @@
       "fileSize": "1.2 GB"
     },
     {
-      "title": "EyeToy Special Demo",
-      "platform": "Sony Playstation 2",
-      "uris": [
-        "https://archive.org/download/sony_playstation2_e/EyeToy%20Special%20Demo%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip"
-      ],
-      "uploadDate": null,
-      "fileSize": "635.3 MB"
-    },
-    {
       "title": "EyeToy: Antigrav",
       "platform": "Sony Playstation 2",
       "uris": [
@@ -1538,15 +1520,6 @@
       ],
       "uploadDate": null,
       "fileSize": "962.5 MB"
-    },
-    {
-      "title": "EyeToy: Antigrav + SpyToy Demo",
-      "platform": "Sony Playstation 2",
-      "uris": [
-        "https://archive.org/download/sony_playstation2_e/EyeToy%20-%20Antigrav%20%2B%20SpyToy%20Demo%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip"
-      ],
-      "uploadDate": null,
-      "fileSize": "3.1 GB"
     },
     {
       "title": "EyeToy: Chat",
