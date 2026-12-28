@@ -13705,7 +13705,18 @@
         "https://archive.org/download/sony_playstation2_c/Crazy%20Frog%20Arcade%20Racer%20%28USA%29%20%28En%2CFr%2CEs%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "439.7 MB"
+      "fileSize": "439.7 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Crazy Frog Arcade Racer",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-c-redump-collection/Crazy%20Frog%20Arcade%20Racer%20%28USA%29%20%28En%2CFr%2CEs%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "371.1 MB"
     },
     {
       "title": "Crazy Frog Racer",
@@ -13750,7 +13761,18 @@
         "https://archive.org/download/sony_playstation2_c/Crazy%20Taxi%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "93.1 MB"
+      "fileSize": "93.1 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Crazy Taxi",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-c-redump-collection/Crazy%20Taxi%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "70.4 MB"
     },
     {
       "title": "Crescent Suzuki Racing",
@@ -13813,6 +13835,17 @@
         "https://archive.org/download/sony_playstation2_c/Crimson%20Sea%202%20%28USA%29.zip"
       ],
       "uploadDate": null,
+      "fileSize": "3.6 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Crimson Sea 2",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-c-redump-collection/Crimson%20Sea%202%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
       "fileSize": "3.6 GB"
     },
     {
@@ -13821,6 +13854,17 @@
       "uris": [
         "https://archive.org/download/sony_playstation2_c/Crimson%20Tears%20%28USA%29.zip"
       ],
+      "uploadDate": null,
+      "fileSize": "3.0 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Crimson Tears",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-c-redump-collection/Crimson%20Tears%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
       "uploadDate": null,
       "fileSize": "3.0 GB"
     },
@@ -13840,7 +13884,18 @@
         "https://archive.org/download/sony_playstation2_c/Crouching%20Tiger%2C%20Hidden%20Dragon%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "3.1 GB"
+      "fileSize": "3.1 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Crouching Tiger, Hidden Dragon",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-c-redump-collection/Crouching%20Tiger%2C%20Hidden%20Dragon%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "3.0 GB"
     },
     {
       "title": "Crusty Demons",
@@ -13894,7 +13949,18 @@
         "https://archive.org/download/sony_playstation2_c/Culdcept%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "922.5 MB"
+      "fileSize": "922.5 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Culdcept",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-c-redump-collection/Culdcept%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "913.1 MB"
     },
     {
       "title": "Curious George",
@@ -13902,6 +13968,17 @@
       "uris": [
         "https://archive.org/download/sony_playstation2_c/Curious%20George%20%28USA%29.zip"
       ],
+      "uploadDate": null,
+      "fileSize": "1.2 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Curious George",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-c-redump-collection/Curious%20George%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
       "uploadDate": null,
       "fileSize": "1.2 GB"
     },
@@ -13921,7 +13998,18 @@
         "https://archive.org/download/sony_playstation2_c/Cy%20Girls%20%28USA%29%20%28Disc%201%29%20%28Ice%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "3.0 GB"
+      "fileSize": "3.0 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Cy Girls",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-c-redump-collection/Cy%20Girls%20%28USA%29%20%28Disc%201%29%20%28Ice%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "2.9 GB"
     },
     {
       "title": "Cyber Troopers: Virtual-On Marz",
@@ -13929,6 +14017,17 @@
       "uris": [
         "https://archive.org/download/sony_playstation2_c/Cyber%20Troopers%20-%20Virtual-On%20Marz%20%28USA%29.zip"
       ],
+      "uploadDate": null,
+      "fileSize": "2.4 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Cyber Troopers: Virtual-On Marz",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-c-redump-collection/Cyber%20Troopers%20-%20Virtual-On%20Marz%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
       "uploadDate": null,
       "fileSize": "2.4 GB"
     },
