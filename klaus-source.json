@@ -8609,7 +8609,18 @@
         "https://archive.org/download/sony_playstation2_l/L.A.%20Rush%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "2.4 GB"
+      "fileSize": "2.4 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "L.A. Rush",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-l-redump-collection/L.A.%20Rush%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "2.1 GB"
     },
     {
       "title": "Lake Masters EX",
@@ -8627,7 +8638,18 @@
         "https://archive.org/download/sony_playstation2_l/Lara%20Croft%20Tomb%20Raider%20-%20Anniversary%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "2.3 GB"
+      "fileSize": "2.3 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Lara Croft Tomb Raider: Anniversary",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-l-redump-collection/Lara%20Croft%20Tomb%20Raider%20-%20Anniversary%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "2.2 GB"
     },
     {
       "title": "Lara Croft Tomb Raider: Legend",
@@ -8635,6 +8657,17 @@
       "uris": [
         "https://archive.org/download/sony_playstation2_l/Lara%20Croft%20Tomb%20Raider%20-%20Legend%20%28USA%29%20%28En%2CFr%2CEs%29.zip"
       ],
+      "uploadDate": null,
+      "fileSize": "2.0 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Lara Croft Tomb Raider: Legend",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-l-redump-collection/Lara%20Croft%20Tomb%20Raider%20-%20Legend%20%28USA%29%20%28En%2CFr%2CEs%29.chd"
+      ],
+      "label": "رابط 2",
       "uploadDate": null,
       "fileSize": "2.0 GB"
     },
@@ -8645,7 +8678,18 @@
         "https://archive.org/download/sony_playstation2_l/Lara%20Croft%20Tomb%20Raider%20-%20The%20Angel%20of%20Darkness%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "2.3 GB"
+      "fileSize": "2.3 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Lara Croft Tomb Raider: The Angel of Darkness",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-l-redump-collection/Lara%20Croft%20Tomb%20Raider%20-%20The%20Angel%20of%20Darkness%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "2.2 GB"
     },
     {
       "title": "Largo Winch: Empire Under Threat",
@@ -8672,7 +8716,18 @@
         "https://archive.org/download/sony_playstation2_l/Le%20Mans%2024%20Hours%20%28USA%29%20%28En%2CFr%2CEs%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "456.1 MB"
+      "fileSize": "456.1 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Le Mans 24 Hours",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-l-redump-collection/Le%20Mans%2024%20Hours%20%28USA%29%20%28En%2CFr%2CEs%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "382.9 MB"
     },
     {
       "title": "Leaderboard Golf",
@@ -8699,7 +8754,18 @@
         "https://archive.org/download/sony_playstation2_l/Legacy%20of%20Kain%20-%20Defiance%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "3.1 GB"
+      "fileSize": "3.1 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Legacy of Kain: Defiance",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-l-redump-collection/Legacy%20of%20Kain%20-%20Defiance%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "3.0 GB"
     },
     {
       "title": "Legacy of Kain: Soul Reaver 2",
@@ -8708,7 +8774,18 @@
         "https://archive.org/download/sony_playstation2_l/Legacy%20of%20Kain%20-%20Soul%20Reaver%202%20%28USA%29%20%28v2.00%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "3.4 GB"
+      "fileSize": "3.4 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Legacy of Kain: Soul Reaver 2",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-l-redump-collection/Legacy%20of%20Kain%20-%20Soul%20Reaver%202%20%28USA%29%20%28v1.01%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "3.3 GB"
     },
     {
       "title": "Legaia 2: Duel Saga",
@@ -8717,7 +8794,18 @@
         "https://archive.org/download/sony_playstation2_l/Legaia%202%20-%20Duel%20Saga%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "1.4 GB"
+      "fileSize": "1.4 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Legaia 2: Duel Saga",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-l-redump-collection/Legaia%202%20-%20Duel%20Saga%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "1.3 GB"
     },
     {
       "title": "Legend of Camelot",
@@ -8744,6 +8832,17 @@
         "https://archive.org/download/sony_playstation2_l/Legend%20of%20Kay%20%28USA%29.zip"
       ],
       "uploadDate": null,
+      "fileSize": "2.5 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Legend of Kay",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-l-redump-collection/Legend%20of%20Kay%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
       "fileSize": "2.5 GB"
     },
     {
@@ -8762,7 +8861,18 @@
         "https://archive.org/download/sony_playstation2_l/Legend%20of%20the%20Dragon%20%28USA%29%20%28En%2CFr%2CEs%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "474.3 MB"
+      "fileSize": "474.3 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Legend of the Dragon",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-l-redump-collection/Legend%20of%20the%20Dragon%20%28USA%29%20%28En%2CFr%2CEs%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "407.3 MB"
     },
     {
       "title": "Legends of Wrestling",
@@ -8771,7 +8881,18 @@
         "https://archive.org/download/sony_playstation2_l/Legends%20of%20Wrestling%20%28USA%29%20%28v1.02%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "615.9 MB"
+      "fileSize": "615.9 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Legends of Wrestling",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-l-redump-collection/Legends%20of%20Wrestling%20%28USA%29%20%28v1.00%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "473.8 MB"
     },
     {
       "title": "Legends of Wrestling II",
@@ -8780,7 +8901,18 @@
         "https://archive.org/download/sony_playstation2_l/Legends%20of%20Wrestling%20II%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "3.6 GB"
+      "fileSize": "3.6 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Legends of Wrestling II",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-l-redump-collection/Legends%20of%20Wrestling%20II%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "3.5 GB"
     },
     {
       "title": "Legion: The Legend of Excalibur",
@@ -8789,7 +8921,18 @@
         "https://archive.org/download/sony_playstation2_l/Legion%20-%20The%20Legend%20of%20Excalibur%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "1.8 GB"
+      "fileSize": "1.8 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Legion: The Legend of Excalibur",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-l-redump-collection/Legion%20-%20The%20Legend%20of%20Excalibur%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "1.7 GB"
     },
     {
       "title": "LEGO Batman: The Videogame",
@@ -8797,6 +8940,17 @@
       "uris": [
         "https://archive.org/download/sony_playstation2_l/LEGO%20Batman%20-%20The%20Videogame%20%28USA%29.zip"
       ],
+      "uploadDate": null,
+      "fileSize": "1.2 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "LEGO Batman: The Videogame",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-l-redump-collection/LEGO%20Batman%20-%20The%20Videogame%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
       "uploadDate": null,
       "fileSize": "1.2 GB"
     },
@@ -8807,6 +8961,17 @@
         "https://archive.org/download/sony_playstation2_l/LEGO%20Indiana%20Jones%20-%20The%20Original%20Adventures%20%28USA%29.zip"
       ],
       "uploadDate": null,
+      "fileSize": "1.6 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "LEGO Indiana Jones: The Original Adventures",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-l-redump-collection/LEGO%20Indiana%20Jones%20-%20The%20Original%20Adventures%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
       "fileSize": "1.6 GB"
     },
     {
@@ -8816,7 +8981,18 @@
         "https://archive.org/download/sony_playstation2_l/LEGO%20Island%20Xtreme%20Stunts%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "471.1 MB"
+      "fileSize": "471.1 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "LEGO Island Xtreme Stunts",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-l-redump-collection/LEGO%20Island%20Xtreme%20Stunts%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "400.8 MB"
     },
     {
       "title": "LEGO Racers 2",
@@ -8825,7 +9001,18 @@
         "https://archive.org/download/sony_playstation2_l/LEGO%20Racers%202%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "523.2 MB"
+      "fileSize": "523.2 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "LEGO Racers 2",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-l-redump-collection/LEGO%20Racers%202%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "451.4 MB"
     },
     {
       "title": "LEGO Star Wars II: The Original Trilogy",
@@ -8834,7 +9021,18 @@
         "https://archive.org/download/sony_playstation2_l/LEGO%20Star%20Wars%20II%20-%20The%20Original%20Trilogy%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "1.0 GB"
+      "fileSize": "1.0 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "LEGO Star Wars II: The Original Trilogy",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-l-redump-collection/LEGO%20Star%20Wars%20II%20-%20The%20Original%20Trilogy%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "1,015.7 MB"
     },
     {
       "title": "LEGO Star Wars: The Video Game",
@@ -8843,7 +9041,18 @@
         "https://archive.org/download/sony_playstation2_l/LEGO%20Star%20Wars%20-%20The%20Video%20Game%20%28USA%29%20%28v2.00%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "486.3 MB"
+      "fileSize": "486.3 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "LEGO Star Wars: The Video Game",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-l-redump-collection/LEGO%20Star%20Wars%20-%20The%20Video%20Game%20%28USA%29%20%28v1.01%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "478.6 MB"
     },
     {
       "title": "Leisure Suit Larry: Magna Cum Laude",
@@ -8852,7 +9061,18 @@
         "https://archive.org/download/sony_playstation2_l/Leisure%20Suit%20Larry%20-%20Magna%20Cum%20Laude%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "2.0 GB"
+      "fileSize": "2.0 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Leisure Suit Larry: Magna Cum Laude",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-l-redump-collection/Leisure%20Suit%20Larry%20-%20Magna%20Cum%20Laude%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "1.9 GB"
     },
     {
       "title": "Lemmings",
@@ -8869,6 +9089,17 @@
       "uris": [
         "https://archive.org/download/sony_playstation2_l/Lemony%20Snicket%27s%20A%20Series%20of%20Unfortunate%20Events%20%28USA%29.zip"
       ],
+      "uploadDate": null,
+      "fileSize": "2.1 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Lemony Snicket's A Series of Unfortunate Events",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-l-redump-collection/Lemony%20Snicket%27s%20A%20Series%20of%20Unfortunate%20Events%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
       "uploadDate": null,
       "fileSize": "2.1 GB"
     },
@@ -8888,7 +9119,18 @@
         "https://archive.org/download/sony_playstation2_l/Let%27s%20Ride%21%20Silver%20Buckle%20Stables%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "278.3 MB"
+      "fileSize": "278.3 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Let's Ride! Silver Buckle Stables",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-l-redump-collection/Let%27s%20Ride%21%20Silver%20Buckle%20Stables%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "218.4 MB"
     },
     {
       "title": "Lethal Skies II",
@@ -8896,6 +9138,17 @@
       "uris": [
         "https://archive.org/download/sony_playstation2_l/Lethal%20Skies%20II%20%28USA%29.zip"
       ],
+      "uploadDate": null,
+      "fileSize": "1.6 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Lethal Skies II",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-l-redump-collection/Lethal%20Skies%20II%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
       "uploadDate": null,
       "fileSize": "1.6 GB"
     },
@@ -8906,7 +9159,18 @@
         "https://archive.org/download/sony_playstation2_l/Lethal%20Skies%20-%20Elite%20Pilot%20-%20Team%20SW%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "797.5 MB"
+      "fileSize": "797.5 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Lethal Skies: Elite Pilot: Team SW",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-l-redump-collection/Lethal%20Skies%20-%20Elite%20Pilot%20-%20Team%20SW%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "746.1 MB"
     },
     {
       "title": "Life Line",
@@ -8915,7 +9179,18 @@
         "https://archive.org/download/sony_playstation2_l/Life%20Line%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "2.8 GB"
+      "fileSize": "2.8 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Life Line",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-l-redump-collection/Life%20Line%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "2.7 GB"
     },
     {
       "title": "Little Britain: The Video Game",
@@ -9041,7 +9316,18 @@
         "https://archive.org/download/sony_playstation2_l/Looney%20Tunes%20-%20Acme%20Arsenal%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "912.2 MB"
+      "fileSize": "912.2 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Looney Tunes: Acme Arsenal",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-l-redump-collection/Looney%20Tunes%20-%20Acme%20Arsenal%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "900.2 MB"
     },
     {
       "title": "Looney Tunes: Back in Action",
@@ -9050,7 +9336,18 @@
         "https://archive.org/download/sony_playstation2_l/Looney%20Tunes%20-%20Back%20in%20Action%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "2.4 GB"
+      "fileSize": "2.4 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Looney Tunes: Back in Action",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-l-redump-collection/Looney%20Tunes%20-%20Back%20in%20Action%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "2.5 GB"
     },
     {
       "title": "Looney Tunes: Space Race",
@@ -9059,7 +9356,18 @@
         "https://archive.org/download/sony_playstation2_l/Looney%20Tunes%20-%20Space%20Race%20%28USA%29%20%28En%2CFr%2CEs%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "253.5 MB"
+      "fileSize": "253.5 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Looney Tunes: Space Race",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-l-redump-collection/Looney%20Tunes%20-%20Space%20Race%20%28USA%29%20%28En%2CFr%2CEs%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "214.7 MB"
     },
     {
       "title": "Lotus Challenge",
@@ -9077,7 +9385,18 @@
         "https://archive.org/download/sony_playstation2_l/Lowrider%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "520.4 MB"
+      "fileSize": "520.4 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Lowrider",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-l-redump-collection/Lowrider%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "513.1 MB"
     },
     {
       "title": "Lucinda Green's Equestrian Challenge",
@@ -9086,7 +9405,18 @@
         "https://archive.org/download/sony_playstation2_l/Lucinda%20Green%27s%20Equestrian%20Challenge%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "281.1 MB"
+      "fileSize": "281.1 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Lucinda Green's Equestrian Challenge",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-l-redump-collection/Lucinda%20Green%27s%20Equestrian%20Challenge%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "273.4 MB"
     },
     {
       "title": "Lumines Plus",
@@ -9094,6 +9424,17 @@
       "uris": [
         "https://archive.org/download/sony_playstation2_l/Lumines%20Plus%20%28USA%29.zip"
       ],
+      "uploadDate": null,
+      "fileSize": "1.5 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Lumines Plus",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-l-redump-collection/Lumines%20Plus%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
       "uploadDate": null,
       "fileSize": "1.5 GB"
     },
@@ -9104,7 +9445,18 @@
         "https://archive.org/download/sony_playstation2_l/Lupin%20the%203rd%20-%20Treasure%20of%20the%20Sorcerer%20King%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "1.5 GB"
+      "fileSize": "1.5 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Lupin the 3rd: Treasure of the Sorcerer King",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-l-redump-collection/Lupin%20the%203rd%20-%20Treasure%20of%20the%20Sorcerer%20King%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "1.4 GB"
     },
     {
       "title": "Luxor: Pharaoh's Challenge",
@@ -9113,7 +9465,18 @@
         "https://archive.org/download/sony_playstation2_l/Luxor%20-%20Pharaoh%27s%20Challenge%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "109.4 MB"
+      "fileSize": "109.4 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Luxor: Pharaoh's Challenge",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-l-redump-collection/Luxor%20-%20Pharaoh%27s%20Challenge%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "134.0 MB"
     },
     {
       "title": "The Legend of Alon D'ar",
@@ -9122,7 +9485,18 @@
         "https://archive.org/download/sony_playstation2_l/Legend%20of%20Alon%20D%27ar%2C%20The%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "405.5 MB"
+      "fileSize": "405.5 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "The Legend of Alon D'ar",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-l-redump-collection/Legend%20of%20Alon%20D%27ar%2C%20The%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "323.9 MB"
     },
     {
       "title": "The Legend of Spyro: A New Beginning",
@@ -9130,6 +9504,17 @@
       "uris": [
         "https://archive.org/download/sony_playstation2_l/Legend%20of%20Spyro%2C%20The%20-%20A%20New%20Beginning%20%28USA%29.zip"
       ],
+      "uploadDate": null,
+      "fileSize": "1.7 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "The Legend of Spyro: A New Beginning",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-l-redump-collection/Legend%20of%20Spyro%2C%20The%20-%20A%20New%20Beginning%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
       "uploadDate": null,
       "fileSize": "1.7 GB"
     },
@@ -9140,6 +9525,17 @@
         "https://archive.org/download/sony_playstation2_l/Legend%20of%20Spyro%2C%20The%20-%20Dawn%20of%20the%20Dragon%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%29.zip"
       ],
       "uploadDate": null,
+      "fileSize": "2.1 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "The Legend of Spyro: Dawn of the Dragon",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-l-redump-collection/Legend%20of%20Spyro%2C%20The%20-%20Dawn%20of%20the%20Dragon%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
       "fileSize": "2.1 GB"
     },
     {
@@ -9149,7 +9545,18 @@
         "https://archive.org/download/sony_playstation2_l/Legend%20of%20Spyro%2C%20The%20-%20The%20Eternal%20Night%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "1.4 GB"
+      "fileSize": "1.4 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "The Legend of Spyro: The Eternal Night",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-l-redump-collection/Legend%20of%20Spyro%2C%20The%20-%20The%20Eternal%20Night%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "1.3 GB"
     },
     {
       "title": "The Lord of the Rings: Aragorn's Quest",
@@ -9158,7 +9565,18 @@
         "https://archive.org/download/sony_playstation2_l/Lord%20of%20the%20Rings%2C%20The%20-%20Aragorn%27s%20Quest%20%28USA%2C%20Brazil%29%20%28En%2CFr%2CEs%2CPt%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "593.7 MB"
+      "fileSize": "593.7 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "The Lord of the Rings: Aragorn's Quest",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-l-redump-collection/Lord%20of%20the%20Rings%2C%20The%20-%20Aragorn%27s%20Quest%20%28USA%2C%20Brazil%29%20%28En%2CFr%2CEs%2CPt%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "595.7 MB"
     },
     {
       "title": "The Lord of the Rings: The Fellowship of the Ring",
@@ -9166,6 +9584,17 @@
       "uris": [
         "https://archive.org/download/sony_playstation2_l/Lord%20of%20the%20Rings%2C%20The%20-%20The%20Fellowship%20of%20the%20Ring%20%28USA%29.zip"
       ],
+      "uploadDate": null,
+      "fileSize": "2.0 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "The Lord of the Rings: The Fellowship of the Ring",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-l-redump-collection/Lord%20of%20the%20Rings%2C%20The%20-%20The%20Fellowship%20of%20the%20Ring%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
       "uploadDate": null,
       "fileSize": "2.0 GB"
     },
@@ -9176,7 +9605,18 @@
         "https://archive.org/download/sony_playstation2_l/Lord%20of%20the%20Rings%2C%20The%20-%20The%20Return%20of%20the%20King%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "2.6 GB"
+      "fileSize": "2.6 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "The Lord of the Rings: The Return of the King",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-l-redump-collection/Lord%20of%20the%20Rings%2C%20The%20-%20The%20Return%20of%20the%20King%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "2.3 GB"
     },
     {
       "title": "The Lord of the Rings: The Third Age",
@@ -9185,7 +9625,18 @@
         "https://archive.org/download/sony_playstation2_l/Lord%20of%20the%20Rings%2C%20The%20-%20The%20Third%20Age%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "3.5 GB"
+      "fileSize": "3.5 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "The Lord of the Rings: The Third Age",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-l-redump-collection/Lord%20of%20the%20Rings%2C%20The%20-%20The%20Third%20Age%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "3.1 GB"
     },
     {
       "title": "The Lord of the Rings: The Two Towers",
@@ -9193,6 +9644,17 @@
       "uris": [
         "https://archive.org/download/sony_playstation2_l/Lord%20of%20the%20Rings%2C%20The%20-%20The%20Two%20Towers%20%28USA%29.zip"
       ],
+      "uploadDate": null,
+      "fileSize": "2.8 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "The Lord of the Rings: The Two Towers",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-l-redump-collection/Lord%20of%20the%20Rings%2C%20The%20-%20The%20Two%20Towers%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
       "uploadDate": null,
       "fileSize": "2.8 GB"
     },
