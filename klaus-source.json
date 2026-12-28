@@ -15216,7 +15216,18 @@
         "https://archive.org/download/sony_playstation2_b/Butt-Ugly%20Martians%20-%20Zoom%20or%20Doom%21%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "380.3 MB"
+      "fileSize": "380.3 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Butt-Ugly Martians: Zoom or Doom!",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-b-redump-collection/Butt-Ugly%20Martians%20-%20Zoom%20or%20Doom%21%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "317.9 MB"
     },
     {
       "title": "Buzz! Brain of Oz",
@@ -15297,7 +15308,18 @@
         "https://archive.org/download/sony_playstation2_b/Buzz%21%20Junior%20-%20Jungle%20Party%20%28USA%29%20%28En%2CFr%2CEs%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "1.1 GB"
+      "fileSize": "1.1 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Buzz! Junior: Jungle Party",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-b-redump-collection/Buzz%21%20Junior%20-%20Jungle%20Party%20%28USA%29%20%28En%2CFr%2CEs%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "941.2 MB"
     },
     {
       "title": "Buzz! Junior: Monster Rumble",
@@ -15315,7 +15337,18 @@
         "https://archive.org/download/sony_playstation2_b/Buzz%21%20Junior%20-%20RoboJam%20%28USA%29%20%28En%2CFr%2CEs%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "1.2 GB"
+      "fileSize": "1.2 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Buzz! Junior: RoboJam",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-b-redump-collection/Buzz%21%20Junior%20-%20RoboJam%20%28USA%29%20%28En%2CFr%2CEs%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "1.1 GB"
     },
     {
       "title": "Buzz! Que Sabes de tu Pais",
@@ -15342,6 +15375,17 @@
         "https://archive.org/download/sony_playstation2_b/Buzz%21%20The%20Hollywood%20Quiz%20%28USA%29.zip"
       ],
       "uploadDate": null,
+      "fileSize": "1.9 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Buzz! The Hollywood Quiz",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-b-redump-collection/Buzz%21%20The%20Hollywood%20Quiz%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
       "fileSize": "1.9 GB"
     },
     {
@@ -15350,6 +15394,17 @@
       "uris": [
         "https://archive.org/download/sony_playstation2_b/Buzz%21%20The%20Mega%20Quiz%20%28USA%29.zip"
       ],
+      "uploadDate": null,
+      "fileSize": "2.1 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Buzz! The Mega Quiz",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-b-redump-collection/Buzz%21%20The%20Mega%20Quiz%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
       "uploadDate": null,
       "fileSize": "2.1 GB"
     },
