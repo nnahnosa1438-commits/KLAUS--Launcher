@@ -242,6 +242,15 @@
       ],
       "uploadDate": null,
       "fileSize": "1021.4 MB"
+    },
+    {
+      "title": "Silent Hill 2",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/silent-hill-2_202210/Silent%20Hill%202.iso"
+      ],
+      "uploadDate": null,
+      "fileSize": "4.3 GB"
     }
   ]
 }
