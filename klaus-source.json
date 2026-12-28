@@ -19223,7 +19223,18 @@
         "https://archive.org/download/sony_playstation2_x/X-Files%2C%20The%20-%20Resist%20or%20Serve%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "1.8 GB"
+      "fileSize": "1.8 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "The X-Files: Resist or Serve",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-x-redump-collection/X-Files%2C%20The%20-%20Resist%20or%20Serve%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "1.7 GB"
     },
     {
       "title": "X Games Skateboarding",
@@ -19241,7 +19252,18 @@
         "https://archive.org/download/sony_playstation2_x/X%20Squad%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "345.3 MB"
+      "fileSize": "345.3 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "X Squad",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-x-redump-collection/X%20Squad%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "273.3 MB"
     },
     {
       "title": "X-Men 2: Wolverine's Revenge",
@@ -19259,6 +19281,17 @@
         "https://archive.org/download/sony_playstation2_x/X-Men%20Legends%20%28USA%29.zip"
       ],
       "uploadDate": null,
+      "fileSize": "1.4 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "X-Men Legends",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-x-redump-collection/X-Men%20Legends%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
       "fileSize": "1.4 GB"
     },
     {
@@ -19267,6 +19300,17 @@
       "uris": [
         "https://archive.org/download/sony_playstation2_x/X-Men%20Legends%20II%20-%20Rise%20of%20Apocalypse%20%28USA%29.zip"
       ],
+      "uploadDate": null,
+      "fileSize": "1.4 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "X-Men Legends II: Rise of Apocalypse",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-x-redump-collection/X-Men%20Legends%20II%20-%20Rise%20of%20Apocalypse%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
       "uploadDate": null,
       "fileSize": "1.4 GB"
     },
@@ -19277,6 +19321,17 @@
         "https://archive.org/download/sony_playstation2_x/X-Men%20Origins%20-%20Wolverine%20%28USA%29%20%28En%2CFr%29.zip"
       ],
       "uploadDate": null,
+      "fileSize": "1.5 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "X-Men Origins: Wolverine",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-x-redump-collection/X-Men%20Origins%20-%20Wolverine%20%28USA%29%20%28En%2CFr%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
       "fileSize": "1.5 GB"
     },
     {
@@ -19285,6 +19340,17 @@
       "uris": [
         "https://archive.org/download/sony_playstation2_x/X-Men%20-%20Next%20Dimension%20%28USA%29.zip"
       ],
+      "uploadDate": null,
+      "fileSize": "1.1 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "X-Men: Next Dimension",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-x-redump-collection/X-Men%20-%20Next%20Dimension%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
       "uploadDate": null,
       "fileSize": "1.1 GB"
     },
@@ -19295,7 +19361,18 @@
         "https://archive.org/download/sony_playstation2_x/X-Men%20-%20The%20Official%20Game%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "2.4 GB"
+      "fileSize": "2.4 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "X-Men: The Official Game",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-x-redump-collection/X-Men%20-%20The%20Official%20Game%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "2.1 GB"
     },
     {
       "title": "X-treme Express: World Grand Prix",
@@ -19322,7 +19399,18 @@
         "https://archive.org/download/sony_playstation2_x/X2%20-%20Wolverine%27s%20Revenge%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "1.4 GB"
+      "fileSize": "1.4 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "X2: Wolverine's Revenge",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-x-redump-collection/X2%20-%20Wolverine%27s%20Revenge%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "1.3 GB"
     },
     {
       "title": "Xena: Warrior Princess",
@@ -19340,7 +19428,18 @@
         "https://archive.org/download/sony_playstation2_x/Xenosaga%20Episode%20I%20-%20Der%20Wille%20zur%20Macht%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "7.0 GB"
+      "fileSize": "7.0 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Xenosaga Episode I: Der Wille zur Macht",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-x-redump-collection/Xenosaga%20Episode%20I%20-%20Der%20Wille%20zur%20Macht%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "6.9 GB"
     },
     {
       "title": "Xenosaga Episode II: Jenseits von Gut und Boese",
@@ -19349,7 +19448,18 @@
         "https://archive.org/download/sony_playstation2_x/Xenosaga%20Episode%20II%20-%20Jenseits%20von%20Gut%20und%20Boese%20%28USA%29%20%28Disc%201%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "3.6 GB"
+      "fileSize": "3.6 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Xenosaga Episode II: Jenseits von Gut und Boese",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-x-redump-collection/Xenosaga%20Episode%20II%20-%20Jenseits%20von%20Gut%20und%20Boese%20%28USA%29%20%28Disc%201%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "3.5 GB"
     },
     {
       "title": "Xenosaga Episode III: Also sprach Zarathustra",
@@ -19358,7 +19468,18 @@
         "https://archive.org/download/sony_playstation2_x/Xenosaga%20Episode%20III%20-%20Also%20sprach%20Zarathustra%20%28USA%29%20%28Disc%202%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "3.5 GB"
+      "fileSize": "3.5 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Xenosaga Episode III: Also sprach Zarathustra",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-x-redump-collection/Xenosaga%20Episode%20III%20-%20Also%20sprach%20Zarathustra%20%28USA%29%20%28Disc%201%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "2.9 GB"
     },
     {
       "title": "XGIII: Extreme G Racing",
@@ -19367,7 +19488,18 @@
         "https://archive.org/download/sony_playstation2_x/XGIII%20-%20Extreme%20G%20Racing%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "497.8 MB"
+      "fileSize": "497.8 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "XGIII: Extreme G Racing",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-x-redump-collection/XGIII%20-%20Extreme%20G%20Racing%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "424.8 MB"
     },
     {
       "title": "XGRA: Extreme G Racing Association",
@@ -19376,7 +19508,18 @@
         "https://archive.org/download/sony_playstation2_x/XGRA%20-%20Extreme%20G%20Racing%20Association%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "888.1 MB"
+      "fileSize": "888.1 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "XGRA: Extreme G Racing Association",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-x-redump-collection/XGRA%20-%20Extreme%20G%20Racing%20Association%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "871.0 MB"
     },
     {
       "title": "Xiaolin Showdown",
@@ -19385,7 +19528,18 @@
         "https://archive.org/download/sony_playstation2_x/Xiaolin%20Showdown%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "520.2 MB"
+      "fileSize": "520.2 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Xiaolin Showdown",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-x-redump-collection/Xiaolin%20Showdown%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "510.9 MB"
     },
     {
       "title": "XII Stag",
@@ -19402,6 +19556,17 @@
       "uris": [
         "https://archive.org/download/sony_playstation2_x/XIII%20%28USA%29.zip"
       ],
+      "uploadDate": null,
+      "fileSize": "1.8 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "XIII",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-x-redump-collection/XIII%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
       "uploadDate": null,
       "fileSize": "1.8 GB"
     },
