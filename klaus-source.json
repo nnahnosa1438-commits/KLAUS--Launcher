@@ -35207,6 +35207,15 @@
       ],
       "uploadDate": null,
       "fileSize": "116.7 MB"
+    },
+    {
+      "title": "Pepsiman",
+      "platform": "Sony Playstation",
+      "uris": [
+        "https://archive.org/download/redump.psx.p3/Pepsiman%20%28Japan%29.zip"
+      ],
+      "uploadDate": null,
+      "fileSize": "135.5 MB"
     }
   ]
 }
