@@ -4003,7 +4003,18 @@
         "https://archive.org/download/sony_playstation2_f/Frogger%27s%20Adventures%20-%20The%20Rescue%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "729.1 MB"
+      "fileSize": "729.1 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Frogger's Adventures: The Rescue",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-f-redump-collection/Frogger%27s%20Adventures%20-%20The%20Rescue%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "718.1 MB"
     },
     {
       "title": "Frogger: Ancient Shadow",
@@ -4041,7 +4052,18 @@
         "https://archive.org/download/sony_playstation2_f/Front%20Mission%204%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "1.1 GB"
+      "fileSize": "1.1 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Front Mission 4",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-f-redump-collection/Front%20Mission%204%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "980.6 MB"
     },
     {
       "title": "Fruit Fall",
@@ -4068,7 +4090,18 @@
         "https://archive.org/download/sony_playstation2_f/Fugitive%20Hunter%20-%20War%20on%20Terror%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "2.9 GB"
+      "fileSize": "2.9 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Fugitive Hunter: War on Terror",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-f-redump-collection/Fugitive%20Hunter%20-%20War%20on%20Terror%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "2.8 GB"
     },
     {
       "title": "Full Spectrum Warrior",
@@ -4077,7 +4110,18 @@
         "https://archive.org/download/sony_playstation2_f/Full%20Spectrum%20Warrior%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "1.1 GB"
+      "fileSize": "1.1 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Full Spectrum Warrior",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-f-redump-collection/Full%20Spectrum%20Warrior%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "1.3 GB"
     },
     {
       "title": "Full Spectrum Warrior: Ten Hammers",
@@ -4085,6 +4129,17 @@
       "uris": [
         "https://archive.org/download/sony_playstation2_f/Full%20Spectrum%20Warrior%20-%20Ten%20Hammers%20%28USA%29.zip"
       ],
+      "uploadDate": null,
+      "fileSize": "1.9 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Full Spectrum Warrior: Ten Hammers",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-f-redump-collection/Full%20Spectrum%20Warrior%20-%20Ten%20Hammers%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
       "uploadDate": null,
       "fileSize": "1.9 GB"
     },
@@ -4095,7 +4150,18 @@
         "https://archive.org/download/sony_playstation2_f/Fullmetal%20Alchemist%202%20-%20Curse%20of%20the%20Crimson%20Elixir%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "2.0 GB"
+      "fileSize": "2.0 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Fullmetal Alchemist 2: Curse of the Crimson Elixir",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-f-redump-collection/Fullmetal%20Alchemist%202%20-%20Curse%20of%20the%20Crimson%20Elixir%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "1.9 GB"
     },
     {
       "title": "Fullmetal Alchemist and the Broken Angel",
@@ -4103,6 +4169,17 @@
       "uris": [
         "https://archive.org/download/sony_playstation2_f/Fullmetal%20Alchemist%20and%20the%20Broken%20Angel%20%28USA%2C%20Canada%29.zip"
       ],
+      "uploadDate": null,
+      "fileSize": "1.7 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Fullmetal Alchemist and the Broken Angel",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-f-redump-collection/Fullmetal%20Alchemist%20and%20the%20Broken%20Angel%20%28USA%2C%20Canada%29.chd"
+      ],
+      "label": "رابط 2",
       "uploadDate": null,
       "fileSize": "1.7 GB"
     },
@@ -4113,7 +4190,18 @@
         "https://archive.org/download/sony_playstation2_f/Fur%20Fighters%20-%20Viggo%27s%20Revenge%20%28USA%29%20%28En%2CFr%2CDe%2CEs%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "918.1 MB"
+      "fileSize": "918.1 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Fur Fighters: Viggo's Revenge",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-f-redump-collection/Fur%20Fighters%20-%20Viggo%27s%20Revenge%20%28USA%29%20%28En%2CFr%2CDe%2CEs%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "928.9 MB"
     },
     {
       "title": "Furry Tales",
@@ -4131,7 +4219,18 @@
         "https://archive.org/download/sony_playstation2_f/Futurama%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "1.3 GB"
+      "fileSize": "1.3 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Futurama",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-f-redump-collection/Futurama%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "1.8 GB"
     },
     {
       "title": "Future Tactics: The Uprising",
@@ -4140,7 +4239,18 @@
         "https://archive.org/download/sony_playstation2_f/Future%20Tactics%20-%20The%20Uprising%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "288.9 MB"
+      "fileSize": "288.9 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Future Tactics: The Uprising",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-f-redump-collection/Future%20Tactics%20-%20The%20Uprising%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "238.6 MB"
     },
     {
       "title": "The Fairly OddParents: Breakin' da Rules",
