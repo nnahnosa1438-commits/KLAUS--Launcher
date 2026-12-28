@@ -31819,11 +31819,21 @@
       "title": "Silent Hill",
       "platform": "Sony Playstation",
       "uris": [
-        "https://archive.org/download/2024-sony-playstation-usa-hearto-1g1r-collection/2024-sony-playstation-usa-hearto-1g1r-collection/Sony%20-%20Playstation%20-%20USA/Silent%20Hill%20%28USA%29.zip",
+        "https://archive.org/download/2024-sony-playstation-usa-hearto-1g1r-collection/2024-sony-playstation-usa-hearto-1g1r-collection/Sony%20-%20Playstation%20-%20USA/Silent%20Hill%20%28USA%29.zip"
+      ],
+      "uploadDate": null,
+      "fileSize": "291.4 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Silent Hill",
+      "platform": "Sony Playstation",
+      "uris": [
         "https://archive.org/download/Redump.orgSonyPlayStation-NTSC-U-S/Silent%20Hill%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "291.4 MB"
+      "fileSize": "291.4 MB",
+      "label": "رابط 2"
     },
     {
       "title": "Silhouette Mirage",
