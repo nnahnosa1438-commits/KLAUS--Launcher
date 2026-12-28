@@ -38493,7 +38493,18 @@
         "https://archive.org/download/sony_playstation2_o_part1/Obscure%20%28USA%29%20%28En%2CFr%2CEs%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "2.3 GB"
+      "fileSize": "2.3 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Obscure",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/ps2-redump-usa-chd-part-O/ObsCure%20%28USA%29%20%28En%2CFr%2CEs%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "2.2 GB"
     },
     {
       "title": "Obscure: The Aftermath",
@@ -38502,7 +38513,18 @@
         "https://archive.org/download/sony_playstation2_o_part1/Obscure%20-%20The%20Aftermath%20%28USA%29%20%28En%2CFr%2CEs%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "1.6 GB"
+      "fileSize": "1.6 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Obscure: The Aftermath",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/ps2-redump-usa-chd-part-O/ObsCure%20-%20The%20Aftermath%20%28USA%29%20%28En%2CFr%2CEs%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "1.5 GB"
     },
     {
       "title": "Odin Sphere",
@@ -38510,6 +38532,17 @@
       "uris": [
         "https://archive.org/download/sony_playstation2_o_part1/Odin%20Sphere%20%28USA%29.zip"
       ],
+      "uploadDate": null,
+      "fileSize": "2.7 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Odin Sphere",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/ps2-redump-usa-chd-part-O/Odin%20Sphere%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
       "uploadDate": null,
       "fileSize": "2.7 GB"
     },
@@ -38520,7 +38553,18 @@
         "https://archive.org/download/sony_playstation2_o_part2/Okage%20-%20Shadow%20King%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "410.1 MB"
+      "fileSize": "410.1 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Okage: Shadow King",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/ps2-redump-usa-chd-part-O/Okage%20-%20Shadow%20King%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "352.8 MB"
     },
     {
       "title": "Oni",
@@ -38529,7 +38573,18 @@
         "https://archive.org/download/sony_playstation2_o_part2/Oni%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "512.0 MB"
+      "fileSize": "512.0 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Oni",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/ps2-redump-usa-chd-part-O/Oni%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "411.4 MB"
     },
     {
       "title": "Onimusha 2: Samurai's Destiny",
@@ -38538,7 +38593,18 @@
         "https://archive.org/download/sony_playstation2_o_part2/Onimusha%202%20-%20Samurai%27s%20Destiny%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "2.9 GB"
+      "fileSize": "2.9 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Onimusha 2: Samurai's Destiny",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/ps2-redump-usa-chd-part-O/Onimusha%202%20-%20Samurai%27s%20Destiny%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "2.6 GB"
     },
     {
       "title": "Onimusha 3: Demon Siege",
@@ -38547,7 +38613,18 @@
         "https://archive.org/download/sony_playstation2_o_part2/Onimusha%203%20-%20Demon%20Siege%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "1.9 GB"
+      "fileSize": "1.9 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Onimusha 3: Demon Siege",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/ps2-redump-usa-chd-part-O/Onimusha%203%20-%20Demon%20Siege%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "1.8 GB"
     },
     {
       "title": "Onimusha: Blade Warriors",
@@ -38556,7 +38633,18 @@
         "https://archive.org/download/sony_playstation2_o_part2/Onimusha%20-%20Blade%20Warriors%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "733.4 MB"
+      "fileSize": "733.4 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Onimusha: Blade Warriors",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/ps2-redump-usa-chd-part-O/Onimusha%20-%20Blade%20Warriors%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "695.4 MB"
     },
     {
       "title": "Onimusha: Dawn of Dreams",
@@ -38564,6 +38652,17 @@
       "uris": [
         "https://archive.org/download/sony_playstation2_o_part2/Onimusha%20-%20Dawn%20of%20Dreams%20%28USA%29%20%28Disc%201%29.zip"
       ],
+      "uploadDate": null,
+      "fileSize": "3.5 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Onimusha: Dawn of Dreams",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/ps2-redump-usa-chd-part-O/Onimusha%20-%20Dawn%20of%20Dreams%20%28USA%29%20%28Disc%201%29.chd"
+      ],
+      "label": "رابط 2",
       "uploadDate": null,
       "fileSize": "3.5 GB"
     },
@@ -38574,7 +38673,18 @@
         "https://archive.org/download/sony_playstation2_o_part2/Onimusha%20-%20Warlords%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "2.9 GB"
+      "fileSize": "2.9 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Onimusha: Warlords",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/ps2-redump-usa-chd-part-O/Onimusha%20-%20Warlords%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "2.6 GB"
     },
     {
       "title": "Ookami",
@@ -38582,6 +38692,17 @@
       "uris": [
         "https://archive.org/download/sony_playstation2_o_part2/Ookami%20%28USA%29.zip"
       ],
+      "uploadDate": null,
+      "fileSize": "3.1 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Ookami",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/ps2-redump-usa-chd-part-O/Ookami%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
       "uploadDate": null,
       "fileSize": "3.1 GB"
     },
@@ -38592,7 +38713,18 @@
         "https://archive.org/download/sony_playstation2_o_part2/Open%20Season%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "868.6 MB"
+      "fileSize": "868.6 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Open Season",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/ps2-redump-usa-chd-part-O/Open%20Season%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "852.6 MB"
     },
     {
       "title": "Orphen: Scion of Sorcery",
@@ -38601,7 +38733,18 @@
         "https://archive.org/download/sony_playstation2_o_part2/Orphen%20-%20Scion%20of%20Sorcery%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "1.0 GB"
+      "fileSize": "1.0 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Orphen: Scion of Sorcery",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/ps2-redump-usa-chd-part-O/Orphen%20-%20Scion%20of%20Sorcery%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "1,006.4 MB"
     },
     {
       "title": "Outlaw Golf 2",
@@ -38609,6 +38752,17 @@
       "uris": [
         "https://archive.org/download/sony_playstation2_o_part2/Outlaw%20Golf%202%20%28USA%29.zip"
       ],
+      "uploadDate": null,
+      "fileSize": "1.5 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Outlaw Golf 2",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/ps2-redump-usa-chd-part-O/Outlaw%20Golf%202%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
       "uploadDate": null,
       "fileSize": "1.5 GB"
     },
@@ -38619,6 +38773,17 @@
         "https://archive.org/download/sony_playstation2_o_part2/Outlaw%20Tennis%20%28USA%29.zip"
       ],
       "uploadDate": null,
+      "fileSize": "1.1 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Outlaw Tennis",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/ps2-redump-usa-chd-part-O/Outlaw%20Tennis%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
       "fileSize": "1.1 GB"
     },
     {
@@ -38627,6 +38792,17 @@
       "uris": [
         "https://archive.org/download/sony_playstation2_o_part2/Outlaw%20Volleyball%20Remixed%20%28USA%29.zip"
       ],
+      "uploadDate": null,
+      "fileSize": "1.4 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Outlaw Volleyball Remixed",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/ps2-redump-usa-chd-part-O/Outlaw%20Volleyball%20Remixed%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
       "uploadDate": null,
       "fileSize": "1.4 GB"
     },
@@ -38637,7 +38813,18 @@
         "https://archive.org/download/sony_playstation2_o_part2/OutRun%202006%20-%20Coast%202%20Coast%20%28USA%29%20%28En%2CFr%2CEs%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "866.1 MB"
+      "fileSize": "866.1 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "OutRun 2006: Coast 2 Coast",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/ps2-redump-usa-chd-part-O/OutRun%202006%20-%20Coast%202%20Coast%20%28USA%29%20%28En%2CFr%2CEs%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "811.7 MB"
     },
     {
       "title": "The Operative: No One Lives Forever",
@@ -38646,7 +38833,18 @@
         "https://archive.org/download/sony_playstation2_o_part2/Operative%2C%20The%20-%20No%20One%20Lives%20Forever%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "2.4 GB"
+      "fileSize": "2.4 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "The Operative: No One Lives Forever",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/ps2-redump-usa-chd-part-O/Operative%2C%20The%20-%20No%20One%20Lives%20Forever%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "1.6 GB"
     },
     {
       "title": "Yakuza",
