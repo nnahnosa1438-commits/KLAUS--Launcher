@@ -943,7 +943,18 @@
         "https://archive.org/download/sony_playstation2_e/E.O.E%20-%20Eve%20of%20Extinction%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "371.1 MB"
+      "fileSize": "371.1 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "E.O.E: Eve of Extinction",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-e-redump-collection/E.O.E%20-%20Eve%20of%20Extinction%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "360.1 MB"
     },
     {
       "title": "Eagle Eye Golf",
@@ -952,7 +963,18 @@
         "https://archive.org/download/sony_playstation2_e/Eagle%20Eye%20Golf%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "1.6 GB"
+      "fileSize": "1.6 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Eagle Eye Golf",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-e-redump-collection/Eagle%20Eye%20Golf%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "1.5 GB"
     },
     {
       "title": "Earache: Extreme Metal Racing",
@@ -970,7 +992,18 @@
         "https://archive.org/download/sony_playstation2_e/Ecco%20the%20Dolphin%20-%20Defender%20of%20the%20Future%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "697.4 MB"
+      "fileSize": "697.4 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Ecco the Dolphin: Defender of the Future",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-e-redump-collection/Ecco%20the%20Dolphin%20-%20Defender%20of%20the%20Future%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "644.0 MB"
     },
     {
       "title": "Echo Night: Beyond",
@@ -979,7 +1012,18 @@
         "https://archive.org/download/sony_playstation2_e/Echo%20Night%20-%20Beyond%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "914.6 MB"
+      "fileSize": "914.6 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Echo Night: Beyond",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-e-redump-collection/Echo%20Night%20-%20Beyond%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "867.8 MB"
     },
     {
       "title": "Ed, Edd n Eddy: The Mis-Edventures",
@@ -987,6 +1031,17 @@
       "uris": [
         "https://archive.org/download/sony_playstation2_e/Ed%2C%20Edd%20n%20Eddy%20-%20The%20Mis-Edventures%20%28USA%29%20%28En%2CFr%29.zip"
       ],
+      "uploadDate": null,
+      "fileSize": "1.5 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Ed, Edd n Eddy: The Mis-Edventures",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-e-redump-collection/Ed%2C%20Edd%20n%20Eddy%20-%20The%20Mis-Edventures%20%28USA%29%20%28En%2CFr%29.chd"
+      ],
+      "label": "رابط 2",
       "uploadDate": null,
       "fileSize": "1.5 GB"
     },
@@ -997,7 +1052,18 @@
         "https://archive.org/download/sony_playstation2_e/Egg%20Mania%20-%20Eggstreme%20Madness%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "285.1 MB"
+      "fileSize": "285.1 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Egg Mania: Eggstreme Madness",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-e-redump-collection/Egg%20Mania%20-%20Eggstreme%20Madness%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "235.1 MB"
     },
     {
       "title": "Eggo Mania",
@@ -1014,6 +1080,17 @@
       "uris": [
         "https://archive.org/download/sony_playstation2_e/eJay%20Clubworld%20-%20The%20Music%20Making%20Experience%20%28USA%29.zip"
       ],
+      "uploadDate": null,
+      "fileSize": "2.5 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "eJay Clubworld: The Music Making Experience",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-e-redump-collection/eJay%20Clubworld%20-%20The%20Music%20Making%20Experience%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
       "uploadDate": null,
       "fileSize": "2.5 GB"
     },
@@ -1033,7 +1110,18 @@
         "https://archive.org/download/sony_playstation2_e/Endgame%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "1.1 GB"
+      "fileSize": "1.1 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Endgame",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-e-redump-collection/Endgame%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "1.0 GB"
     },
     {
       "title": "Energy Airforce",
@@ -1069,7 +1157,18 @@
         "https://archive.org/download/sony_playstation2_e/Enter%20the%20Matrix%20%28USA%29%20%28v2.00%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "3.0 GB"
+      "fileSize": "3.0 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Enter the Matrix",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-e-redump-collection/Enter%20the%20Matrix%20%28USA%29%20%28v1.01%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "2.9 GB"
     },
     {
       "title": "Enthusia: Professional Racing",
@@ -1077,6 +1176,17 @@
       "uris": [
         "https://archive.org/download/sony_playstation2_e/Enthusia%20-%20Professional%20Racing%20%28USA%29.zip"
       ],
+      "uploadDate": null,
+      "fileSize": "1.3 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Enthusia: Professional Racing",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-e-redump-collection/Enthusia%20-%20Professional%20Racing%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
       "uploadDate": null,
       "fileSize": "1.3 GB"
     },
@@ -1096,7 +1206,18 @@
         "https://archive.org/download/sony_playstation2_e/Eragon%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "2.0 GB"
+      "fileSize": "2.0 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Eragon",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-e-redump-collection/Eragon%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "1.9 GB"
     },
     {
       "title": "Escape from Monkey Island",
@@ -1104,6 +1225,17 @@
       "uris": [
         "https://archive.org/download/sony_playstation2_e/Escape%20from%20Monkey%20Island%20%28USA%29.zip"
       ],
+      "uploadDate": null,
+      "fileSize": "1.4 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Escape from Monkey Island",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-e-redump-collection/Escape%20from%20Monkey%20Island%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
       "uploadDate": null,
       "fileSize": "1.4 GB"
     },
@@ -1114,7 +1246,18 @@
         "https://archive.org/download/sony_playstation2_e/ESPN%20College%20Hoops%20%28USA%29%20%28v1.03%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "2.6 GB"
+      "fileSize": "2.6 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "ESPN College Hoops",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-e-redump-collection/ESPN%20College%20Hoops%20%28USA%29%20%28v1.02%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "2.4 GB"
     },
     {
       "title": "ESPN College Hoops 2K5",
@@ -1123,7 +1266,18 @@
         "https://archive.org/download/sony_playstation2_e/ESPN%20College%20Hoops%202K5%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "3.2 GB"
+      "fileSize": "3.2 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "ESPN College Hoops 2K5",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-e-redump-collection/ESPN%20College%20Hoops%202K5%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "3.0 GB"
     },
     {
       "title": "ESPN International Track & Field",
@@ -1132,7 +1286,18 @@
         "https://archive.org/download/sony_playstation2_e/ESPN%20International%20Track%20%26%20Field%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "350.0 MB"
+      "fileSize": "350.0 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "ESPN International Track & Field",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-e-redump-collection/ESPN%20International%20Track%20%26%20Field%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "279.4 MB"
     },
     {
       "title": "ESPN International Winter Sports",
@@ -1150,7 +1315,18 @@
         "https://archive.org/download/sony_playstation2_e/ESPN%20International%20Winter%20Sports%202002%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "362.9 MB"
+      "fileSize": "362.9 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "ESPN International Winter Sports 2002",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-e-redump-collection/ESPN%20International%20Winter%20Sports%202002%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "284.4 MB"
     },
     {
       "title": "ESPN Major League Baseball",
@@ -1159,7 +1335,18 @@
         "https://archive.org/download/sony_playstation2_e/ESPN%20Major%20League%20Baseball%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "1.2 GB"
+      "fileSize": "1.2 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "ESPN Major League Baseball",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-e-redump-collection/ESPN%20Major%20League%20Baseball%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "1.1 GB"
     },
     {
       "title": "ESPN MLS ExtraTime",
@@ -1168,7 +1355,18 @@
         "https://archive.org/download/sony_playstation2_e/ESPN%20MLS%20ExtraTime%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "382.8 MB"
+      "fileSize": "382.8 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "ESPN MLS ExtraTime",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-e-redump-collection/ESPN%20MLS%20ExtraTime%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "302.4 MB"
     },
     {
       "title": "ESPN National Hockey Night",
@@ -1177,7 +1375,18 @@
         "https://archive.org/download/sony_playstation2_e/ESPN%20National%20Hockey%20Night%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "445.0 MB"
+      "fileSize": "445.0 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "ESPN National Hockey Night",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-e-redump-collection/ESPN%20National%20Hockey%20Night%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "351.0 MB"
     },
     {
       "title": "ESPN NBA 2K5",
@@ -1185,6 +1394,17 @@
       "uris": [
         "https://archive.org/download/sony_playstation2_e/ESPN%20NBA%202K5%20%28USA%29.zip"
       ],
+      "uploadDate": null,
+      "fileSize": "2.4 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "ESPN NBA 2K5",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-e-redump-collection/ESPN%20NBA%202K5%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
       "uploadDate": null,
       "fileSize": "2.4 GB"
     },
@@ -1195,7 +1415,18 @@
         "https://archive.org/download/sony_playstation2_e/ESPN%20NBA%202Night%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "463.7 MB"
+      "fileSize": "463.7 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "ESPN NBA 2Night",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-e-redump-collection/ESPN%20NBA%202Night%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "383.4 MB"
     },
     {
       "title": "ESPN NBA 2Night 2002",
@@ -1204,7 +1435,18 @@
         "https://archive.org/download/sony_playstation2_e/ESPN%20NBA%202Night%202002%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "434.3 MB"
+      "fileSize": "434.3 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "ESPN NBA 2Night 2002",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-e-redump-collection/ESPN%20NBA%202Night%202002%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "363.5 MB"
     },
     {
       "title": "ESPN NBA Basketball",
@@ -1212,6 +1454,17 @@
       "uris": [
         "https://archive.org/download/sony_playstation2_e/ESPN%20NBA%20Basketball%20%28USA%29.zip"
       ],
+      "uploadDate": null,
+      "fileSize": "1.5 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "ESPN NBA Basketball",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-e-redump-collection/ESPN%20NBA%20Basketball%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
       "uploadDate": null,
       "fileSize": "1.5 GB"
     },
@@ -1222,7 +1475,18 @@
         "https://archive.org/download/sony_playstation2_e/ESPN%20NFL%202K5%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "3.5 GB"
+      "fileSize": "3.5 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "ESPN NFL 2K5",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-e-redump-collection/ESPN%20NFL%202K5%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "3.4 GB"
     },
     {
       "title": "ESPN NFL Football",
@@ -1231,7 +1495,18 @@
         "https://archive.org/download/sony_playstation2_e/ESPN%20NFL%20Football%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "3.0 GB"
+      "fileSize": "3.0 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "ESPN NFL Football",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-e-redump-collection/ESPN%20NFL%20Football%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "2.9 GB"
     },
     {
       "title": "ESPN NFL PrimeTime 2002",
@@ -1240,7 +1515,18 @@
         "https://archive.org/download/sony_playstation2_e/ESPN%20NFL%20PrimeTime%202002%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "584.2 MB"
+      "fileSize": "584.2 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "ESPN NFL PrimeTime 2002",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-e-redump-collection/ESPN%20NFL%20PrimeTime%202002%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "481.9 MB"
     },
     {
       "title": "ESPN NHL 2K5",
@@ -1249,7 +1535,18 @@
         "https://archive.org/download/sony_playstation2_e/ESPN%20NHL%202K5%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "3.2 GB"
+      "fileSize": "3.2 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "ESPN NHL 2K5",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-e-redump-collection/ESPN%20NHL%202K5%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "3.1 GB"
     },
     {
       "title": "ESPN NHL Hockey",
@@ -1257,6 +1554,17 @@
       "uris": [
         "https://archive.org/download/sony_playstation2_e/ESPN%20NHL%20Hockey%20%28USA%29.zip"
       ],
+      "uploadDate": null,
+      "fileSize": "1.3 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "ESPN NHL Hockey",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-e-redump-collection/ESPN%20NHL%20Hockey%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
       "uploadDate": null,
       "fileSize": "1.3 GB"
     },
@@ -1267,6 +1575,17 @@
         "https://archive.org/download/sony_playstation2_e/ESPN%20Winter%20X%20Games%20Snowboarding%20%28USA%29.zip"
       ],
       "uploadDate": null,
+      "fileSize": "1.3 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "ESPN Winter X Games Snowboarding",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-e-redump-collection/ESPN%20Winter%20X%20Games%20Snowboarding%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
       "fileSize": "1.3 GB"
     },
     {
@@ -1276,7 +1595,18 @@
         "https://archive.org/download/sony_playstation2_e/ESPN%20X%20Games%20Skateboarding%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "403.9 MB"
+      "fileSize": "403.9 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "ESPN X Games Skateboarding",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-e-redump-collection/ESPN%20X%20Games%20Skateboarding%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "333.8 MB"
     },
     {
       "title": "Eternal Poison",
@@ -1284,6 +1614,17 @@
       "uris": [
         "https://archive.org/download/sony_playstation2_e/Eternal%20Poison%20%28USA%29.zip"
       ],
+      "uploadDate": null,
+      "fileSize": "1.8 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Eternal Poison",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-e-redump-collection/Eternal%20Poison%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
       "uploadDate": null,
       "fileSize": "1.8 GB"
     },
@@ -1303,7 +1644,18 @@
         "https://archive.org/download/sony_playstation2_e/Eternal%20Ring%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "721.1 MB"
+      "fileSize": "721.1 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Eternal Ring",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-e-redump-collection/Eternal%20Ring%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "634.8 MB"
     },
     {
       "title": "Eureka Seven Vol. 1: The New Wave",
@@ -1312,7 +1664,18 @@
         "https://archive.org/download/sony_playstation2_e/Eureka%20Seven%20Vol.%201%20-%20The%20New%20Wave%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "1.0 GB"
+      "fileSize": "1.0 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Eureka Seven Vol. 1: The New Wave",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-e-redump-collection/Eureka%20Seven%20Vol.%201%20-%20The%20New%20Wave%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "969.4 MB"
     },
     {
       "title": "Eureka Seven Vol. 2: The New Vision",
@@ -1321,7 +1684,18 @@
         "https://archive.org/download/sony_playstation2_e/Eureka%20Seven%20Vol.%202%20-%20The%20New%20Vision%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "1.4 GB"
+      "fileSize": "1.4 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Eureka Seven Vol. 2: The New Vision",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-e-redump-collection/Eureka%20Seven%20Vol.%202%20-%20The%20New%20Vision%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "1.3 GB"
     },
     {
       "title": "Euro Rally Champion",
@@ -1357,7 +1731,18 @@
         "https://archive.org/download/sony_playstation2_e/Everblue%202%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "368.8 MB"
+      "fileSize": "368.8 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Everblue 2",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-e-redump-collection/Everblue%202%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "274.4 MB"
     },
     {
       "title": "Evergrace",
@@ -1366,7 +1751,18 @@
         "https://archive.org/download/sony_playstation2_e/Evergrace%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "902.8 MB"
+      "fileSize": "902.8 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Evergrace",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-e-redump-collection/Evergrace%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "772.8 MB"
     },
     {
       "title": "EverQuest: Online Adventures",
@@ -1375,7 +1771,18 @@
         "https://archive.org/download/sony_playstation2_e/EverQuest%20-%20Online%20Adventures%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "783.2 MB"
+      "fileSize": "783.2 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "EverQuest: Online Adventures",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-e-redump-collection/EverQuest%20-%20Online%20Adventures%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "741.8 MB"
     },
     {
       "title": "EverQuest: Online Adventures: Frontiers",
@@ -1384,7 +1791,18 @@
         "https://archive.org/download/sony_playstation2_e/EverQuest%20-%20Online%20Adventures%20-%20Frontiers%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "1.3 GB"
+      "fileSize": "1.3 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "EverQuest: Online Adventures: Frontiers",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-e-redump-collection/EverQuest%20-%20Online%20Adventures%20-%20Frontiers%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "1.2 GB"
     },
     {
       "title": "Everybody's Golf",
@@ -1411,7 +1829,18 @@
         "https://archive.org/download/sony_playstation2_e/Evil%20Dead%20-%20A%20Fistful%20of%20Boomstick%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "1.4 GB"
+      "fileSize": "1.4 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Evil Dead: A Fistful of Boomstick",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-e-redump-collection/Evil%20Dead%20-%20A%20Fistful%20of%20Boomstick%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "1.3 GB"
     },
     {
       "title": "Evil Dead: Regeneration",
@@ -1419,6 +1848,17 @@
       "uris": [
         "https://archive.org/download/sony_playstation2_e/Evil%20Dead%20-%20Regeneration%20%28USA%29.zip"
       ],
+      "uploadDate": null,
+      "fileSize": "2.1 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Evil Dead: Regeneration",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-e-redump-collection/Evil%20Dead%20-%20Regeneration%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
       "uploadDate": null,
       "fileSize": "2.1 GB"
     },
@@ -1447,7 +1887,18 @@
         "https://archive.org/download/sony_playstation2_e/Evolution%20Skateboarding%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "1006.9 MB"
+      "fileSize": "1006.9 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Evolution Skateboarding",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-e-redump-collection/Evolution%20Skateboarding%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "987.0 MB"
     },
     {
       "title": "Evolution Snowboarding",
@@ -1455,6 +1906,17 @@
       "uris": [
         "https://archive.org/download/sony_playstation2_e/Evolution%20Snowboarding%20%28USA%29.zip"
       ],
+      "uploadDate": null,
+      "fileSize": "1.4 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Evolution Snowboarding",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-e-redump-collection/Evolution%20Snowboarding%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
       "uploadDate": null,
       "fileSize": "1.4 GB"
     },
@@ -1465,7 +1927,18 @@
         "https://archive.org/download/sony_playstation2_e/Extermination%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "669.0 MB"
+      "fileSize": "669.0 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Extermination",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-e-redump-collection/Extermination%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "652.7 MB"
     },
     {
       "title": "Extreme Sprint 3010",
@@ -1519,7 +1992,18 @@
         "https://archive.org/download/sony_playstation2_e/EyeToy%20-%20Antigrav%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "962.5 MB"
+      "fileSize": "962.5 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "EyeToy: Antigrav",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-e-redump-collection/EyeToy%20-%20Antigrav%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "953.2 MB"
     },
     {
       "title": "EyeToy: Chat",
@@ -1555,6 +2039,17 @@
         "https://archive.org/download/sony_playstation2_e/EyeToy%20-%20Groove%20%28USA%29.zip"
       ],
       "uploadDate": null,
+      "fileSize": "1.3 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "EyeToy: Groove",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-e-redump-collection/EyeToy%20-%20Groove%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
       "fileSize": "1.3 GB"
     },
     {
@@ -1564,7 +2059,18 @@
         "https://archive.org/download/sony_playstation2_e/EyeToy%20-%20Kinetic%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "1.8 GB"
+      "fileSize": "1.8 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "EyeToy: Kinetic",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-e-redump-collection/EyeToy%20-%20Kinetic%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "1.7 GB"
     },
     {
       "title": "EyeToy: Kinetic Combat",
@@ -1591,7 +2097,18 @@
         "https://archive.org/download/sony_playstation2_e/EyeToy%20-%20Operation%20Spy%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "566.1 MB"
+      "fileSize": "566.1 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "EyeToy: Operation Spy",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-e-redump-collection/EyeToy%20-%20Operation%20Spy%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "498.9 MB"
     },
     {
       "title": "EyeToy: Play",
@@ -1600,7 +2117,18 @@
         "https://archive.org/download/sony_playstation2_e/EyeToy%20-%20Play%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "451.8 MB"
+      "fileSize": "451.8 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "EyeToy: Play",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-e-redump-collection/EyeToy%20-%20Play%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "416.3 MB"
     },
     {
       "title": "EyeToy: Play 2",
@@ -1609,7 +2137,18 @@
         "https://archive.org/download/sony_playstation2_e/EyeToy%20-%20Play%202%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "833.7 MB"
+      "fileSize": "833.7 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "EyeToy: Play 2",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-e-redump-collection/EyeToy%20-%20Play%202%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "828.4 MB"
     },
     {
       "title": "EyeToy: Play 3",
