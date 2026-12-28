@@ -6877,7 +6877,18 @@
         "https://archive.org/download/sony_playstation2_q/Q-Ball%20-%20Billiards%20Master%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "216.3 MB"
+      "fileSize": "216.3 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Q-Ball: Billiards Master",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-q-redump-collection/Q-Ball%20-%20Billiards%20Master%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "174.8 MB"
     },
     {
       "title": "Quake III: Revolution",
@@ -6886,7 +6897,18 @@
         "https://archive.org/download/sony_playstation2_q/Quake%20III%20-%20Revolution%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "500.4 MB"
+      "fileSize": "500.4 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Quake III: Revolution",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-q-redump-collection/Quake%20III%20-%20Revolution%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "428.6 MB"
     },
     {
       "title": "Quest for Sleeping Beauty",
