@@ -107,6 +107,17 @@
         "https://archive.org/download/sony_playstation2_r/Red%20Dead%20Revolver%20%28USA%29.zip"
       ],
       "uploadDate": null,
+      "fileSize": "1.7 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Red Dead Revolver",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Red%20Dead%20Revolver%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
       "fileSize": "1.7 GB"
     },
     {
@@ -116,7 +127,18 @@
         "https://archive.org/download/sony_playstation2_r/Resident%20Evil%204%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "3.4 GB"
+      "fileSize": "3.4 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Resident Evil 4",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Resident%20Evil%204%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "3.2 GB"
     },
     {
       "title": "Resident Evil: Code: Veronica X",
@@ -124,6 +146,17 @@
       "uris": [
         "https://archive.org/download/sony_playstation2_r/Resident%20Evil%20-%20Code%20-%20Veronica%20X%20%28USA%29.zip"
       ],
+      "uploadDate": null,
+      "fileSize": "1.5 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Resident Evil: Code: Veronica X",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Resident%20Evil%20-%20Code%20-%20Veronica%20X%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
       "uploadDate": null,
       "fileSize": "1.5 GB"
     },
@@ -134,6 +167,17 @@
         "https://archive.org/download/sony_playstation2_r/Resident%20Evil%20-%20Dead%20Aim%20%28USA%29.zip"
       ],
       "uploadDate": null,
+      "fileSize": "1.9 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Resident Evil: Dead Aim",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Resident%20Evil%20-%20Dead%20Aim%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
       "fileSize": "1.9 GB"
     },
     {
@@ -143,7 +187,18 @@
         "https://archive.org/download/sony_playstation2_r/Resident%20Evil%20-%20Outbreak%20%28USA%29%20%28v2.00%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "3.3 GB"
+      "fileSize": "3.3 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Resident Evil: Outbreak",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Resident%20Evil%20-%20Outbreak%20%28USA%29%20%28v1.01%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "3.2 GB"
     },
     {
       "title": "Resident Evil Outbreak: File #2",
@@ -152,7 +207,18 @@
         "https://archive.org/download/sony_playstation2_r/Resident%20Evil%20-%20Outbreak%20-%20File%202%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "3.4 GB"
+      "fileSize": "3.4 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Resident Evil Outbreak: File #2",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Resident%20Evil%20-%20Outbreak%20-%20File%202%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "3.3 GB"
     },
     {
       "title": "Ratchet & Clank",
@@ -160,6 +226,17 @@
       "uris": [
         "https://archive.org/download/sony_playstation2_r/Ratchet%20%26%20Clank%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip"
       ],
+      "uploadDate": null,
+      "fileSize": "3.4 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Ratchet & Clank",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Ratchet%20%26%20Clank%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.chd"
+      ],
+      "label": "رابط 2",
       "uploadDate": null,
       "fileSize": "3.4 GB"
     },
@@ -170,6 +247,17 @@
         "https://archive.org/download/sony_playstation2_r/Ratchet%20%26%20Clank%20-%20Going%20Commando%20%28USA%29%20%28v2.00%29.zip"
       ],
       "uploadDate": null,
+      "fileSize": "2.9 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Ratchet & Clank: Going Commando",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Ratchet%20%26%20Clank%20-%20Going%20Commando%20%28USA%29%20%28v1.01%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
       "fileSize": "2.9 GB"
     },
     {
@@ -179,7 +267,18 @@
         "https://archive.org/download/sony_playstation2_r/Ratchet%20%26%20Clank%20-%20Up%20Your%20Arsenal%20%28USA%29%20%28En%2CFr%2CEs%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "3.3 GB"
+      "fileSize": "3.3 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Ratchet & Clank: Up Your Arsenal",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Ratchet%20%26%20Clank%20-%20Up%20Your%20Arsenal%20%28USA%29%20%28En%2CFr%2CEs%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "3.2 GB"
     },
     {
       "title": "Ratchet: Deadlocked",
@@ -188,7 +287,18 @@
         "https://archive.org/download/sony_playstation2_r/Ratchet%20-%20Deadlocked%20%28USA%29%20%28En%2CFr%2CEs%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "3.2 GB"
+      "fileSize": "3.2 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Ratchet: Deadlocked",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Ratchet%20-%20Deadlocked%20%28USA%29%20%28En%2CFr%2CEs%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "3.0 GB"
     },
     {
       "title": "Rogue Galaxy",
@@ -197,7 +307,18 @@
         "https://archive.org/download/sony_playstation2_r/Rogue%20Galaxy%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "4.9 GB"
+      "fileSize": "4.9 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Rogue Galaxy",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Rogue%20Galaxy%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "4.0 GB"
     },
     {
       "title": "Ridge Racer V",
@@ -206,7 +327,18 @@
         "https://archive.org/download/sony_playstation2_r/Ridge%20Racer%20V%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "619.7 MB"
+      "fileSize": "619.7 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Ridge Racer V",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Ridge%20Racer%20V%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "520.7 MB"
     },
     {
       "title": "Rule of Rose",
@@ -215,7 +347,18 @@
         "https://archive.org/download/sony_playstation2_r/Rule%20of%20Rose%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "2.3 GB"
+      "fileSize": "2.3 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Rule of Rose",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Rule%20of%20Rose%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "2.1 GB"
     },
     {
       "title": "Rez",
@@ -224,7 +367,18 @@
         "https://archive.org/download/sony_playstation2_r/Rez%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "152.7 MB"
+      "fileSize": "152.7 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Rez",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Rez%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "118.4 MB"
     },
     {
       "title": "Red Faction",
@@ -233,7 +387,18 @@
         "https://archive.org/download/sony_playstation2_r/Red%20Faction%20%28USA%29%20%28v2.00%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "1.3 GB"
+      "fileSize": "1.3 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Red Faction",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Red%20Faction%20%28USA%29%20%28v1.01%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "1.0 GB"
     },
     {
       "title": "Red Faction II",
@@ -241,6 +406,17 @@
       "uris": [
         "https://archive.org/download/sony_playstation2_r/Red%20Faction%20II%20%28USA%29.zip"
       ],
+      "uploadDate": null,
+      "fileSize": "1.6 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Red Faction II",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Red%20Faction%20II%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
       "uploadDate": null,
       "fileSize": "1.6 GB"
     },
@@ -251,7 +427,18 @@
         "https://archive.org/download/sony_playstation2_r/Rayman%203%20-%20Hoodlum%20Havoc%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "2.4 GB"
+      "fileSize": "2.4 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Rayman 3: Hoodlum Havoc",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Rayman%203%20-%20Hoodlum%20Havoc%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "2.2 GB"
     },
     {
       "title": "Radiata Stories",
@@ -260,7 +447,18 @@
         "https://archive.org/download/sony_playstation2_r/Radiata%20Stories%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "2.4 GB"
+      "fileSize": "2.4 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Radiata Stories",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Radiata%20Stories%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "2.3 GB"
     },
     {
       "title": "Rocky Legends",
@@ -268,6 +466,17 @@
       "uris": [
         "https://archive.org/download/sony_playstation2_r/Rocky%20Legends%20%28USA%29.zip"
       ],
+      "uploadDate": null,
+      "fileSize": "1.8 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Rocky Legends",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Rocky%20Legends%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
       "uploadDate": null,
       "fileSize": "1.8 GB"
     },
@@ -278,6 +487,17 @@
         "https://archive.org/download/sony_playstation2_r/Rygar%20-%20The%20Legendary%20Adventure%20%28USA%29.zip"
       ],
       "uploadDate": null,
+      "fileSize": "1.1 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Rygar: The Legendary Adventure",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Rygar%20-%20The%20Legendary%20Adventure%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
       "fileSize": "1.1 GB"
     },
     {
@@ -287,7 +507,18 @@
         "https://archive.org/download/sony_playstation2_r/Romancing%20SaGa%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "2.6 GB"
+      "fileSize": "2.6 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Romancing SaGa",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Romancing%20SaGa%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "2.4 GB"
     },
     {
       "title": "Rumble Roses",
@@ -296,7 +527,18 @@
         "https://archive.org/download/sony_playstation2_r/Rumble%20Roses%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "1021.4 MB"
+      "fileSize": "1021.4 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Rumble Roses",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Rumble%20Roses%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "904.4 MB"
     },
     {
       "title": "Silent Hill 2",
@@ -10785,7 +11027,18 @@
         "https://archive.org/download/sony_playstation2_r/R-Racing%20Evolution%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "884.1 MB"
+      "fileSize": "884.1 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "R-Racing Evolution",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/R-Racing%20Evolution%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "874.6 MB"
     },
     {
       "title": "R-Type Final",
@@ -10794,7 +11047,18 @@
         "https://archive.org/download/sony_playstation2_r/R-Type%20Final%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "2.6 GB"
+      "fileSize": "2.6 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "R-Type Final",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/R-Type%20Final%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "2.4 GB"
     },
     {
       "title": "Raceway: Drag & Stock Racing",
@@ -10848,7 +11112,18 @@
         "https://archive.org/download/sony_playstation2_r/Raiden%20III%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "183.8 MB"
+      "fileSize": "183.8 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Raiden III",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Raiden%20III%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "154.5 MB"
     },
     {
       "title": "Rally Championship",
@@ -10866,7 +11141,18 @@
         "https://archive.org/download/sony_playstation2_r/Rally%20Fusion%20-%20Race%20of%20Champions%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "298.9 MB"
+      "fileSize": "298.9 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Rally Fusion: Race of Champions",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Rally%20Fusion%20-%20Race%20of%20Champions%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "297.3 MB"
     },
     {
       "title": "Rampage: Total Destruction",
@@ -10875,7 +11161,18 @@
         "https://archive.org/download/sony_playstation2_r/Rampage%20-%20Total%20Destruction%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "1001.3 MB"
+      "fileSize": "1001.3 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Rampage: Total Destruction",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Rampage%20-%20Total%20Destruction%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "1.1 GB"
     },
     {
       "title": "Rapala Pro Bass Fishing",
@@ -10884,7 +11181,18 @@
         "https://archive.org/download/sony_playstation2_r/Rapala%20Pro%20Bass%20Fishing%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "677.5 MB"
+      "fileSize": "677.5 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Rapala Pro Bass Fishing",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Rapala%20Pro%20Bass%20Fishing%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "657.5 MB"
     },
     {
       "title": "Rapala Pro Fishing",
@@ -10893,7 +11201,18 @@
         "https://archive.org/download/sony_playstation2_r/Rapala%20Pro%20Fishing%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "571.1 MB"
+      "fileSize": "571.1 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Rapala Pro Fishing",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Rapala%20Pro%20Fishing%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "571.2 MB"
     },
     {
       "title": "Ratchet & Clank 2",
@@ -10920,7 +11239,18 @@
         "https://archive.org/download/sony_playstation2_r/Ratchet%20%26%20Clank%20-%20Size%20Matters%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "1.4 GB"
+      "fileSize": "1.4 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Ratchet & Clank: Size Matters",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Ratchet%20%26%20Clank%20-%20Size%20Matters%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "1.3 GB"
     },
     {
       "title": "Ratchet: Gladiator",
@@ -10947,7 +11277,18 @@
         "https://archive.org/download/sony_playstation2_r/Rayman%202%20-%20Revolution%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "2.7 GB"
+      "fileSize": "2.7 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Rayman 2: Revolution",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Rayman%202%20-%20Revolution%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "1.5 GB"
     },
     {
       "title": "Rayman Arena",
@@ -10956,7 +11297,18 @@
         "https://archive.org/download/sony_playstation2_r/Rayman%20Arena%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "544.2 MB"
+      "fileSize": "544.2 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Rayman Arena",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Rayman%20Arena%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "479.9 MB"
     },
     {
       "title": "Rayman M",
@@ -10983,6 +11335,17 @@
         "https://archive.org/download/sony_playstation2_r/Rayman%20-%20Raving%20Rabbids%20%28USA%29%20%28En%2CFr%2CEs%29.zip"
       ],
       "uploadDate": null,
+      "fileSize": "1.2 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Rayman: Raving Rabbids",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Rayman%20-%20Raving%20Rabbids%20%28USA%29%20%28En%2CFr%2CEs%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
       "fileSize": "1.2 GB"
     },
     {
@@ -10992,7 +11355,18 @@
         "https://archive.org/download/sony_playstation2_r/RC%20Revenge%20Pro%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "588.6 MB"
+      "fileSize": "588.6 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "RC Revenge Pro",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/RC%20Revenge%20Pro%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "501.4 MB"
     },
     {
       "title": "RC Toy Machines",
@@ -11010,7 +11384,18 @@
         "https://archive.org/download/sony_playstation2_r/Ready%202%20Rumble%20Boxing%20-%20Round%202%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "572.7 MB"
+      "fileSize": "572.7 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Ready 2 Rumble Boxing: Round 2",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Ready%202%20Rumble%20Boxing%20-%20Round%202%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "482.5 MB"
     },
     {
       "title": "Real Madrid: The Game",
@@ -11028,7 +11413,18 @@
         "https://archive.org/download/sony_playstation2_r/Real%20Pool%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "379.9 MB"
+      "fileSize": "379.9 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Real Pool",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Real%20Pool%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "324.5 MB"
     },
     {
       "title": "Real World Golf",
@@ -11037,7 +11433,18 @@
         "https://archive.org/download/sony_playstation2_r/Real%20World%20Golf%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "447.3 MB"
+      "fileSize": "447.3 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Real World Golf",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Real%20World%20Golf%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "384.3 MB"
     },
     {
       "title": "Real World Golf 2007",
@@ -11100,7 +11507,18 @@
         "https://archive.org/download/sony_playstation2_r/Rebel%20Raiders%20-%20Operation%20Nighthawk%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "221.4 MB"
+      "fileSize": "221.4 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Rebel Raiders: Operation Nighthawk",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Rebel%20Raiders%20-%20Operation%20Nighthawk%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "167.5 MB"
     },
     {
       "title": "Red Baron",
@@ -11118,7 +11536,18 @@
         "https://archive.org/download/sony_playstation2_r/Red%20Ninja%20-%20End%20of%20Honor%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "1.8 GB"
+      "fileSize": "1.8 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Red Ninja: End of Honor",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Red%20Ninja%20-%20End%20of%20Honor%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "1.7 GB"
     },
     {
       "title": "Red Ninja: End of Honour",
@@ -11145,7 +11574,18 @@
         "https://archive.org/download/sony_playstation2_r/RedCard%2020-03%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "1.8 GB"
+      "fileSize": "1.8 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "RedCard 20-03",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/RedCard%2020-03%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "1.7 GB"
     },
     {
       "title": "Reel Fishing III",
@@ -11154,7 +11594,18 @@
         "https://archive.org/download/sony_playstation2_r/Reel%20Fishing%20III%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "486.6 MB"
+      "fileSize": "486.6 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Reel Fishing III",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Reel%20Fishing%20III%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "395.6 MB"
     },
     {
       "title": "Reign of Fire",
@@ -11162,6 +11613,17 @@
       "uris": [
         "https://archive.org/download/sony_playstation2_r/Reign%20of%20Fire%20%28USA%29.zip"
       ],
+      "uploadDate": null,
+      "fileSize": "1.2 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Reign of Fire",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Reign%20of%20Fire%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
       "uploadDate": null,
       "fileSize": "1.2 GB"
     },
@@ -11172,7 +11634,18 @@
         "https://archive.org/download/sony_playstation2_r/Reservoir%20Dogs%20%28USA%29%20%28En%2CFr%2CEs%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "2.1 GB"
+      "fileSize": "2.1 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Reservoir Dogs",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Reservoir%20Dogs%20%28USA%29%20%28En%2CFr%2CEs%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "1.9 GB"
     },
     {
       "title": "Resident Evil: Survivor 2: Code: Veronica",
@@ -11199,6 +11672,17 @@
         "https://archive.org/download/sony_playstation2_r/Return%20to%20Castle%20Wolfenstein%20-%20Operation%20Resurrection%20%28USA%29.zip"
       ],
       "uploadDate": null,
+      "fileSize": "1.9 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Return to Castle Wolfenstein: Operation Resurrection",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Return%20to%20Castle%20Wolfenstein%20-%20Operation%20Resurrection%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
       "fileSize": "1.9 GB"
     },
     {
@@ -11216,6 +11700,17 @@
       "uris": [
         "https://archive.org/download/sony_playstation2_r/Ribbit%20King%20%28USA%29%20%28En%2CEs%29.zip"
       ],
+      "uploadDate": null,
+      "fileSize": "1.1 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Ribbit King",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Ribbit%20King%20%28USA%29%20%28En%2CEs%29.chd"
+      ],
+      "label": "رابط 2",
       "uploadDate": null,
       "fileSize": "1.1 GB"
     },
@@ -11262,7 +11757,18 @@
         "https://archive.org/download/sony_playstation2_r/Riding%20Star%20%28USA%29%20%28En%2CFr%2CEs%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "418.3 MB"
+      "fileSize": "418.3 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Riding Star",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Riding%20Star%20%28USA%29%20%28En%2CFr%2CEs%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "394.4 MB"
     },
     {
       "title": "Riding Star 3",
@@ -11289,7 +11795,18 @@
         "https://archive.org/download/sony_playstation2_r/Ring%20of%20Red%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "407.0 MB"
+      "fileSize": "407.0 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Ring of Red",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Ring%20of%20Red%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "325.8 MB"
     },
     {
       "title": "Rise of the Kasai",
@@ -11297,6 +11814,17 @@
       "uris": [
         "https://archive.org/download/sony_playstation2_r/Rise%20of%20the%20Kasai%20%28USA%29.zip"
       ],
+      "uploadDate": null,
+      "fileSize": "2.4 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Rise of the Kasai",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Rise%20of%20the%20Kasai%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
       "uploadDate": null,
       "fileSize": "2.4 GB"
     },
@@ -11307,7 +11835,18 @@
         "https://archive.org/download/sony_playstation2_r/Risk%20-%20Global%20Domination%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "282.7 MB"
+      "fileSize": "282.7 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Risk: Global Domination",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Risk%20-%20Global%20Domination%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "231.3 MB"
     },
     {
       "title": "River King: A Wonderful Journey",
@@ -11316,7 +11855,18 @@
         "https://archive.org/download/sony_playstation2_r/River%20King%20-%20A%20Wonderful%20Journey%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "575.3 MB"
+      "fileSize": "575.3 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "River King: A Wonderful Journey",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/River%20King%20-%20A%20Wonderful%20Journey%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "497.9 MB"
     },
     {
       "title": "RLH: Run Like Hell",
@@ -11325,7 +11875,18 @@
         "https://archive.org/download/sony_playstation2_r/RLH%20-%20Run%20Like%20Hell%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "3.3 GB"
+      "fileSize": "3.3 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "RLH: Run Like Hell",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/RLH%20-%20Run%20Like%20Hell%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "3.2 GB"
     },
     {
       "title": "Road Rage 3",
@@ -11343,7 +11904,18 @@
         "https://archive.org/download/sony_playstation2_r/Road%20Trip%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "286.8 MB"
+      "fileSize": "286.8 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Road Trip",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Road%20Trip%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "208.2 MB"
     },
     {
       "title": "Road Trip Adventure",
@@ -11361,7 +11933,18 @@
         "https://archive.org/download/sony_playstation2_r/RoadKill%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "1.3 GB"
+      "fileSize": "1.3 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "RoadKill",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/RoadKill%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "1.2 GB"
     },
     {
       "title": "Robin Hood 2: The Siege",
@@ -11388,6 +11971,17 @@
         "https://archive.org/download/sony_playstation2_r/Robin%20Hood%20-%20Defender%20of%20the%20Crown%20%28USA%29.zip"
       ],
       "uploadDate": null,
+      "fileSize": "1.0 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Robin Hood: Defender of the Crown",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Robin%20Hood%20-%20Defender%20of%20the%20Crown%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
       "fileSize": "1.0 GB"
     },
     {
@@ -11406,7 +12000,18 @@
         "https://archive.org/download/sony_playstation2_r/Robot%20Alchemic%20Drive%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "391.9 MB"
+      "fileSize": "391.9 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Robot Alchemic Drive",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Robot%20Alchemic%20Drive%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "331.6 MB"
     },
     {
       "title": "Robot Warlords",
@@ -11433,7 +12038,18 @@
         "https://archive.org/download/sony_playstation2_r/Robotech%20-%20Battlecry%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "1.7 GB"
+      "fileSize": "1.7 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Robotech: Battlecry",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Robotech%20-%20Battlecry%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "1.6 GB"
     },
     {
       "title": "Robotech: Invasion",
@@ -11442,7 +12058,18 @@
         "https://archive.org/download/sony_playstation2_r/Robotech%20-%20Invasion%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "1006.7 MB"
+      "fileSize": "1006.7 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Robotech: Invasion",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Robotech%20-%20Invasion%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "950.0 MB"
     },
     {
       "title": "Robots",
@@ -11450,6 +12077,17 @@
       "uris": [
         "https://archive.org/download/sony_playstation2_r/Robots%20%28USA%29.zip"
       ],
+      "uploadDate": null,
+      "fileSize": "1.2 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Robots",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Robots%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
       "uploadDate": null,
       "fileSize": "1.2 GB"
     },
@@ -11460,6 +12098,17 @@
         "https://archive.org/download/sony_playstation2_r/Rock%20Band%20%28USA%29.zip"
       ],
       "uploadDate": null,
+      "fileSize": "7.4 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Rock Band",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Rock%20Band%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
       "fileSize": "7.4 GB"
     },
     {
@@ -11469,7 +12118,18 @@
         "https://archive.org/download/sony_playstation2_r/Rock%20Band%202%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "7.5 GB"
+      "fileSize": "7.5 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Rock Band 2",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Rock%20Band%202%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "7.6 GB"
     },
     {
       "title": "Rock Band Track Pack: Classic Rock",
@@ -11477,6 +12137,17 @@
       "uris": [
         "https://archive.org/download/sony_playstation2_r/Rock%20Band%20Track%20Pack%20-%20Classic%20Rock%20%28USA%29.zip"
       ],
+      "uploadDate": null,
+      "fileSize": "2.8 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Rock Band Track Pack: Classic Rock",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Rock%20Band%20Track%20Pack%20-%20Classic%20Rock%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
       "uploadDate": null,
       "fileSize": "2.8 GB"
     },
@@ -11486,6 +12157,17 @@
       "uris": [
         "https://archive.org/download/sony_playstation2_r/Rock%20Band%20-%20Country%20Track%20Pack%20%28USA%29.zip"
       ],
+      "uploadDate": null,
+      "fileSize": "3.3 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Rock Band: Country Track Pack",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Rock%20Band%20-%20Country%20Track%20Pack%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
       "uploadDate": null,
       "fileSize": "3.3 GB"
     },
@@ -11514,6 +12196,17 @@
         "https://archive.org/download/sony_playstation2_r/Rock%20Band%20-%20Track%20Pack%20Volume%201%20%28USA%29.zip"
       ],
       "uploadDate": null,
+      "fileSize": "2.6 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Rock Band: Track Pack Volume 1",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Rock%20Band%20-%20Track%20Pack%20Volume%201%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
       "fileSize": "2.6 GB"
     },
     {
@@ -11523,7 +12216,18 @@
         "https://archive.org/download/sony_playstation2_r/Rock%20Band%20-%20Track%20Pack%20Volume%202%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "3.0 GB"
+      "fileSize": "3.0 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Rock Band: Track Pack Volume 2",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Rock%20Band%20-%20Track%20Pack%20Volume%202%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "3.1 GB"
     },
     {
       "title": "Rock'N'Roll Adventures",
@@ -11541,7 +12245,18 @@
         "https://archive.org/download/sony_playstation2_r/Rocky%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "991.3 MB"
+      "fileSize": "991.3 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Rocky",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Rocky%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "965.8 MB"
     },
     {
       "title": "Rogue Ops",
@@ -11549,6 +12264,17 @@
       "uris": [
         "https://archive.org/download/sony_playstation2_r/Rogue%20Ops%20%28USA%29.zip"
       ],
+      "uploadDate": null,
+      "fileSize": "1.4 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Rogue Ops",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Rogue%20Ops%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
       "uploadDate": null,
       "fileSize": "1.4 GB"
     },
@@ -11558,6 +12284,17 @@
       "uris": [
         "https://archive.org/download/sony_playstation2_r/Rogue%20Trooper%20%28USA%29.zip"
       ],
+      "uploadDate": null,
+      "fileSize": "1.6 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Rogue Trooper",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Rogue%20Trooper%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
       "uploadDate": null,
       "fileSize": "1.6 GB"
     },
@@ -11622,6 +12359,17 @@
         "https://archive.org/download/sony_playstation2_r/Romance%20of%20the%20Three%20Kingdoms%20IX%20%28USA%29.zip"
       ],
       "uploadDate": null,
+      "fileSize": "1.1 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Romance of the Three Kingdoms IX",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Romance%20of%20the%20Three%20Kingdoms%20IX%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
       "fileSize": "1.1 GB"
     },
     {
@@ -11631,7 +12379,18 @@
         "https://archive.org/download/sony_playstation2_r/Romance%20of%20the%20Three%20Kingdoms%20VII%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "293.2 MB"
+      "fileSize": "293.2 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Romance of the Three Kingdoms VII",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Romance%20of%20the%20Three%20Kingdoms%20VII%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "242.2 MB"
     },
     {
       "title": "Romance of the Three Kingdoms VIII",
@@ -11640,7 +12399,18 @@
         "https://archive.org/download/sony_playstation2_r/Romance%20of%20the%20Three%20Kingdoms%20VIII%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "301.7 MB"
+      "fileSize": "301.7 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Romance of the Three Kingdoms VIII",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Romance%20of%20the%20Three%20Kingdoms%20VIII%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "255.4 MB"
     },
     {
       "title": "Romance of the Three Kingdoms X",
@@ -11649,7 +12419,18 @@
         "https://archive.org/download/sony_playstation2_r/Romance%20of%20the%20Three%20Kingdoms%20X%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "564.8 MB"
+      "fileSize": "564.8 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Romance of the Three Kingdoms X",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Romance%20of%20the%20Three%20Kingdoms%20X%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "557.1 MB"
     },
     {
       "title": "Romance of the Three Kingdoms XI",
@@ -11657,6 +12438,17 @@
       "uris": [
         "https://archive.org/download/sony_playstation2_r/Romance%20of%20the%20Three%20Kingdoms%20XI%20%28USA%29.zip"
       ],
+      "uploadDate": null,
+      "fileSize": "1.4 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Romance of the Three Kingdoms XI",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Romance%20of%20the%20Three%20Kingdoms%20XI%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
       "uploadDate": null,
       "fileSize": "1.4 GB"
     },
@@ -11676,6 +12468,17 @@
         "https://archive.org/download/sony_playstation2_r/RPG%20Maker%203%20%28USA%29.zip"
       ],
       "uploadDate": null,
+      "fileSize": "1.7 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "RPG Maker 3",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/RPG%20Maker%203%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
       "fileSize": "1.7 GB"
     },
     {
@@ -11685,7 +12488,18 @@
         "https://archive.org/download/sony_playstation2_r/RPG%20Maker%20II%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "161.3 MB"
+      "fileSize": "161.3 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "RPG Maker II",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/RPG%20Maker%20II%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "117.9 MB"
     },
     {
       "title": "RPM Tuning",
@@ -11703,7 +12517,18 @@
         "https://archive.org/download/sony_playstation2_r/RS%20-%20Riding%20Spirits%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "2.2 GB"
+      "fileSize": "2.2 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "RS: Riding Spirits",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/RS%20-%20Riding%20Spirits%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "2.1 GB"
     },
     {
       "title": "RSII: Riding Spirits",
@@ -11730,7 +12555,18 @@
         "https://archive.org/download/sony_playstation2_r/RTL%20Biathlon%202008%20%28USA%29%20%28En%2CFr%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "527.0 MB"
+      "fileSize": "527.0 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "RTL Biathlon 2008",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/RTL%20Biathlon%202008%20%28USA%29%20%28En%2CFr%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "468.1 MB"
     },
     {
       "title": "RTL Biathlon 2009",
@@ -11748,6 +12584,17 @@
         "https://archive.org/download/sony_playstation2_r/RTX%20-%20Red%20Rock%20%28USA%29.zip"
       ],
       "uploadDate": null,
+      "fileSize": "3.1 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "RTX: Red Rock",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/RTX%20-%20Red%20Rock%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
       "fileSize": "3.1 GB"
     },
     {
@@ -11757,7 +12604,18 @@
         "https://archive.org/download/sony_playstation2_r/Ruff%20Trigger%20-%20The%20Vanocore%20Conspiracy%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "1.5 GB"
+      "fileSize": "1.5 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Ruff Trigger: The Vanocore Conspiracy",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Ruff%20Trigger%20-%20The%20Vanocore%20Conspiracy%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "1.4 GB"
     },
     {
       "title": "Rugby",
@@ -11766,7 +12624,18 @@
         "https://archive.org/download/sony_playstation2_r/Rugby%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "399.3 MB"
+      "fileSize": "399.3 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Rugby",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Rugby%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "322.0 MB"
     },
     {
       "title": "Rugby 06",
@@ -11775,7 +12644,18 @@
         "https://archive.org/download/sony_playstation2_r/Rugby%2006%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "966.6 MB"
+      "fileSize": "966.6 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Rugby 06",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Rugby%2006%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "963.4 MB"
     },
     {
       "title": "Rugby 08",
@@ -11783,6 +12663,17 @@
       "uris": [
         "https://archive.org/download/sony_playstation2_r/Rugby%2008%20%28USA%29.zip"
       ],
+      "uploadDate": null,
+      "fileSize": "1.0 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Rugby 08",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Rugby%2008%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
       "uploadDate": null,
       "fileSize": "1.0 GB"
     },
@@ -11793,7 +12684,18 @@
         "https://archive.org/download/sony_playstation2_r/Rugby%202004%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "1.1 GB"
+      "fileSize": "1.1 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Rugby 2004",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Rugby%202004%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "1,015.3 MB"
     },
     {
       "title": "Rugby 2005",
@@ -11802,7 +12704,18 @@
         "https://archive.org/download/sony_playstation2_r/Rugby%202005%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "3.3 GB"
+      "fileSize": "3.3 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Rugby 2005",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Rugby%202005%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "3.1 GB"
     },
     {
       "title": "Rugby Challenge 2006",
@@ -11847,7 +12760,18 @@
         "https://archive.org/download/sony_playstation2_r/Rumble%20Racing%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "466.0 MB"
+      "fileSize": "466.0 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Rumble Racing",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Rumble%20Racing%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "391.8 MB"
     },
     {
       "title": "Runabout 3: Neo Age",
@@ -11865,7 +12789,18 @@
         "https://archive.org/download/sony_playstation2_r/Rune%20-%20Viking%20Warlord%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "451.0 MB"
+      "fileSize": "451.0 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Rune: Viking Warlord",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Rune%20-%20Viking%20Warlord%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "348.4 MB"
     },
     {
       "title": "The Red Star",
@@ -11874,7 +12809,18 @@
         "https://archive.org/download/sony_playstation2_r/Red%20Star%2C%20The%20%28USA%29.zip"
       ],
       "uploadDate": null,
-      "fileSize": "556.4 MB"
+      "fileSize": "556.4 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "The Red Star",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony-playstation-2-r-redump-collection/Red%20Star%2C%20The%20%28USA%29.chd"
+      ],
+      "label": "رابط 2",
+      "uploadDate": null,
+      "fileSize": "541.0 MB"
     },
     {
       "title": "Taiko Drum Master",
