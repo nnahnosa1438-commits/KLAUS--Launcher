@@ -88203,6 +88203,53 @@
       "uploadDate": null,
       "fileSize": "4.2 GB",
       "label": "رابط 2"
+    },
+    {
+      "title": "Oddworld: Abe's Oddysee: New 'n' Tasty!",
+      "platform": "Sony Playstation 3",
+      "uris": [
+        "https://archive.org/download/sony_playstation3_o_part1/Oddworld%20-%20Abe%27s%20Oddysee%20-%20New%20%27n%27%20Tasty%21%20%28USA%29%20%28En%2CFr%2CEs%2CPt%29.iso"
+      ],
+      "uploadDate": null,
+      "fileSize": "4.8 GB"
+    },
+    {
+      "title": "Oddworld: Stranger's Wrath HD",
+      "platform": "Sony Playstation 3",
+      "uris": [
+        "https://archive.org/download/sony_playstation3_o_part1/Oddworld%20-%20Stranger%27s%20Wrath%20HD%20%28USA%29%20%28En%2CFr%2CEs%2CPt%29.iso"
+      ],
+      "uploadDate": null,
+      "fileSize": "1.9 GB"
+    },
+    {
+      "title": "Odin Sphere: Leifthrasir",
+      "platform": "Sony Playstation 3",
+      "uris": [
+        "https://archive.org/download/sony_playstation3_o_part1/Odin%20Sphere%20-%20Leifthrasir%20%28USA%29.iso"
+      ],
+      "uploadDate": null,
+      "fileSize": "3.6 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Odin Sphere: Leifthrasir",
+      "platform": "Sony Playstation 3",
+      "uris": [
+        "https://archive.org/download/sony_playstation3_o_part1/Odin%20Sphere%20-%20Leifthrasir%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+      ],
+      "uploadDate": null,
+      "fileSize": "4.5 GB",
+      "label": "رابط 2"
+    },
+    {
+      "title": "Of Orcs and Men",
+      "platform": "Sony Playstation 3",
+      "uris": [
+        "https://archive.org/download/sony_playstation3_o_part1/Of%20Orcs%20and%20Men%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+      ],
+      "uploadDate": null,
+      "fileSize": "2.9 GB"
     }
   ]
 }
