@@ -95761,6 +95761,26 @@
       "uploadDate": null,
       "fileSize": "1.5 GB",
       "label": "رابط 1"
+    },
+    {
+      "title": "Metal Gear & Metal Gear 2: Solid Snake",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony_playstation2_m_part2/Metal%20Gear%20%26%20Metal%20Gear%202%20-%20Solid%20Snake%20%28Japan%29.zip"
+      ],
+      "uploadDate": null,
+      "fileSize": "287.2 MB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Metal Gear Online",
+      "platform": "Sony Playstation 2",
+      "uris": [
+        "https://archive.org/download/sony_playstation2_m_part2/Metal%20Gear%20Online%20%28Japan%29.zip"
+      ],
+      "uploadDate": null,
+      "fileSize": "1.8 GB",
+      "label": "رابط 1"
     }
   ]
 }
