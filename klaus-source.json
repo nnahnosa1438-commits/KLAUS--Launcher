@@ -73879,6 +73879,24 @@
       ],
       "uploadDate": null,
       "fileSize": "439.2 MB"
+    },
+    {
+      "title": "Z",
+      "platform": "Sony Playstation",
+      "uris": [
+        "https://archive.org/download/Redump.orgSonyPlayStation-PAL-Z/Z%20%28Europe%29.zip"
+      ],
+      "uploadDate": null,
+      "fileSize": "378.2 MB"
+    },
+    {
+      "title": "Zero Divide 2: The Secret Wish",
+      "platform": "Sony Playstation",
+      "uris": [
+        "https://archive.org/download/Redump.orgSonyPlayStation-PAL-Z/Zero%20Divide%202%20-%20The%20Secret%20Wish%20%28Europe%29.zip"
+      ],
+      "uploadDate": null,
+      "fileSize": "305.2 MB"
     }
   ]
 }
