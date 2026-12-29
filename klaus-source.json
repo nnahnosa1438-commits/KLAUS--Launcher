@@ -95471,6 +95471,26 @@
       "uploadDate": null,
       "fileSize": "1.7 GB",
       "label": "رابط 2"
+    },
+    {
+      "title": "Manhunt",
+      "platform": "Sony Playstation 3",
+      "uris": [
+        "https://archive.org/download/manhunt-ps2-classics-vault-ps2-classics-slus20827/Manhunt%20%28PS2%20Classics%20Vault%29%20%5BPS2%20Classics%5D%20%5BSLUS20827%5D.pkg"
+      ],
+      "uploadDate": null,
+      "fileSize": "4.4 GB",
+      "label": "رابط 1"
+    },
+    {
+      "title": "Manhunt 2",
+      "platform": "Sony Playstation 3",
+      "uris": [
+        "https://archive.org/download/PS2-Classics-Pre-Made-PKGs/Manhunt%202%20%5BPS2%20Classics%5D%20%5BSLUS21613%5D.pkg"
+      ],
+      "uploadDate": null,
+      "fileSize": "2.5 GB",
+      "label": "رابط 1"
     }
   ]
 }
