@@ -101276,6 +101276,258 @@
       ],
       "uploadDate": null,
       "fileSize": "3.7 GB"
+    },
+    {
+      "title": "Fallout 4",
+      "platform": "Sony Playstation 4",
+      "uris": [
+        "https://archive.org/download/ps4-fpkg-collection-english-f/Fallout%204%20-%20%5BEU%5D%20%5BEN%5D%20%5B1.37%5D.pkg"
+      ],
+      "uploadDate": null,
+      "fileSize": "32.9 GB"
+    },
+    {
+      "title": "Far Cry 3",
+      "platform": "Sony Playstation 4",
+      "uris": [
+        "https://archive.org/download/ps4-fpkg-collection-english-f/Far%20Cry%203%20-%20%5BEU%5D%20%5BEN%5D%20%5B1.02%5D.pkg"
+      ],
+      "uploadDate": null,
+      "fileSize": "5.1 GB"
+    },
+    {
+      "title": "Far Cry 3 Blood Dragon",
+      "platform": "Sony Playstation 4",
+      "uris": [
+        "https://archive.org/download/ps4-fpkg-collection-english-f/Far%20Cry%203%20Blood%20Dragon%20-%20%5BUS%5D%20%5BEN%5D%20%5B1.00%5D.pkg"
+      ],
+      "uploadDate": null,
+      "fileSize": "2.9 GB"
+    },
+    {
+      "title": "Far Cry 4",
+      "platform": "Sony Playstation 4",
+      "uris": [
+        "https://archive.org/download/ps4-fpkg-collection-english-f/Far%20Cry%204%20-%20%5BUS%5D%20%5BEN%5D%20%5B1.07%5D.pkg"
+      ],
+      "uploadDate": null,
+      "fileSize": "22.0 GB"
+    },
+    {
+      "title": "Far Cry 5",
+      "platform": "Sony Playstation 4",
+      "uris": [
+        "https://archive.org/download/ps4-fpkg-collection-english-f/Far%20Cry%205%20-%20%5BUS%5D%20%5BEN%5D%20%5B1.19%5D.pkg"
+      ],
+      "uploadDate": null,
+      "fileSize": "39.1 GB"
+    },
+    {
+      "title": "Far Cry New Dawn",
+      "platform": "Sony Playstation 4",
+      "uris": [
+        "https://archive.org/download/ps4-fpkg-collection-english-f/Far%20Cry%20New%20Dawn%20-%20%5BUS%5D%20%5BEN%5D%20%5B1.06%5D.pkg"
+      ],
+      "uploadDate": null,
+      "fileSize": "17.5 GB"
+    },
+    {
+      "title": "BATTLESHIP",
+      "platform": "Sony Playstation 4",
+      "uris": [
+        "https://archive.org/download/ps4-fpkg-collection-english-b/BATTLESHIP%20-%20%5BEU%5D%20%5BEN%5D%20%5B1.02%5D.pkg"
+      ],
+      "uploadDate": null,
+      "fileSize": "1.2 GB"
+    },
+    {
+      "title": "BELOW",
+      "platform": "Sony Playstation 4",
+      "uris": [
+        "https://archive.org/download/ps4-fpkg-collection-english-b/BELOW%20-%20%5BEU%5D%20%5BEN%5D%20%5B1.02%5D.pkg"
+      ],
+      "uploadDate": null,
+      "fileSize": "3.2 GB"
+    },
+    {
+      "title": "BUTCHER",
+      "platform": "Sony Playstation 4",
+      "uris": [
+        "https://archive.org/download/ps4-fpkg-collection-english-b/BUTCHER%20-%20%5BUS%5D%20%5BEN%5D%20%5B1.01%5D.pkg"
+      ],
+      "uploadDate": null,
+      "fileSize": "0.1 GB"
+    },
+    {
+      "title": "Backbone",
+      "platform": "Sony Playstation 4",
+      "uris": [
+        "https://archive.org/download/ps4-fpkg-collection-english-b/Backbone%20-%20%5BUS%5D%20%5BEN%5D%20%5B1.02%5D.pkg"
+      ],
+      "uploadDate": null,
+      "fileSize": "2.1 GB"
+    },
+    {
+      "title": "Balatro",
+      "platform": "Sony Playstation 4",
+      "uris": [
+        "https://archive.org/download/ps4-fpkg-collection-english-b/Balatro%20-%20%5BUS%5D%20%5BEN%5D%20%5B1.14%5D.pkg"
+      ],
+      "uploadDate": null,
+      "fileSize": "0.3 GB"
+    },
+    {
+      "title": "Bayonetta",
+      "platform": "Sony Playstation 4",
+      "uris": [
+        "https://archive.org/download/ps4-fpkg-collection-english-b/Bayonetta%20-%20%5BEU%5D%20%5BEN%5D%20%5B1.01%5D.pkg"
+      ],
+      "uploadDate": null,
+      "fileSize": "9.2 GB"
+    },
+    {
+      "title": "BioShock The Collection",
+      "platform": "Sony Playstation 4",
+      "uris": [
+        "https://archive.org/download/ps4-fpkg-collection-english-b/BioShock%20The%20Collection%20-%20%5BEU%5D%20%5BEN%5D%20%5B1.03%5D.pkg"
+      ],
+      "uploadDate": null,
+      "fileSize": "20.7 GB"
+    },
+    {
+      "title": "Biomutant",
+      "platform": "Sony Playstation 4",
+      "uris": [
+        "https://archive.org/download/ps4-fpkg-collection-english-b/Biomutant%20-%20%5BEU%5D%20%5BEN%5D%20%5B2.09%5D.pkg"
+      ],
+      "uploadDate": null,
+      "fileSize": "6.9 GB"
+    },
+    {
+      "title": "Blasphemous",
+      "platform": "Sony Playstation 4",
+      "uris": [
+        "https://archive.org/download/ps4-fpkg-collection-english-b/Blasphemous%20-%20%5BUS%5D%20%5BEN%5D%20%5B1.08%5D.pkg"
+      ],
+      "uploadDate": null,
+      "fileSize": "1.2 GB"
+    },
+    {
+      "title": "Dead Island Riptide",
+      "platform": "Sony Playstation 4",
+      "uris": [
+        "https://archive.org/download/ps4-fpkg-collection-english-d/Dead%20Island%20Riptide%20-%20%5BEU%5D%20%5BEN%5D%20%5B1.03%5D.pkg"
+      ],
+      "uploadDate": null,
+      "fileSize": "4.5 GB"
+    },
+    {
+      "title": "Dead Nation",
+      "platform": "Sony Playstation 4",
+      "uris": [
+        "https://archive.org/download/ps4-fpkg-collection-english-d/Dead%20Nation%20-%20%5BUS%5D%20%5BEN%5D%20%5B1.03%5D.pkg"
+      ],
+      "uploadDate": null,
+      "fileSize": "2.2 GB"
+    },
+    {
+      "title": "Dead Rising 2",
+      "platform": "Sony Playstation 4",
+      "uris": [
+        "https://archive.org/download/ps4-fpkg-collection-english-d/Dead%20Rising%202%20-%20%5BUS%5D%20%5BEN%5D%20%5B1.02%5D.pkg"
+      ],
+      "uploadDate": null,
+      "fileSize": "7.5 GB"
+    },
+    {
+      "title": "Deadlight",
+      "platform": "Sony Playstation 4",
+      "uris": [
+        "https://archive.org/download/ps4-fpkg-collection-english-d/Deadlight%20-%20%5BEU%5D%20%5BEN%5D%20%5B1.02%5D.pkg"
+      ],
+      "uploadDate": null,
+      "fileSize": "3.5 GB"
+    },
+    {
+      "title": "Deadpool",
+      "platform": "Sony Playstation 4",
+      "uris": [
+        "https://archive.org/download/ps4-fpkg-collection-english-d/Deadpool%20-%20%5BUS%5D%20%5BEN%5D%20%5B1.00%5D.pkg"
+      ],
+      "uploadDate": null,
+      "fileSize": "5.1 GB"
+    },
+    {
+      "title": "Death's Door",
+      "platform": "Sony Playstation 4",
+      "uris": [
+        "https://archive.org/download/ps4-fpkg-collection-english-d/Death%27s%20Door%20-%20%5BUS%5D%20%5BEN%5D%20%5B1.01%5D.pkg"
+      ],
+      "uploadDate": null,
+      "fileSize": "1.0 GB"
+    },
+    {
+      "title": "Deep Rock Galactic",
+      "platform": "Sony Playstation 4",
+      "uris": [
+        "https://archive.org/download/ps4-fpkg-collection-english-d/Deep%20Rock%20Galactic%20-%20%5BEU%5D%20%5BEN%5D%20%5B1.43%5D.pkg"
+      ],
+      "uploadDate": null,
+      "fileSize": "2.9 GB"
+    },
+    {
+      "title": "Despot's Game",
+      "platform": "Sony Playstation 4",
+      "uris": [
+        "https://archive.org/download/ps4-fpkg-collection-english-d/Despot%27s%20Game%20-%20%5BEU%5D%20%5BEN%5D%20%5B1.07%5D.pkg"
+      ],
+      "uploadDate": null,
+      "fileSize": "0.6 GB"
+    },
+    {
+      "title": "Destroy All Humans!",
+      "platform": "Sony Playstation 4",
+      "uris": [
+        "https://archive.org/download/ps4-fpkg-collection-english-d/Destroy%20All%20Humans%21%20-%20%5BUS%5D%20%5BEN%5D%20%5B1.08%5D.pkg"
+      ],
+      "uploadDate": null,
+      "fileSize": "15.5 GB"
+    },
+    {
+      "title": "Destroy All Humans! 2",
+      "platform": "Sony Playstation 4",
+      "uris": [
+        "https://archive.org/download/ps4-fpkg-collection-english-d/Destroy%20All%20Humans%21%202%20-%20%5BEU%5D%20%5BEN%5D%20%5B1.02%5D.pkg"
+      ],
+      "uploadDate": null,
+      "fileSize": "20.0 GB"
+    },
+    {
+      "title": "ZONE OF THE ENDERS THE 2nd RUNNER M∀RS",
+      "platform": "Sony Playstation 4",
+      "uris": [
+        "https://archive.org/download/ps4-fpkg-collection-english-z/ZONE%20OF%20THE%20ENDERS%20THE%202nd%20RUNNER%20M%E2%88%80RS%20-%20%5BEU%5D%20%5BEN%5D%20%5B1.01%5D.pkg"
+      ],
+      "uploadDate": null,
+      "fileSize": "9.1 GB"
+    },
+    {
+      "title": "Zero Escape The Nonary Games",
+      "platform": "Sony Playstation 4",
+      "uris": [
+        "https://archive.org/download/ps4-fpkg-collection-english-z/Zero%20Escape%20The%20Nonary%20Games%20-%20%5BUS%5D%20%5BEN%5D%20%5B1.02%5D.pkg"
+      ],
+      "uploadDate": null,
+      "fileSize": "2.3 GB"
+    },
+    {
+      "title": "Zombie Army 4 Dead War",
+      "platform": "Sony Playstation 4",
+      "uris": [
+        "https://archive.org/download/ps4-fpkg-collection-english-z/Zombie%20Army%204%20Dead%20War%20-%20%5BUS%5D%20%5BEN%5D%20%5B1.48%5D.pkg"
+      ],
+      "uploadDate": null,
+      "fileSize": "33.6 GB"
     }
   ]
 }
