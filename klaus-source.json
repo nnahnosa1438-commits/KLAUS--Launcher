@@ -73897,6 +73897,15 @@
       ],
       "uploadDate": null,
       "fileSize": "305.2 MB"
+    },
+    {
+      "title": "P.T.",
+      "platform": "Sony Playstation 4",
+      "uris": [
+        "https://archive.org/download/cusa-01114-app/CUSA01114-app.rar"
+      ],
+      "uploadDate": "2026-12-29T00:00:00.000Z",
+      "fileSize": "1.2 GB"
     }
   ]
 }
