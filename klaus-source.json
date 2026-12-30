@@ -110795,6 +110795,24 @@
       ],
       "uploadDate": null,
       "fileSize": "2.0 GB"
+    },
+    {
+      "title": "The Crew",
+      "platform": "Sony Playstation 4",
+      "uris": [
+        "https://archive.org/download/thecrew-ps4/EP0001-CUSA00161_00-THECREWSCEE00001-A0100-V0100.pkg"
+      ],
+      "uploadDate": null,
+      "fileSize": "13.6 GB"
+    },
+    {
+      "title": "Stranded Deep",
+      "platform": "Sony Playstation 4",
+      "uris": [
+        "https://archive.org/download/stranded-deep-ps4-cusa18449-v1-12/StrandedDeepCUSA18449v.1.12.pkg"
+      ],
+      "uploadDate": null,
+      "fileSize": "902.6 MB"
     }
   ]
 }
