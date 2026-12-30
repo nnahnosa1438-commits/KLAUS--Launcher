@@ -6,7 +6,7 @@
   "noticeLinkText": "",
   "minVersion": "1.0.0",
   "blockedVersions": [],
-  "verifyHost": "https://discord-bot-gmfo.onrender.com",
+  "verifyHost": "https://klaus-bot.klauslauncher.workers.dev",
   "requireDiscord": true,
   "keysHost": "https://klaus-keys.klauslauncher.workers.dev",
   "prices": {
