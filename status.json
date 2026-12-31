@@ -24,6 +24,356 @@
     {
       "shop": "steam",
       "objectId": "1636440"
+    },
+    {
+      "shop": "title",
+      "objectId": "pack-01",
+      "titles": [
+        "Grand Theft Auto VI",
+        "The Legend of Zelda: Ocarina of Time",
+        "Phantom Blade Zero",
+        "Red Dead Redemption 2",
+        "The Witcher 3: Wild Hunt",
+        "Cyberpunk 2077",
+        "Black Myth: Wukong",
+        "Baldur's Gate 3",
+        "Dark Souls III",
+        "Dark Souls 3"
+      ]
+    },
+    {
+      "shop": "title",
+      "objectId": "pack-02",
+      "titles": [
+        "EA SPORTS FC 27",
+        "FIFA 27",
+        "Hollow Knight: Silksong",
+        "Clair Obscur: Expedition 33",
+        "Ace Combat 8",
+        "Mafia: Definitive Edition",
+        "Mafia: The Old Country",
+        "Bodycam",
+        "Detroit: Become Human",
+        "God of War Ragnarok"
+      ]
+    },
+    {
+      "shop": "title",
+      "objectId": "pack-03",
+      "titles": [
+        "Forza Horizon 6",
+        "007 First Light",
+        "Tekken 8",
+        "Resident Evil Village",
+        "Little Nightmares",
+        "Stellar Blade",
+        "Kingdom Come: Deliverance II",
+        "Crimson Desert",
+        "Ghost of Tsushima",
+        "The Last of Us Part I"
+      ]
+    },
+    {
+      "shop": "title",
+      "objectId": "pack-04",
+      "titles": [
+        "Marvel's Spider-Man",
+        "Split Fiction",
+        "Dying Light: The Beast",
+        "Halloween: The Game",
+        "Dragon Ball: Sparking! Zero",
+        "Assassin's Creed Shadows",
+        "Assassin's Creed Black Flag",
+        "Lies of P",
+        "Shadow of the Tomb Raider",
+        "Mortal Shell 2"
+      ]
+    },
+    {
+      "shop": "title",
+      "objectId": "pack-05",
+      "titles": [
+        "Death Stranding",
+        "Need for Speed Unbound",
+        "Star Wars Jedi: Fallen Order",
+        "Star Wars Jedi: Survivor",
+        "The Crew Motorfest",
+        "LEGO Batman: Legacy of the Dark Knight",
+        "Crash Bandicoot N. Sane Trilogy",
+        "Horizon Zero Dawn",
+        "Horizon Forbidden West",
+        "Silent Hill f"
+      ]
+    },
+    {
+      "shop": "title",
+      "objectId": "pack-06",
+      "titles": [
+        "Final Fantasy XVI",
+        "Anno 1800",
+        "NBA 2K27",
+        "Assassin's Creed Mirage",
+        "CarX Street",
+        "Total War: Three Kingdoms",
+        "Call of Duty: Black Ops 6",
+        "Call of Duty: Black Ops Cold War",
+        "WWE 2K25",
+        "Assassin's Creed Valhalla"
+      ]
+    },
+    {
+      "shop": "title",
+      "objectId": "pack-07",
+      "titles": [
+        "Indiana Jones and the Great Circle",
+        "Metal Gear Solid Delta",
+        "Metal Gear Solid 3",
+        "Far Cry 6",
+        "Dragon Ball Xenoverse 2",
+        "Dead Space 3",
+        "The Callisto Protocol",
+        "The Medium",
+        "Forza Motorsport",
+        "Ninja Gaiden 2 Black"
+      ]
+    },
+    {
+      "shop": "title",
+      "objectId": "pack-08",
+      "titles": [
+        "Yakuza 0",
+        "Yakuza Kiwami 2",
+        "Tomb Raider I-III Remastered",
+        "Tomb Raider IV-VI Remastered",
+        "Fatal Frame",
+        "9 Years of Shadows",
+        "Football Manager 27",
+        "Metal Gear Solid: Master Collection Vol. 2",
+        "Metal Gear Solid Master Collection Volume 2",
+        "Metal Gear Solid: Snake Eater"
+      ]
+    },
+    {
+      "shop": "title",
+      "objectId": "pack-09",
+      "titles": [
+        "Metal Gear Solid V: The Phantom Pain",
+        "Grand Theft Auto V Enhanced",
+        "Bloodborne",
+        "God of War III Remastered",
+        "Crash Team Racing Nitro-Fueled",
+        "Uncharted: The Nathan Drake Collection",
+        "Resident Evil Requiem",
+        "SILENT HILL: Townfall",
+        "Onimusha: Way of the Sword",
+        "SHRED A BILLION"
+      ]
+    },
+    {
+      "shop": "title",
+      "objectId": "pack-10",
+      "titles": [
+        "Moon Sweepers",
+        "Attack on Titan 3",
+        "Sekiro: Shadows Die Twice",
+        "Cuphead: 'Don't Deal with the Devil'",
+        "over the hill",
+        "Playrooms",
+        "Dumpster Gang",
+        "Worst Class Ever",
+        "Abyssal Lapidary",
+        "Big Walk"
+      ]
+    },
+    {
+      "shop": "title",
+      "objectId": "pack-11",
+      "titles": [
+        "CONTROL Resonant",
+        "Find The Needle",
+        "Nomad Drive",
+        "ELDEN RING NIGHTREIGN",
+        "Hogwarts Legacy",
+        "How They Built the Pyramids",
+        "Dispatch",
+        "Silver Pines",
+        "Uncharted: Legacy of Thieves Collection",
+        "Elden Ring: Shadow of the Erdtree"
+      ]
+    },
+    {
+      "shop": "title",
+      "objectId": "pack-12",
+      "titles": [
+        "RV There Yet?",
+        "Silent Hill 2",
+        "Hood Warfare 2",
+        "The Blood of Dawnwalker",
+        "Supermarket Simulator",
+        "Gears of War: E-Day",
+        "Castlevania Belmonts Curse",
+        "Persona 5 Royal",
+        "Transport Fever 3",
+        "Mortal Kombat 11"
+      ]
+    },
+    {
+      "shop": "title",
+      "objectId": "pack-13",
+      "titles": [
+        "Mortal Shell II",
+        "theHunter Call of the Wild",
+        "One Million Coins",
+        "Car Flipper",
+        "DreamWorks Shrek 2 Remastered",
+        "PRAGMATA",
+        "Starfield",
+        "MIMESIS",
+        "Persona 3 Reload",
+        "Cozy Game Restoration"
+      ]
+    },
+    {
+      "shop": "title",
+      "objectId": "pack-14",
+      "titles": [
+        "Drive Beyond Horizons",
+        "Six Days in Fallujah",
+        "Disney Pixar Toy Story 3 Complete Edition",
+        "Dune Awakening",
+        "Groundwork Simulator",
+        "A Game About Digging A Hole",
+        "Safari-TV",
+        "Grand Theft Timeline",
+        "Book Nook",
+        "Resonance: A Plague Tale Legacy"
+      ]
+    },
+    {
+      "shop": "title",
+      "objectId": "pack-15",
+      "titles": [
+        "Cities: Skylines II",
+        "REANIMAL",
+        "STAR WARS: Galactic Racer",
+        "Motorcycle Ride: Infinity",
+        "Ghostrunner",
+        "PANICORE",
+        "DYNASTY WARRIORS: ORIGINS",
+        "Armored Core VI: Fires of Rubicon",
+        "Arctic Drive",
+        "A Plague Tale: Requiem"
+      ]
+    },
+    {
+      "shop": "title",
+      "objectId": "pack-16",
+      "titles": [
+        "You Are Empty Absolute Edition",
+        "ReStory: Chill Electronics Repairs",
+        "The Regreening",
+        "Saloon Simulator",
+        "Low-Budget Repairs",
+        "Fears to Fathom Ironbark Lookout",
+        "BLACKWOOD",
+        "Dinghai: The Ocean Pillar",
+        "Shroom and Gloom",
+        "Cat Mail Co."
+      ]
+    },
+    {
+      "shop": "title",
+      "objectId": "pack-17",
+      "titles": [
+        "StarSand Island",
+        "Remothered Red Nuns Legacy",
+        "Beast of Reincarnation",
+        "Ninja Gaiden II Black",
+        "Sackboy: A Big Adventure",
+        "Twisted Tower",
+        "Model Kit Shop Simulator",
+        "1666 Amsterdam",
+        "Professional Ship Simulator",
+        "Katamari Damacy REROLL"
+      ]
+    },
+    {
+      "shop": "title",
+      "objectId": "pack-18",
+      "titles": [
+        "This Bed We Made",
+        "Bus Bound",
+        "Lost & Found: A This Bed We Made Story",
+        "Frozen Flame",
+        "BrokenLore: Don't Lie",
+        "Black Jacket",
+        "Ys: The Oath in Felghana",
+        "Aquapark Tycoon",
+        "SOMBRAS: negative frames",
+        "Forensics: Crime Scene Detective"
+      ]
+    },
+    {
+      "shop": "title",
+      "objectId": "pack-19",
+      "titles": [
+        "Anomaly President",
+        "The Bleakest Keep",
+        "Dice Gambit",
+        "WILL Follow The Light",
+        "Autobahn Police Simulator 4",
+        "Hope in the City",
+        "Shardpunk",
+        "Bullet Girls Phantasia",
+        "Medieval Blacksmith",
+        "Arcadegeddon"
+      ]
+    },
+    {
+      "shop": "title",
+      "objectId": "pack-20",
+      "titles": [
+        "Capcom Arcade Stadium",
+        "DOKAPON! Sword of Fury",
+        "Shadow Labyrinth",
+        "Baten Kaitos I & II HD Remaster",
+        "Spiritstead",
+        "Setter: Volleyball Manager 27",
+        "Super Bomberman R 2",
+        "Probably Stolen - Cyberpunk Shopkeeper Sim",
+        "The Rusted",
+        "Dexter: The Game"
+      ]
+    },
+    {
+      "shop": "title",
+      "objectId": "pack-21",
+      "titles": [
+        "The Legend of Zelda: Breath of the Wild",
+        "Grand Theft Auto: The Trilogy - The Definitive Edition",
+        "Car Wash Simulator",
+        "Gunman Contracts - Stand Alone",
+        "Alan Wake II",
+        "Bayonetta 2",
+        "MOUSE PI For Hire",
+        "Call of Duty: Black Ops 4",
+        "Dead Space Remake",
+        "Dying Light 2: Stay Human"
+      ]
+    },
+    {
+      "shop": "title",
+      "objectId": "pack-22",
+      "titles": [
+        "Night Security",
+        "The Strange City",
+        "AeternoBlade",
+        "Atelier Firis: The Alchemist and the Mysterious Journey",
+        "Automation - The Car Company Tycoon Game",
+        "Little Nemo and the Guardians of Slumberland",
+        "Phantom Brave: The Lost Hero",
+        "Piece by Piece"
+      ]
     }
   ],
   "buyLinks": {
