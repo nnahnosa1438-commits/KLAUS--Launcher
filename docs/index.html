@@ -188,6 +188,7 @@
 
     <div class="stats">
       <div class="stat"><strong class="grad-text js-count">15+</strong><span>لعبة تتكلم عربي</span></div>
+      <div class="stat"><strong class="grad-text js-games">16,834</strong><span>لعبة جاهزة للتحميل</span></div>
       <div class="stat"><strong class="grad-text">زر واحد</strong><span>والتعريب يركب</span></div>
       <div class="stat"><strong class="grad-text">أي اشتراك</strong><span>يفتح لك كل التعريبات</span></div>
     </div>
@@ -426,6 +427,16 @@
     .catch(() => {
       document.getElementById("soon").style.display = "none";
     });
+
+  // Ready-to-download games: counted live from klaus-source.json, so every
+  // update of that file updates this number with no change to the page.
+  fetch(`https://raw.githubusercontent.com/${REPO}/main/klaus-source.json`, { cache: "no-store" })
+    .then((r) => r.json())
+    .then((src) => {
+      const n = Array.isArray(src && src.downloads) ? src.downloads.length : 0;
+      if (n > 0) document.querySelector(".js-games").textContent = n.toLocaleString("en-US");
+    })
+    .catch(() => {});
 
   // Plan prices and the "buy" link come from status.json (same as the launcher).
   fetch(`https://raw.githubusercontent.com/${REPO}/main/status.json`, { cache: "no-store" })
