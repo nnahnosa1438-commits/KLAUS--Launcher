@@ -1,0 +1,15 @@
+{
+  "games": [
+    { "name": "Grand Theft Auto VI", "image": "gta6.jpg" },
+    { "name": "Resident Evil Requiem", "steam": "3764200" },
+    { "name": "Bloodborne" },
+    { "name": "P.T." },
+    { "name": "SILENT HILL: Townfall", "steam": "1636440" },
+    { "name": "Phantom Blade Zero" },
+    { "name": "The Legend of Zelda: Ocarina of Time" },
+    { "name": "Red Dead Redemption 2" },
+    { "name": "Cyberpunk 2077" },
+    { "name": "The Witcher 3: Wild Hunt" },
+    { "name": "Black Myth: Wukong" }
+  ]
+}

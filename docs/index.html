@@ -127,6 +127,9 @@
   .game .new{position:absolute;top:8px;right:8px;z-index:1;background:var(--a1);color:#0b0b0d;font-size:10.5px;font-weight:700;padding:3px 8px;border-radius:999px}
   .game.soon img{filter:grayscale(.35) brightness(.75)}
   .game.soon small{color:#ffb3d9}
+  .game.prem{position:relative}
+  .game .ph{width:100%;aspect-ratio:460/215;display:flex;align-items:center;justify-content:center;text-align:center;padding:10px;font-weight:700;font-size:15px;direction:ltr;background:linear-gradient(135deg,#1a1a26,#2a1a24)}
+  .game .crown{position:absolute;top:8px;left:8px;z-index:1;background:linear-gradient(135deg,#ffe08a,#e8a92f);color:#1a1204;font-size:10.5px;font-weight:800;padding:3px 9px;border-radius:999px}
   .skeleton{height:150px;border-radius:14px;background:linear-gradient(90deg,#12121b,#1a1a26,#12121b);background-size:200% 100%;animation:sh 1.3s infinite}
   @keyframes sh{to{background-position:-200% 0}}
 
@@ -283,6 +286,17 @@
   </div>
 </section>
 
+<section id="premium">
+  <div class="wrap">
+    <div class="head">
+      <div class="eyebrow">Premium</div>
+      <h2>ألعاب مميزة ونادرة</h2>
+      <p class="sub">هذي الألعاب تنفتح بأي اشتراك في KLAUS.</p>
+    </div>
+    <div class="games js-premium"></div>
+  </div>
+</section>
+
 <section id="soon">
   <div class="wrap">
     <div class="head">
@@ -408,6 +422,31 @@
     })
     .catch(() => {
       box.innerHTML = '<p class="sub">ما قدرنا نحمّل القائمة الحين. جرّب تحدّث الصفحة.</p>';
+    });
+
+  // Premium games (docs/premium.json)
+  const premBox = document.querySelector(".js-premium");
+  fetch("premium.json", { cache: "no-store" })
+    .then((r) => r.json())
+    .then((d) => {
+      const items = (d.games || []).filter((g) => g && g.name);
+      if (!items.length) {
+        document.getElementById("premium").style.display = "none";
+        return;
+      }
+      premBox.innerHTML = items
+        .map((g) => {
+          const pic = g.image
+            ? `<img src="${esc(g.image)}" alt="">`
+            : g.steam
+              ? img(g.steam)
+              : `<div class="ph">${esc(g.name)}</div>`;
+          return `<div class="game prem"><span class="crown">Premium</span>${pic}<div>${esc(g.name)}<small>بالاشتراك</small></div></div>`;
+        })
+        .join("");
+    })
+    .catch(() => {
+      document.getElementById("premium").style.display = "none";
     });
 
   // Coming soon (docs/soon.json)
